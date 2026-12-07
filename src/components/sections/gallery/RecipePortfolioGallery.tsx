@@ -21,8 +21,7 @@ export type RecipePortfolioItem = {
   title: string;
   category: "all" | "smoothies" | "breakfast" | "bowls" | "desserts";
   categoryLabel: string;
-  imageSrc?: string;
-  videoSrc?: string;
+  imageSrc: string;
   imageAlt: string;
   brandPartner?: string;
   prepTime: string;
@@ -37,7 +36,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Golden Mango Turmeric Smoothie Jar",
     category: "smoothies",
     categoryLabel: "Smoothies & Drinks",
-    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684270957-n7jmewcq.mp4",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684270957-n7jmewcq.mp4",
     imageAlt: "Smoothies pineapple with lime",
     brandPartner: "Tropical Vibe",
     prepTime: "10 MIN",
@@ -50,7 +49,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Smashed Avocado & Radish Tartine",
     category: "breakfast",
     categoryLabel: "Breakfast & Toast",
-    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796683194291-xdbmnjz9.mp4",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796683194291-xdbmnjz9.mp4",
     imageAlt: "Slice of bread with avocado pasta and veggies close-up",
     brandPartner: "Artisan Breads",
     prepTime: "15 MIN",
@@ -63,7 +62,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Iced Ceremonial Matcha Oat Latte",
     category: "smoothies",
     categoryLabel: "Smoothies & Drinks",
-    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796681242808-4t3tnd84.mp4",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796681242808-4t3tnd84.mp4",
     imageAlt: "Close up on green smoothie",
     brandPartner: "Uji Botanicals",
     prepTime: "5 MIN",
@@ -76,7 +75,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Dragonfruit Acai Energy Bowl",
     category: "bowls",
     categoryLabel: "Nourish Bowls",
-    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684335259-dyro3830.mp4",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684335259-dyro3830.mp4",
     imageAlt: "Delicious and healthy smoothie bowl with fresh fruit",
     brandPartner: "Pure Superfoods",
     prepTime: "12 MIN",
@@ -89,7 +88,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Green Goddess Roasted Quinoa Bowl",
     category: "bowls",
     categoryLabel: "Nourish Bowls",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668266032-i4ve9g1b.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796683250385-b7bv6u2t.mp4",
     imageAlt: "Tasty and healthy oatmeal porridge with fruit, berry and flax seeds",
     brandPartner: "Earth Harvest",
     prepTime: "25 MIN",
@@ -127,7 +126,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Berry Coconut Chia Seed Parfait",
     category: "desserts",
     categoryLabel: "Sweet Treats",
-    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796682279569-boc8xj0s.mp4",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796682279569-boc8xj0s.mp4",
     imageAlt: "Close up on delicious acai cereal bowl",
     prepTime: "10 MIN",
     likes: 220,
@@ -313,7 +312,7 @@ export default function RecipePortfolioGallery({
                       {/* Image Frame */}
                       <div className="relative aspect-[9/16] w-full overflow-hidden bg-muted group">
                         <Media
-                          src={item.imageSrc || item.videoSrc || ""}
+                          src={item.imageSrc}
                           alt={item.imageAlt}
                           className="size-full object-cover transition-transform duration-700 hover:scale-105"
                         />
@@ -445,7 +444,7 @@ export default function RecipePortfolioGallery({
                   {/* Aspect 9:16 Frame */}
                   <div className="relative aspect-[9/16] w-full overflow-hidden bg-muted">
                     <Media
-                      src={item.imageSrc || item.videoSrc || ""}
+                      src={item.imageSrc}
                       alt={item.imageAlt}
                       className="size-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
@@ -568,7 +567,7 @@ export default function RecipePortfolioGallery({
               {/* Modal Image Column */}
               <div className="relative aspect-[9/16] md:aspect-auto w-full h-full min-h-[260px] max-h-[380px] md:max-h-full bg-muted overflow-hidden">
                 <Media
-                  src={selectedModalItem.imageSrc || selectedModalItem.videoSrc || ""}
+                  src={selectedModalItem.imageSrc}
                   alt={selectedModalItem.imageAlt}
                   className="size-full object-cover"
                 />
