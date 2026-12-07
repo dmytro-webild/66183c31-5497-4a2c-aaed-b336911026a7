@@ -20,18 +20,20 @@ type NavbarSlashLinksProps = {
 const EASE_OUT = [0.22, 1, 0.36, 1] as const;
 
 const DEFAULT_ITEMS: NavItem[] = [
-  { name: "About", href: "#about" },
-  { name: "Portfolio", href: "#product" },
-  { name: "Media", href: "#gallery-corner-masks" },
+  { name: "About Me", href: "#about" },
+  { name: "Recipe Portfolio", href: "#recipes" },
+  { name: "Brand Content & Media", href: "#media" },
   { name: "Services", href: "#services" },
-  { name: "Packages", href: "#pricing-workshop-tickets" },
+  { name: "Brands", href: "#brands" },
+  { name: "Audience & Reach", href: "#audience" },
+  { name: "Contact", href: "#contact" },
 ];
 
 const NavbarSlashLinks = ({
   brand = "KathyFit&Well",
   mark,
   navItems = DEFAULT_ITEMS,
-  primaryButton = { text: "Partner With Me", href: "#contact-reserve-form" },
+  primaryButton = { text: "Work With Kathy", href: "#contact" },
   menuText = "Menu",
   closeText = "Close",
   introDelay = 0,

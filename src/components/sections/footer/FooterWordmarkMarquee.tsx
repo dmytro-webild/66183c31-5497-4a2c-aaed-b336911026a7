@@ -34,24 +34,23 @@ type FooterWordmarkMarqueeProps = {
 
 const DEFAULT_COLUMNS: FooterColumn[] = [
   { title: "Location", items: [{ label: "Los Angeles, CA" }] },
-  { title: "Hours", items: [{ label: "Mon - Fri: 9:00 - 17:00 PST" }] },
-  { title: "Contact", items: [{ label: "hello@kathyfitandwell.com", href: "mailto:hello@kathyfitandwell.com" }] },
-  { title: "Socials", items: [{ label: "Instagram", href: "https://instagram.com" }, { label: "TikTok", href: "https://tiktok.com" }, { label: "Pinterest", href: "https://pinterest.com" }, { label: "YouTube", href: "https://youtube.com" }] },
-  { title: "Explore", items: [{ label: "Home", href: "#hero" }, { label: "About", href: "#about" }, { label: "Portfolio", href: "#product" }, { label: "Services", href: "#services" }, { label: "Contact", href: "#contact-reserve-form" }] },
+  { title: "Direct Contact", items: [{ label: "hello@kathyfitandwell.com", href: "mailto:hello@kathyfitandwell.com" }, { label: "@kathyfitandwell", href: "https://instagram.com/kathyfitandwell" }] },
+  { title: "Socials", items: [{ label: "Instagram", href: "https://instagram.com/kathyfitandwell" }, { label: "TikTok", href: "https://tiktok.com" }, { label: "Pinterest", href: "https://pinterest.com" }, { label: "YouTube", href: "https://youtube.com" }] },
+  { title: "Navigation", items: [{ label: "Home", href: "/" }, { label: "About Me", href: "/#about" }, { label: "Recipe Portfolio", href: "/#recipes" }, { label: "Brand Content & Media", href: "/#media" }, { label: "Services", href: "/#services" }, { label: "Brands I've Worked With", href: "/#brands" }, { label: "Audience & Reach", href: "/#audience" }, { label: "Thank You / Contact", href: "/#contact" }] },
 ];
 
 const FooterWordmarkMarquee = ({
   wordmark = "KathyFit&Well",
   stickerText = "food content creator",
-  newsletterTitle = "Subscribe for Recipe & Creator Updates",
-  emailLabel = "Email*",
+  newsletterTitle = "Subscribe for Recipe Updates & Media Kit",
+  emailLabel = "Business email*",
   emailPlaceholder = "hello@kathyfitandwell.com",
   submitText = "Subscribe",
-  successText = "You are on the list! Welcome to KathyFit&Well updates.",
-  sendingText = "Sending...",
-  errorText = "Not sent, please try again",
-  imageSrc = "https://img.b2bpic.net/free-photo/carrot-juice-glass-with-citrus-by-cutting-board-stylish-kitchen-vitamin-mood_169016-69391.jpg",
-  imageAlt = "Carrot juice glass with citrus by cutting board in stylish kitchen vitamin mood",
+  successText = "Welcome to KathyFit&Well updates!",
+  sendingText = "Subscribing...",
+  errorText = "Could not subscribe, please try again",
+  imageSrc = "https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
+  imageAlt = "Healthy food styling smoothie glass in vertical 9:16 ratio",
   caption = "/ Food Content Creator & Recipe Developer",
   columns = DEFAULT_COLUMNS,
   copyright = "© 2026 KathyFit&Well. All rights reserved.",
@@ -72,7 +71,7 @@ const FooterWordmarkMarquee = ({
         <motion.div style={{ x: reduce ? 0 : x }} className="flex w-max items-center">
           {[0, 1, 2, 3].map((i) => (
             <div key={i} className="flex items-center">
-              <p className="whitespace-nowrap px-[clamp(1rem,2vw,2rem)] text-[length:var(--text-display)] leading-[1.1] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)]">
+              <p className="whitespace-nowrap px-[clamp(1rem,2vw,2rem)] text-[length:var(--text-display)] leading-[1.1] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] text-primary">
                 {wordmark}
               </p>
               <ToastedSticker text={stickerText} glyph="star" delay={i * 0.05} className="size-[clamp(5rem,10vw,9.5rem)] shrink-0" />
@@ -82,7 +81,7 @@ const FooterWordmarkMarquee = ({
       </div>
       <div className="mx-auto mt-[clamp(3rem,6vw,5.5rem)] grid w-[var(--container)] grid-cols-1 gap-[clamp(3rem,5vw,5rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)]">
         <div className="flex flex-col">
-          <h2 className="text-[length:var(--text-h3)]">{newsletterTitle}</h2>
+          <h2 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary">{newsletterTitle}</h2>
           <form onSubmit={form.onSubmit} className="mt-6 flex max-w-[34rem] flex-col gap-5">
             {form.honeypot}
             <label className="flex flex-col gap-2">
@@ -99,20 +98,20 @@ const FooterWordmarkMarquee = ({
               <button type="submit" disabled={form.sent || form.sending} aria-live="polite" className="btn-primary">
                 <p className="btn-label font-mono uppercase tracking-[var(--label-tracking)]">{form.sending ? sendingText : form.failed ? errorText : submitText}</p>
               </button>
-              {form.sent && <p role="status" className="text-[length:var(--text-small)]">{successText}</p>}
+              {form.sent && <p role="status" className="text-[length:var(--text-small)] font-mono text-primary">{successText}</p>}
             </div>
           </form>
           {imageSrc && (
-            <div className="mt-[clamp(2rem,4vw,3.5rem)] max-w-[30rem]">
-              <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.15} className="aspect-[16/9] rounded-[var(--radius-image)]" />
-              {caption && <p className="mt-3 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">{caption}</p>}
+            <div className="mt-[clamp(2rem,4vw,3.5rem)] max-w-[280px]">
+              <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.15} className="aspect-[9/16] rounded-[var(--radius-image)] border border-border" />
+              {caption && <p className="mt-3 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">{caption}</p>}
             </div>
           )}
         </div>
         <div className="grid grid-cols-2 gap-x-[var(--gap)] gap-y-[clamp(2.5rem,4vw,3.5rem)] sm:grid-cols-3">
           {columns.map((column, index) => (
             <div key={index} className="flex min-w-0 flex-col gap-5">
-              <h3 className="text-[length:var(--text-h3)]">{column.title}</h3>
+              <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary">{column.title}</h3>
               <ul className="flex flex-col gap-2.5">
                 {column.items.map((item, i) => (
                   <li key={i}>
