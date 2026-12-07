@@ -44,21 +44,6 @@ const DEFAULT_SERVICES: ServiceOffering[] = [
     iconName: "utensils"
   },
   {
-    id: "s3",
-    title: "Editorial Food & Product Photography",
-    subtitle: "Aesthetic High-Res Imagery",
-    description: "Studio-quality vertical 9:16 food photography highlighting textures, vibrant colors, and organic lifestyle scenes perfect for social media feeds and website banners.",
-    deliverables: [
-      "High-Resolution Edited Stills (9:16 & 4:5)",
-      "Prop & Floral Food Styling",
-      "Color Grading & Retouching",
-      "Social & Digital Ad Rights"
-    ],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668370521-sv4yj9nn.jpg?_wi=2",
-    imageAlt: "Avocado toast on plate with tomatoes and sauce",
-    iconName: "camera"
-  },
-  {
     id: "s4",
     title: "Brand Ambassador & Campaign Partnerships",
     subtitle: "Long-Term Creative Synergy",
