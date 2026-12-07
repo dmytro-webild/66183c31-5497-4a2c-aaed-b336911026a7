@@ -151,7 +151,7 @@ export default function AudienceReachSection({
 
             <div className="mt-6 pt-3 border-t border-border/60 flex items-center justify-between font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary">
               <span className="inline-flex items-center gap-1">
-                <PieChart className="w-3.5 h-3.5" /> High Purchasing Power
+                <PieChart className="w-3.5 h-3.5" />
               </span>
             </div>
           </motion.div>
@@ -181,7 +181,7 @@ export default function AudienceReachSection({
                 {mainAgeRange}
               </h3>
               <p className="text-[length:var(--text-small)] text-muted-foreground mt-3">
-                Millennial and Gen-Z health-conscious consumers actively seeking daily recipe inspiration.
+                
               </p>
             </div>
 
@@ -226,8 +226,8 @@ export default function AudienceReachSection({
 
             <div className="mt-6 pt-3 border-t border-border/60 flex flex-wrap items-center gap-2 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
               <span className="bg-background px-2.5 py-1 rounded border border-border text-primary font-semibold">United States: 37%</span>
-              <span className="bg-background px-2.5 py-1 rounded border border-border">Canada: 8%</span>
-              <span className="bg-background px-2.5 py-1 rounded border border-border">UK & EU: 10%</span>
+              <span className="bg-background px-2.5 py-1 rounded border border-border">Australia: 24%</span>
+              <span className="bg-background px-2.5 py-1 rounded border border-border">UK: 17%</span>
             </div>
           </motion.div>
 
