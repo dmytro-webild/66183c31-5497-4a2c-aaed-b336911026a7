@@ -126,7 +126,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Berry Coconut Chia Seed Parfait",
     category: "desserts",
     categoryLabel: "Sweet Treats",
-    imageSrc: "https://img.b2bpic.net/free-photo/close-up-delicious-acai-cereal-bowl_23-2149258874.jpg",
+    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796682279569-boc8xj0s.mp4",
     imageAlt: "Close up on delicious acai cereal bowl",
     prepTime: "10 MIN",
     likes: 220,
