@@ -34,7 +34,7 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     description: "Sourdough toast topped with smashed avocado, toasted hemp seeds, radishes, and lemon zest olive oil drizzle.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796667931329-yzfvox02.jpg",
     imageAlt: "Avocado open toast with avocado slices, lemon, flax seeds, sesame seeds, black bread slices, top view",
-    tag: "Brand Shoot"
+    tag: ""
   },
   {
     id: "3",
