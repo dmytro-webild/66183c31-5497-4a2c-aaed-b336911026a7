@@ -48,8 +48,8 @@ export default function Layout() {
           emailLabel="Email address"
           emailPlaceholder="hello@kathyfitandwell.com"
           submitText="Subscribe"
-          imageSrc="https://img.b2bpic.net/free-photo/assortment-different-delicious-ingredients_23-2149028674.jpg"
-          imageAlt="Bowls of fresh healthy food ingredients and smoothie creations"
+          imageSrc="https://img.b2bpic.net/free-photo/carrot-juice-glass-with-citrus-by-cutting-board-stylish-kitchen-vitamin-mood_169016-69391.jpg"
+          imageAlt="Carrot juice glass with citrus by cutting board in stylish kitchen vitamin mood"
           caption="/ Food Content Creator & Recipe Developer"
           columns={[
             {
