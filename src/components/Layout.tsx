@@ -34,7 +34,7 @@ export default function Layout() {
           stickerText="food content creator"
           columns={[
             {
-              title: "Location",
+              title: "",
               items: [
                 {
                   label: "Los Angeles, CA"
