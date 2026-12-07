@@ -104,7 +104,7 @@ export default function AudienceReachSection({
                 {accountsReached}
               </h3>
               <p className="text-[length:var(--text-small)] text-muted-foreground mt-3">
-                Organic non-follower discovery driven by short-form recipe reels and food trends.
+                
               </p>
             </div>
 
