@@ -40,14 +40,7 @@ const HeroWordmarkWindow = ({
   rightLabel = "/hello@kathyfitandwell.com",
   instagramHandle = "@kathyfitandwell",
   email = "kathyfitandwell@gmail.com",
-  marquee = [
-    "Recipe Developer",
-    "Food Content Creator",
-    "Short-Form Video Reels",
-    "Editorial Food Styling",
-    "Brand Collaborations",
-    "150K+ Community"
-  ],
+  marquee = [],
   introDelay = 0,
   handoff = false,
   ariaLabel,
