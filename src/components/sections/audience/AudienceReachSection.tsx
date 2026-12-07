@@ -186,9 +186,9 @@ export default function AudienceReachSection({
             </div>
 
             <div className="mt-6 pt-3 border-t border-border/60 flex flex-wrap items-center gap-2 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
-              <span className="bg-background px-2.5 py-1 rounded border border-border text-primary font-semibold">25–34: 58%</span>
-              <span className="bg-background px-2.5 py-1 rounded border border-border">18–24: 24%</span>
-              <span className="bg-background px-2.5 py-1 rounded border border-border">35–44: 18%</span>
+              <span className="bg-background px-2.5 py-1 rounded border border-border text-primary font-semibold">25–34: 40%</span>
+              <span className="bg-background px-2.5 py-1 rounded border border-border">18–24: 18%</span>
+              <span className="bg-background px-2.5 py-1 rounded border border-border">35–44: 20%</span>
             </div>
           </motion.div>
 
