@@ -30,14 +30,14 @@ const DEFAULT_SERVICES: ServiceOffering[] = [
   },
   {
     id: "s2",
-    title: "Custom Recipe Development & Styling",
+    title: "UGC Content Creation",
     subtitle: "Kitchen-Tested Culinary Magic",
-    description: "Original plant-forward, gluten-free, or healthy gourmet recipes tailored specifically to highlight your brand's product benefits and unique flavor profile.",
+    description: "Visually engaging content created specifically for brands to use across their own platforms. From product photography to short-form videos, I focus on creating natural, thoughtful content that showcases products in an approachable way.",
     deliverables: [
-      "Original Kitchen-Tested Written Recipe",
-      "High-Res Step-by-Step Food Imagery",
-      "Ingredient & Serving Guide",
-      "Perpetual Commercial Usage Rights"
+      "Product demonstrations and lifestyle videos",
+      "Recipe videos and food content",
+      "Product photography and creative stills",
+      "Raw footage, alternate hooks, and additional edits"
     ],
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668370521-sv4yj9nn.jpg?_wi=1",
     imageAlt: "Healthy oatmeal with fresh fruits for breakfast",
