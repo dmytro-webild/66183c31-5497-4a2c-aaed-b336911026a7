@@ -22,8 +22,8 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     category: "Breakfast & Drinks",
     prepTime: "5 mins",
     description: "Creamy tropical smoothie packed with anti-inflammatory turmeric, ginger, organic coconut yogurt, and passionfruit.",
-    imageSrc: "https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Golden Turmeric & Passionfruit Smoothie in vertical 9:16 glass",
+    imageSrc: "https://img.b2bpic.net/free-photo/iced-passion-fruit-glass_1203-7178.jpg",
+    imageAlt: "Iced Passion fruit glass",
     tag: "Viral Recipe Reel"
   },
   {
@@ -32,8 +32,8 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     category: "Plant-Based",
     prepTime: "10 mins",
     description: "Sourdough toast topped with smashed avocado, toasted hemp seeds, radishes, and lemon zest olive oil drizzle.",
-    imageSrc: "https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Seeded avocado toast served vertically",
+    imageSrc: "https://img.b2bpic.net/free-photo/avocado-open-toast-with-avocado-slices-lemon-flax-seeds-sesame-seeds-black-bread-slices-top-view_2831-799.jpg",
+    imageAlt: "Avocado open toast with avocado slices, lemon, flax seeds, sesame seeds, black bread slices, top view",
     tag: "Brand Shoot"
   },
   {
@@ -42,8 +42,8 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     category: "Wellness Beverages",
     prepTime: "3 mins",
     description: "Ceremonial grade matcha whisked to perfection over house-made vanilla oat milk and ice.",
-    imageSrc: "https://images.pexels.com/photos/1813466/pexels-photo-1813466.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Iced matcha latte in 9:16 vertical glass",
+    imageSrc: "https://img.b2bpic.net/free-photo/green-matcha-tea-still-life_23-2150768959.jpg",
+    imageAlt: "Green matcha tea still life",
     tag: "Oatly Collab"
   },
   {
@@ -52,8 +52,8 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     category: "Healthy Bowls",
     prepTime: "8 mins",
     description: "Thick organic acai base layered with fresh dragonfruit, blueberries, almond butter, and cocoa nibs.",
-    imageSrc: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Vertical acai bowl styling",
+    imageSrc: "https://img.b2bpic.net/free-photo/ceramic-bowl-delicious-acai-brazilian-dessert_23-2149788570.jpg",
+    imageAlt: "Ceramic bowl of delicious acai brazilian dessert",
     tag: "Recipe Dev"
   },
   {
@@ -62,8 +62,8 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     category: "Quick Lunches",
     prepTime: "15 mins",
     description: "Warm quinoa, roasted sweet potatoes, crispy chickpeas, and avocado tossed in green goddess herb dressing.",
-    imageSrc: "https://images.pexels.com/photos/1640770/pexels-photo-1640770.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Vertical green goddess salad bowl",
+    imageSrc: "https://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg",
+    imageAlt: "Wooden bowl with salad",
     tag: "Featured"
   }
 ];
