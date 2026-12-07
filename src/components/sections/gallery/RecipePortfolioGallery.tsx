@@ -21,7 +21,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     categoryLabel: "Smoothie Bowl",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668204245-r4cx8jwh.jpg",
     imageAlt: "Smoothies pineapple with lime",
-    brandPartner: "Nutiva"
+    brandPartner: ""
   },
   {
     id: "r2",
