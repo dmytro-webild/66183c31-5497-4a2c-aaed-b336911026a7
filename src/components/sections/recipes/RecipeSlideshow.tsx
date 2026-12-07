@@ -52,7 +52,7 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     category: "Healthy Bowls",
     prepTime: "8 mins",
     description: "Thick organic acai base layered with fresh dragonfruit, blueberries, almond butter, and cocoa nibs.",
-    imageSrc: "https://img.b2bpic.net/free-photo/ceramic-bowl-delicious-acai-brazilian-dessert_23-2149788570.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796667897578-2ax4vdjh.jpg",
     imageAlt: "Ceramic bowl of delicious acai brazilian dessert",
     tag: "Recipe Dev"
   },
