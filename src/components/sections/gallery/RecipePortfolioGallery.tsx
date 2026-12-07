@@ -114,7 +114,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Spiced Chickpea & Avocado Bowl",
     category: "bowls",
     categoryLabel: "Nourish Bowls",
-    imageSrc: "https://img.b2bpic.net/free-photo/delicious-chickpea-salad-with-avocado-feta-cheese-top-view_114579-9733.jpg",
+    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684972239-rzanc54t.mp4",
     imageAlt: "Delicious chickpea salad with avocado and feta cheese, top view",
     prepTime: "20 MIN",
     likes: 165,
