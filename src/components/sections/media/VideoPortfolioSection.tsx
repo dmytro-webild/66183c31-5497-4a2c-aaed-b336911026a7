@@ -70,7 +70,7 @@ type VideoPortfolioSectionProps = {
 
 export default function VideoPortfolioSection({
   label = "",
-  title = "Short-Form Video Reels & Viral Brand Content",
+  title = "A Little More in Motion",
   videos = DEFAULT_VIDEOS
 }: VideoPortfolioSectionProps) {
   const [activeVideo, setActiveVideo] = useState<VideoPortfolioItem | null>(null);
@@ -90,7 +90,7 @@ export default function VideoPortfolioSection({
             </h2>
           </div>
           <a href="#contact" className="btn-secondary">
-            <p className="btn-label">Inquire Video Campaign</p>
+            <p className="btn-label"></p>
           </a>
         </div>
 
