@@ -32,7 +32,7 @@ export default function HomePage() {
           primaryButton={{ text: "Work With Kathy", href: "#contact" }}
           imageSrc="https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796672466237-tikqzw2i.jpg"
           imageAlt="Portrait of beautiful brunette woman in the kitchen wearing bathrobe chopping vegetables on board"
-          leftLabel="Los Angeles, CA"
+          leftLabel="@kathyfitandwell "
           rightLabel="hello@kathyfitandwell.com"
           instagramHandle="@kathyfitandwell"
           email="hello@kathyfitandwell.com"
