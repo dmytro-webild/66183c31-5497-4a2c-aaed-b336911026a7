@@ -66,7 +66,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     categoryLabel: "Raw Dessert",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668279765-xcp73t5f.jpg",
     imageAlt: "delicious baked cake with pink cream and chocolates on light, cake biscuit sweet bake cream",
-    brandPartner: "Hu Kitchen"
+    brandPartner: ""
   }
 ];
 
