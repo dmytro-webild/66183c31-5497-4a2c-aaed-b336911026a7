@@ -27,18 +27,18 @@ type PricingWorkshopTicketsProps = {
 };
 
 const DEFAULT_ITEMS: Ticket[] = [
-  { label: "Saturday class", name: "Burger Lab", price: "$65", period: "per person", features: ["Two hours with our chef", "Your own smash burger", "A drink on us"], cta: { text: "Book a seat", href: "#" } },
-  { label: "Weekend table", name: "Brunch Feast", price: "$48", period: "per person", features: ["Four shared courses", "Bottomless coffee", "Seats up to ten"], cta: { text: "Book a table", href: "#" }, featured: true },
-  { label: "Morning class", name: "Laminated Dough", price: "$80", period: "per person", features: ["Croissants from scratch", "Take home a dozen", "Small groups of eight"], cta: { text: "Book a seat", href: "#" } },
+  { label: "Content Starter", name: "Social Content Pack", price: "Custom", period: "per project", features: ["2 High-Res Recipe Reels", "5 Styled Food Photos", "Full Social Usage Rights", "Cross-Platform Tagging"], cta: { text: "Inquire Now", href: "#contact-reserve-form" } },
+  { label: "Full Campaign", name: "Brand Ambassador Pack", price: "Custom", period: "per campaign", features: ["Dedicated Recipe Development", "3 Video Reels + Story Series", "10 High-Res Editorial Photos", "30-Day Digital Ad Usage Rights", "Monthly Audience Insights"], cta: { text: "Partner With Me", href: "#contact-reserve-form" }, featured: true },
+  { label: "Recipe Rights", name: "Custom Recipe Creation", price: "Custom", period: "per recipe", features: ["Original Kitchen-Tested Recipe", "Full Ingredient Guide", "5 Hero Recipe Photos", "Perpetual Commercial Rights"], cta: { text: "Request Quote", href: "#contact-reserve-form" } },
 ];
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const PricingWorkshopTickets = ({
-  label = "Workshops",
-  title = "Workshops and set menus",
-  description = "Pull up a stool, roll up your sleeves, then eat what you made.",
-  featuredTag = "/Most booked",
+  label = "Collaboration Packages",
+  title = "Brand Partnership & Content Creation Packages",
+  description = "Tailored content creation packages designed to elevate your food or wellness brand with authentic recipes and high-converting visual assets.",
+  featuredTag = "Most Requested",
   items = DEFAULT_ITEMS,
   ariaLabel,
   className,

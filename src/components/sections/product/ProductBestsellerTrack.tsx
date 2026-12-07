@@ -23,12 +23,12 @@ type ProductBestsellerTrackProps = {
 const px = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;
 
 const DEFAULT_ITEMS: Dish[] = [
-  { name: "Double smash", price: "$16", imageSrc: px(1639557) },
-  { name: "Grain bowl", price: "$14", imageSrc: px(1640777) },
-  { name: "Honey stack", price: "$12", imageSrc: px(357573) },
-  { name: "Burger and fries", price: "$18", imageSrc: px(3219547) },
-  { name: "Green bowl", price: "$13", imageSrc: px(1410235) },
-  { name: "Loaded fries", price: "$8", imageSrc: px(1893555) },
+  { name: "Golden Turmeric Smoothie", price: "Recipe Reel", imageSrc: px(1640777) },
+  { name: "Seeded Avocado Toast", price: "Brand Photo", imageSrc: px(1410235) },
+  { name: "Wild Mushroom Grain Bowl", price: "Recipe Dev", imageSrc: px(357573) },
+  { name: "Plant-Based Matcha Latte", price: "Video Reel", imageSrc: px(1813466) },
+  { name: "Citrus Berry Harvest Tart", price: "Food Styling", imageSrc: px(3171837) },
+  { name: "Green Goddess Nourish Bowl", price: "Sponsored", imageSrc: px(1893555) },
 ];
 
 const DishCard = ({ item, index, trackX }: { item: Dish; index: number; trackX: MotionValue<number> }) => {
@@ -84,10 +84,10 @@ const DishCard = ({ item, index, trackX }: { item: Dish; index: number; trackX: 
 };
 
 const ProductBestsellerTrack = ({
-  label = "/Our bestsellers",
-  title = "The corner that is always up to something in the most delicious way",
+  label = "/Featured recipe portfolio",
+  title = "Artfully created recipes & high-converting brand culinary content",
   items = DEFAULT_ITEMS,
-  button = { text: "View food menu", href: "#menu" },
+  button = { text: "Explore Creator Portfolio", href: "#gallery-corner-masks" },
   ariaLabel,
   className,
 }: ProductBestsellerTrackProps) => {

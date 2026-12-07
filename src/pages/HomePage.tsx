@@ -18,22 +18,24 @@ export default function HomePage() {
           "https://img.b2bpic.net/free-photo/making-pasta_23-2147985213.jpg",
           "https://img.b2bpic.net/free-photo/healthy-fruits-natural-smoothie_23-2148574142.jpg"
         ]}
-        label="/ Plating mindful meals"
-        caption="/ Simple recipes & daily wellness"
+        label="/ Food Content Creator & Recipe Developer"
+        caption="/ Editorial food photography & brand content"
       />
 
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
-          title="Simple Recipes"
-          description="Simple recipes, wholesome habits, and bright lifestyle storytelling curated by Kathy."
-          imageSrc="https://img.b2bpic.net/free-photo/healthy-fruits-natural-smoothie_23-2148574142.jpg"
-          imageAlt="fresh fruit and smoothie ingredients"
+          title="KathyFit&Well"
+          description="Healthy food content creator, recipe developer & food stylist. Crafting editorial recipe content & high-converting short-form videos for brands."
+          imageSrc="https://img.b2bpic.net/free-photo/young-woman-making-salad-kitchen_1303-20192.jpg"
+          imageAlt="Young woman making salad at the kitchen"
           leftLabel="/Los Angeles, CA"
-          rightLabel="/Scroll down"
+          rightLabel="/Content Creator & Recipe Developer"
           marquee={[
-            "Simple Recipes",
-            "Wholesome Habits",
-            "Lifestyle Creator"
+            "Recipe Developer",
+            "Food Content Creator",
+            "Brand Collaborations",
+            "Short-Form Video",
+            "Editorial Food Styling"
           ]}
           introDelay={3}
           handoff
@@ -42,60 +44,60 @@ export default function HomePage() {
 
       <div id="product" data-webild-section="ProductBestsellerTrack" data-webild-section-id="ProductBestsellerTrack-1" data-section="product" data-scene>
         <ProductBestsellerTrack
-          label="/Featured recipes"
-          title="Wholesome plates designed for effortless everyday wellness"
+          label="/Featured recipe portfolio"
+          title="Artfully created recipes & high-converting brand culinary content"
           items={[
             {
-              name: "Kiwi Chia Bowl",
-              price: "10 mins",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-little-cake-slice-with-apricots-inside-plate-light-background-cake-biscuit-sugar-sweet-bake-dough_140725-22857.jpg",
-              imageAlt: "Top view little cake slice with apricots inside plate on the light background cake biscuit sugar sweet bake dough"
+              name: "Golden Turmeric Smoothie Bowl",
+              price: "Recipe Reel",
+              imageSrc: "https://img.b2bpic.net/free-photo/pumpkin-soup-white_501050-239.jpg",
+              imageAlt: "Pumpkin soup on white"
             },
             {
-              name: "Steamed Greens",
-              price: "15 mins",
-              imageSrc: "https://img.b2bpic.net/free-photo/organic-broccoli-with-leaves-white-table_114579-76132.jpg",
-              imageAlt: "Organic broccoli with leaves on white table."
+              name: "Crispy Seeded Avocado Toast",
+              price: "Brand Photo",
+              imageSrc: "https://img.b2bpic.net/free-photo/various-toasts-with-veggie-cream-plate_23-2148698708.jpg",
+              imageAlt: "Various toasts with veggie cream on plate"
             },
             {
-              name: "Roasted Pumpkin",
-              price: "25 mins",
-              imageSrc: "https://img.b2bpic.net/free-photo/onions-pumpkin-arrangement_23-2148934789.jpg",
-              imageAlt: "pumpkin and onions on table"
+              name: "Wild Mushroom & Grain Bowl",
+              price: "Recipe Dev",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-mushroom-soup-with-fresh-mushrooms-dark-space_140725-75755.jpg",
+              imageAlt: "Top view delicious mushroom soup with fresh mushrooms on dark space"
             },
             {
-              name: "Wild Mushroom Soup",
-              price: "20 mins",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-mushroom-soup-with-seasonings-dark-desk_140725-75771.jpg",
-              imageAlt: "mushroom soup with seasonings"
+              name: "Creamy Plant Matcha Latte",
+              price: "Video Reel",
+              imageSrc: "https://img.b2bpic.net/free-photo/bowl-with-matcha-green-tea-with-foam-gray-stone-surface_166373-877.jpg",
+              imageAlt: "Bowl with matcha green tea with foam on a gray stone surface"
             },
             {
-              name: "Lemon Layer Cake",
-              price: "30 mins",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-creamy-cake-with-lemon-candies-white-background-biscuit-cream-cake-tea-candy_140725-96369.jpg",
-              imageAlt: "creamy cake with lemon slices"
+              name: "Citrus Berry Harvest Tart",
+              price: "Food Styling",
+              imageSrc: "https://img.b2bpic.net/free-photo/homemade-delicious-rustic-summer-berry-tartles_114579-10242.jpg",
+              imageAlt: "Homemade delicious rustic summer berry tartles"
             },
             {
-              name: "Berry Harvest Mix",
-              price: "5 mins",
-              imageSrc: "https://img.b2bpic.net/free-photo/various-healthy-fruits-wooden-table-top_23-2147877136.jpg",
-              imageAlt: "assorted healthy fruits on table"
+              name: "Fresh Antioxidant Berry Bowl",
+              price: "Brand Shoot",
+              imageSrc: "https://img.b2bpic.net/free-photo/delicious-sweet-acai-bowl-arrangement_23-2149186008.jpg",
+              imageAlt: "Delicious sweet açai bowl arrangement"
             },
             {
-              name: "Green Power Bowl",
-              price: "5 mins",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-sauce-sauce-tomatoes-onion-lemon-oil-bottle-garlic-cream-notebook_140725-73787.jpg",
-              imageAlt: "kiwi halves on a plate"
+              name: "Green Goddess Nourish Bowl",
+              price: "Recipe Reel",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-fresh-salad-with-fried-egg_181624-25458.jpg",
+              imageAlt: "Top view of the fresh salad with a fried egg"
             },
             {
-              name: "Roasted Veg Bowl",
-              price: "20 mins",
-              imageSrc: "https://img.b2bpic.net/free-photo/healthy-food-composition-with-elegant-style_23-2147992932.jpg",
-              imageAlt: "bowls of roasted vegetables"
+              name: "Roasted Summer Veggie Bowl",
+              price: "Sponsored",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-fresh-salad-with-arugula-avocado-tomato_141793-4608.jpg",
+              imageAlt: "Front view fresh salad with arugula avocado and tomato"
             }
           ]}
           button={{
-            text: "Explore recipes",
+            text: "Explore Creator Portfolio",
             href: "#gallery-corner-masks"
           }}
         />
@@ -104,29 +106,30 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutScatteredPolaroids" data-webild-section-id="AboutScatteredPolaroids-1" data-section="about">
         <AboutScatteredPolaroids
           label="Meet Kathy"
-          title="Healthy living made simple and beautiful"
+          title="Healthy food storytelling driven by flavor, aesthetics, and authentic brand partnerships"
           items={[
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796654505840-q6b2hpq6.jpg",
-              caption: "Simple snack inspiration",
-              sticker: "wholesome habits"
+              caption: "Vibrant recipe development",
+              sticker: "food-first"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/mixed-sliced-fruit_1339-8450.jpg",
-              caption: "Everyday vibrant nourishment"
+              imageSrc: "https://img.b2bpic.net/free-photo/pleased-young-female-gardener-wearing-gardening-hat-holding-vegetable-basket-showing-look-gesture-with-tomato_141793-126787.jpg",
+              caption: "Short-form video creation",
+              sticker: "150K+ reach"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/roasted-sausage-vegetables-pan_140725-1279.jpg",
-              caption: "Easy dinner recipes",
-              sticker: "made with care"
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-young-woman-posing-kitchen_1153-5088.jpg",
+              caption: "Editorial food styling",
+              sticker: "crafted with care"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-tasty-dessert-cup-appetizing-herbal-tea-bowls-chocolate-cream-colorful-candies-herbs-strawberries-dark-table_140725-111800.jpg",
-              caption: "Morning routine rituals"
+              imageSrc: "https://img.b2bpic.net/free-photo/female-product-photographer-studio_23-2148970224.jpg",
+              caption: "Daily healthy lifestyle content"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-asparagus-with-salad_23-2148622386.jpg",
-              caption: "Real food philosophy"
+              imageSrc: "https://img.b2bpic.net/free-photo/assortment-fresh-sushi-rolls-nigiri-dark-plate-with-chopsticks_84443-91533.jpg",
+              caption: "Brand campaign visual assets"
             }
           ]}
         />
@@ -134,41 +137,44 @@ export default function HomePage() {
 
       <div id="gallery-corner-masks" data-webild-section="GalleryCornerMasks" data-webild-section-id="GalleryCornerMasks-1" data-section="gallery-corner-masks">
         <GalleryCornerMasks
-          label="Portfolio"
-          title="Plates, clips, and everyday moments"
-          ariaLabel="KathyFit&Well food photography and video portfolio"
+          label="Brand Content & Media"
+          title="Editorial food photography, short-form video reels, & brand visual assets"
+          ariaLabel="KathyFit&Well brand content portfolio and recipe media"
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/glass-water-with-vegetable-leaves-white-surface_181624-5545.jpg",
-              imageAlt: "glass of water with vegetable leaves on a white surface",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-cream-cake-with-fruits-toys_140725-133249.jpg",
+              imageAlt: "Top view delicious cream cake with fruits and toys",
               caption: "Morning Matcha Reel"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-oatmeal-bowl-with-raspberries-wooden-tray_23-2147916199.jpg",
-              imageAlt: "Close-up of oatmeal bowl with raspberries on wooden tray"
+              imageSrc: "https://img.b2bpic.net/free-photo/female-food-blogger-streaming-home_23-2148771608.jpg",
+              imageAlt: "Female food blogger streaming at home",
+              caption: "Raspberry Oat Bowl Shoot"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/mature-smiling-tattoo-woman-eating-salad-fruits-vegetables-attractive-mature-woman-with-fresh-green-fruit-salad-home-senior-woman-apron-standing-kitchen-counter-relaxing-house_609648-2972.jpg",
-              imageAlt: "Mature smiling tattoo woman eating salad fruits and vegetables Attractive mature woman with fresh green fruit salad at home Senior woman apron standing in the kitchen counter relaxing in house",
-              caption: "Garden Fresh Shoot"
+              imageSrc: "https://img.b2bpic.net/free-photo/root-vegetables-ingredients-making-salad-from-vegetables-baked-oven-healthy-food_127032-2931.jpg",
+              imageAlt: "Root vegetables and ingredients for making salad from vegetables baked in the oven Healthy food",
+              caption: "Kitchen Creative Session"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/happy-young-woman-looking-her-husband-cooking-broccoli-frying-pan_23-2147947707.jpg",
-              imageAlt: "Happy young woman looking at her husband cooking broccoli in frying pan"
+              imageSrc: "https://img.b2bpic.net/free-photo/mobile-phone-ingredients-baked-oval-bread-plate-against-wooden-backdrop_23-2147975093.jpg",
+              imageAlt: "Mobile phone; ingredients and baked oval bread on plate against wooden backdrop",
+              caption: "Cooking Reel Production"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/vegetarian-buddha-bowl-with-fresh-vegetable-salad-chickpea_1150-42369.jpg",
-              imageAlt: "Vegetarian Buddha bowl with fresh vegetable salad and chickpea.",
-              caption: "Salad & Grain Art"
+              imageSrc: "https://img.b2bpic.net/free-photo/buddha-bowl-with-healthy-vegetables-plate-closeup_1220-7632.jpg",
+              imageAlt: "Buddha bowl with healthy vegetables on plate Closeup",
+              caption: "Buddha Bowl Brand Shoot"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-woman-learning-make-sushi_23-2151202909.jpg",
-              imageAlt: "High angle woman learning to make sushi"
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-studio-endorsing-laptop-from-brand-sponsoring-video_482257-121783.jpg",
+              imageAlt: "Woman in studio endorsing laptop from brand sponsoring video",
+              caption: "Culinary Styling Masterclass"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-broccoli-potatoes-tomatoes-fresh-ripe-brown-desk-grey-floor_140725-13186.jpg",
-              imageAlt: "top view broccoli potatoes tomatoes fresh ripe on the brown desk on the grey floor",
-              caption: "Market Produce Stills"
+              imageSrc: "https://img.b2bpic.net/free-photo/businesswoman-working-home-quarantine_1157-34049.jpg",
+              imageAlt: "Businesswoman working at home on quarantine",
+              caption: "Organic Produce Stills"
             }
           ]}
         />
@@ -176,42 +182,42 @@ export default function HomePage() {
 
       <div id="services" data-webild-section="FeaturesStackedOffers" data-webild-section-id="FeaturesStackedOffers-1" data-section="services" data-scene>
         <FeaturesStackedOffers
-          label="Growth & Services"
-          title="Real engagement, thoughtful partnerships"
+          label="Creator Services"
+          title="High-impact video content, custom recipe development, and brand partnerships"
           items={[
             {
-              title: "Video Content",
-              description: "High-energy short-form Reels and TikToks highlighting wholesome recipes, healthy living tips, and authentic brand integrations.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-jam-with-ingredients-table_23-2147877242.jpg",
-              imageAlt: "Close-up of jam with ingredients on table",
+              title: "Short-Form Video Content",
+              description: "High-energy short-form Reels, TikToks, and UGC videos highlighting wholesome recipes, healthy living tips, and authentic brand integrations.",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-cooked-italian-pasta-with-meat-different-seasonings-blue-surface_140725-61962.jpg",
+              imageAlt: "Top view cooked italian pasta with meat and different seasonings on the blue surface",
               detailSrc: "https://img.b2bpic.net/free-photo/overhead-view-tomatoes-grapes-smoked-sausages-cheese-platter-with-bread-slices_23-2148162068.jpg",
-              detailAlt: "An overhead view of tomatoes, grapes, smoked sausages and cheese platter with bread slices",
+              detailAlt: "Overhead food platter arrangement for social video",
               cta: {
                 text: "Work together",
                 href: "#contact-reserve-form"
               }
             },
             {
-              title: "Recipe Creation",
-              description: "Custom plant-focused and wellness-inspired recipes paired with vibrant, styled food photography ready for brand campaigns.",
-              imageSrc: "https://img.b2bpic.net/free-photo/plate-with-salad-toast-bread_23-2148515367.jpg",
-              imageAlt: "Plate with salad and toast bread",
+              title: "Recipe Development",
+              description: "Custom plant-focused and wellness-inspired recipes designed specifically for your brand, paired with vibrant, styled food photography.",
+              imageSrc: "https://img.b2bpic.net/free-photo/healthy-food-lunch-boxes-top-view_23-2149060410.jpg",
+              imageAlt: "Healthy food lunch boxes top view",
               detailSrc: "https://img.b2bpic.net/free-photo/kiwi-slices-marmalade-candies-wooden-plate_114579-32911.jpg",
-              detailAlt: "Kiwi slices and marmalade candies on wooden plate. ",
+              detailAlt: "Fresh kiwi slices and food styling details",
               cta: {
-                text: "Get in touch",
+                text: "Request recipe dev",
                 href: "#contact-reserve-form"
               }
             },
             {
-              title: "Partnerships",
-              description: "Long-term ambassador collaborations, sponsored social posts, and product storytelling reaching over 150K monthly wellness enthusiasts.",
-              imageSrc: "https://img.b2bpic.net/free-photo/female-chef-mixing-ingredients-bowl_23-2148491237.jpg",
-              imageAlt: "Female chef mixing ingredients in bowl",
+              title: "Brand Partnerships",
+              description: "Integrated sponsored posts, dedicated campaign series, and long-term brand ambassador collaborations reaching over 150K monthly health-conscious followers.",
+              imageSrc: "https://img.b2bpic.net/free-photo/happy-business-woman-white-shirt_23-2148095748.jpg",
+              imageAlt: "Happy business woman in white shirt",
               detailSrc: "https://img.b2bpic.net/free-photo/front-view-lemon-cocktails-with-ice-white-table-citrus-drink-juice-cocktail_140725-124830.jpg",
-              detailAlt: "Front view lemon cocktails with ice on white table citrus drink juice cocktail",
+              detailAlt: "Vibrant citrus drinks for brand campaign",
               cta: {
-                text: "Partner with me",
+                text: "Partner with Kathy",
                 href: "#contact-reserve-form"
               }
             }
@@ -221,54 +227,58 @@ export default function HomePage() {
 
       <div id="pricing-workshop-tickets" data-webild-section="PricingWorkshopTickets" data-webild-section-id="PricingWorkshopTickets-1" data-section="pricing-workshop-tickets">
         <PricingWorkshopTickets
-          label="Live Classes"
-          title="Interactive Wellness Workshops"
-          description="Join live virtual cooking sessions and content creation masterclasses hosted by Kathy."
-          featuredTag="Popular Class"
+          label="Collaboration Packages"
+          title="Brand Partnership & Content Creation Packages"
+          description="Tailored content packages designed to elevate your food or wellness brand with authentic recipes and high-converting visual assets."
+          featuredTag="Most Requested"
           items={[
             {
-              label: "Virtual Session",
-              name: "Simple Meal Prep Class",
-              price: "$45",
-              period: "per ticket",
+              label: "Content Starter",
+              name: "Social Content Pack",
+              price: "Custom",
+              period: "per project",
               features: [
-                "90-min live cook-along",
-                "Downloadable recipe card",
-                "Q&A session with Kathy"
+                "2 High-Res Recipe Reels / TikToks",
+                "5 Styled Food Photographs",
+                "Full Social Usage Rights",
+                "Cross-Platform Tagging & Reach"
               ],
               cta: {
-                text: "Reserve spot",
+                text: "Inquire Now",
                 href: "#contact-reserve-form"
               }
             },
             {
-              label: "Group Workshop",
-              name: "Wholesome Food Styling",
-              price: "$75",
-              period: "per ticket",
+              label: "Full Campaign",
+              name: "Brand Ambassador Pack",
+              price: "Custom",
+              period: "per campaign",
               features: [
-                "2-hour interactive video",
-                "Plating and lighting guide",
-                "Direct photo feedback"
+                "Dedicated Recipe Development",
+                "3 Video Reels + Story Series",
+                "10 High-Res Editorial Photos",
+                "30-Day Digital Ad Usage Rights",
+                "Monthly Audience Insights Report"
               ],
               cta: {
-                text: "Reserve spot",
+                text: "Partner With Me",
                 href: "#contact-reserve-form"
               },
               featured: true
             },
             {
-              label: "Brand Masterclass",
-              name: "Creator Strategy Class",
-              price: "$120",
-              period: "per seat",
+              label: "Recipe Rights",
+              name: "Custom Recipe Creation",
+              price: "Custom",
+              period: "per recipe",
               features: [
-                "Short video workflow",
-                "Recipe development guide",
-                "Partnership strategy"
+                "Original Kitchen-Tested Recipe",
+                "Full Ingredient & Step Guide",
+                "5 Hero Recipe Photos",
+                "Perpetual Commercial Rights"
               ],
               cta: {
-                text: "Reserve spot",
+                text: "Request Quote",
                 href: "#contact-reserve-form"
               }
             }
@@ -278,26 +288,26 @@ export default function HomePage() {
 
       <div id="contact-reserve-form" data-webild-section="ContactReserveForm" data-webild-section-id="ContactReserveForm-1" data-section="contact-reserve-form">
         <ContactReserveForm
-          label="Contact Kathy"
-          title="Let's create together"
-          description="Have a campaign or recipe project in mind? Send a message or request my full media kit."
-          submitText="Send message"
-          successText="Thanks! I will get back to you shortly."
-          sendingText="Sending..."
+          label="Brand Inquiries"
+          title="Let's create something delicious"
+          description="Interested in brand partnerships, UGC video campaigns, or recipe development? Send a message to request my media kit and rate sheet."
+          submitText="Send Inquiry"
+          successText="Thanks! I will get back to you within 24-48 hours."
+          sendingText="Sending inquiry..."
           errorText="Not sent, please try again"
           details={[
             "hello@kathyfitandwell.com",
             "Los Angeles, CA",
-            "Mon - Fri: 9:00 - 17:00"
+            "Mon - Fri: 9:00 - 17:00 PST"
           ]}
-          imageAlt="Fresh fruits and wholesome smoothie ingredients"
+          imageAlt="Fresh healthy food ingredients and editorial smoothie styling"
           stickerText="let's collaborate"
           labels={{
-            name: "Your Name",
-            email: "Email Address",
-            date: "Estimated Date",
-            guests: "Brand or Company",
-            note: "Project Details"
+            name: "Your Name / Brand Contact",
+            email: "Business Email",
+            date: "Target Launch Date",
+            guests: "Company or Brand Name",
+            note: "Project Details & Deliverables"
           }}
         />
       </div>

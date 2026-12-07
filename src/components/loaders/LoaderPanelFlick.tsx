@@ -45,8 +45,8 @@ const measurePanels = () => {
 
 const LoaderPanelFlick = ({
   images = DEFAULT_IMAGES,
-  label = "/Warming the grill",
-  caption = "/Fresh buns daily",
+  label = "/ Food Content Creator & Recipe Developer",
+  caption = "/ Editorial food photography & brand content",
   onComplete,
   liftAt = 2.1,
   doneAt = 3.45,

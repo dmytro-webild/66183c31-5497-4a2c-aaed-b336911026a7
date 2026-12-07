@@ -22,11 +22,11 @@ type AboutScatteredPolaroidsProps = {
 const px = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;
 
 const defaultItems: Photo[] = [
-  { imageSrc: px(774909), caption: "Irresistibly good", sticker: "made with care" },
-  { imageSrc: px(1410235), caption: "Vegan? Keto? All served", sticker: "fresh and local" },
-  { imageSrc: px(1813466), caption: "Coffee all day" },
-  { imageSrc: px(1639557), caption: "Toasted to order" },
-  { imageSrc: px(3171837), caption: "Bring the whole table" },
+  { imageSrc: px(774909), caption: "Vibrant recipe development", sticker: "food-first" },
+  { imageSrc: px(1410235), caption: "Short-form video creation", sticker: "150K+ reach" },
+  { imageSrc: px(1813466), caption: "Editorial food styling" },
+  { imageSrc: px(1639557), caption: "Daily healthy lifestyle content" },
+  { imageSrc: px(3171837), caption: "Brand campaign visual assets" },
 ];
 
 const slots = [
@@ -59,8 +59,8 @@ const Drift = ({ speed, className, style, children }: DriftProps) => {
 };
 
 const AboutScatteredPolaroids = ({
-  label = "Why toasted buns?",
-  title = "Everything you enjoy, toasted exactly how you like it, with a smirk on the side",
+  label = "Meet Kathy",
+  title = "Healthy food storytelling driven by flavor, aesthetics, and authentic brand partnerships",
   items = defaultItems,
   ariaLabel,
   className,
