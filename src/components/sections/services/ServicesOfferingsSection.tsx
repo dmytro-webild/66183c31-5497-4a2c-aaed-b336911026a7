@@ -39,7 +39,7 @@ const DEFAULT_SERVICES: ServiceOffering[] = [
       "Ingredient & Serving Guide",
       "Perpetual Commercial Usage Rights"
     ],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668448106-x8eskbrq.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668370521-sv4yj9nn.jpg",
     imageAlt: "Healthy oatmeal with fresh fruits for breakfast",
     iconName: "utensils"
   },
