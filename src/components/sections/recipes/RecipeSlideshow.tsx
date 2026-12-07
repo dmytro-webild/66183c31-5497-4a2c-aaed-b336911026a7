@@ -201,7 +201,7 @@ export default function RecipeSlideshow({
                     href="#contact"
                     className="btn-primary"
                   >
-                    <p className="btn-label">Request Full Recipe / Content Pack</p>
+                    <p className="btn-label"></p>
                   </a>
                   <a
                     href="https://instagram.com/kathyfitandwell"
