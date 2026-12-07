@@ -69,7 +69,7 @@ type VideoPortfolioSectionProps = {
 };
 
 export default function VideoPortfolioSection({
-  label = "/Brand Content & Media Portfolio",
+  label = "",
   title = "Short-Form Video Reels & Viral Brand Content",
   videos = DEFAULT_VIDEOS
 }: VideoPortfolioSectionProps) {
