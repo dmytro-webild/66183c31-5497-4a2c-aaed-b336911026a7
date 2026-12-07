@@ -48,7 +48,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     categoryLabel: "Superfood Bowl",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668257102-azisejn8.jpg",
     imageAlt: "Delicious and healthy smoothie bowl with fresh fruit",
-    brandPartner: "Sambazon"
+    brandPartner: ""
   },
   {
     id: "r5",
