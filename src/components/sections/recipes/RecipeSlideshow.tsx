@@ -1,187 +1,231 @@
-import { useState, useEffect, useCallback, useRef } from "react";
-import { motion } from "motion/react";
+import { useState, useEffect } from "react";
+import { motion, AnimatePresence, useReducedMotion } from "motion/react";
 import Media from "@/components/kit/Media";
-import { ChevronLeft, ChevronRight, Sparkles } from "lucide-react";
+import ToastedSticker from "@/components/kit/ToastedSticker";
+import { ChevronLeft, ChevronRight, Clock, Sparkles } from "lucide-react";
 
-export type RecipeImageItem = {
+export type RecipeItem = {
   id: string;
+  title: string;
+  category: string;
+  prepTime: string;
+  description: string;
   imageSrc: string;
   imageAlt: string;
+  tag?: string;
 };
 
-const RECIPE_PICS: RecipeImageItem[] = [
+const DEFAULT_RECIPES: RecipeItem[] = [
   {
     id: "1",
+    title: "Golden Turmeric & Passionfruit Smoothie",
+    category: "Breakfast & Drinks",
+    prepTime: "5 mins",
+    description: "Creamy tropical smoothie packed with anti-inflammatory turmeric, ginger, organic coconut yogurt, and passionfruit.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668615372-f28k0xv5.jpg",
-    imageAlt: "Passionfruit turmeric smoothie"
+    imageAlt: "Iced Passion fruit glass",
+    tag: ""
   },
   {
     id: "2",
+    title: "Crispy Seeded Avocado Toast with Microgreens",
+    category: "Plant-Based",
+    prepTime: "10 mins",
+    description: "Sourdough toast topped with smashed avocado, toasted hemp seeds, radishes, and lemon zest olive oil drizzle.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796667931329-yzfvox02.jpg",
-    imageAlt: "Crispy seeded avocado toast"
+    imageAlt: "Avocado open toast with avocado slices, lemon, flax seeds, sesame seeds, black bread slices, top view",
+    tag: ""
   },
   {
     id: "3",
+    title: "Creamy Iced Matcha Oat Milk Latte",
+    category: "Wellness Beverages",
+    prepTime: "3 mins",
+    description: "Ceremonial grade matcha whisked to perfection over house-made vanilla oat milk and ice.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796654505840-q6b2hpq6.jpg",
-    imageAlt: "Iced matcha oat milk latte"
+    imageAlt: "Green matcha tea still life",
+    tag: ""
   },
   {
     id: "4",
+    title: "Wild Berry Antioxidant Acai Bowl",
+    category: "Healthy Bowls",
+    prepTime: "8 mins",
+    description: "Thick organic acai base layered with fresh dragonfruit, blueberries, almond butter, and cocoa nibs.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796667897578-2ax4vdjh.jpg",
-    imageAlt: "Wild berry acai bowl"
+    imageAlt: "Ceramic bowl of delicious acai brazilian dessert",
+    tag: ""
   },
   {
     id: "5",
+    title: "Green Goddess Nourish Buddha Bowl",
+    category: "Quick Lunches",
+    prepTime: "",
+    description: "Warm quinoa, roasted sweet potatoes, crispy chickpeas, and avocado tossed in green goddess herb dressing.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668560135-mf98hmof.png",
-    imageAlt: "Nourish buddha bowl"
+    imageAlt: "Wooden bowl with salad",
+    tag: ""
   }
 ];
 
-export type RecipeSlideshowProps = {
-  recipes?: RecipeImageItem[];
+type RecipeSlideshowProps = {
+  label?: string;
+  title?: string;
+  recipes?: RecipeItem[];
 };
 
 export default function RecipeSlideshow({
-  recipes = RECIPE_PICS
+  label = "",
+  title = "",
+  recipes = DEFAULT_RECIPES
 }: RecipeSlideshowProps) {
-  const [activeIndex, setActiveIndex] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
-  const total = recipes.length;
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const reduce = useReducedMotion();
 
-  const nextSlide = useCallback(() => {
-    setActiveIndex((prev) => (prev + 1) % total);
-  }, [total]);
+  const nextSlide = () => {
+    setCurrentIndex((prev) => (prev + 1) % recipes.length);
+  };
 
-  const prevSlide = useCallback(() => {
-    setActiveIndex((prev) => (prev - 1 + total) % total);
-  }, [total]);
+  const prevSlide = () => {
+    setCurrentIndex((prev) => (prev - 1 + recipes.length) % recipes.length);
+  };
 
   useEffect(() => {
-    if (isPaused) return;
+    if (reduce) return;
     const timer = setInterval(() => {
-      nextSlide();
-    }, 4000);
+      setCurrentIndex((prev) => (prev + 1) % recipes.length);
+    }, 6000);
     return () => clearInterval(timer);
-  }, [isPaused, nextSlide]);
+  }, [recipes.length, reduce]);
 
-  const touchStartX = useRef<number | null>(null);
-
-  const handleTouchStart = (e: React.TouchEvent) => {
-    touchStartX.current = e.touches[0].clientX;
-  };
-
-  const handleTouchEnd = (e: React.TouchEvent) => {
-    if (touchStartX.current === null) return;
-    const diffX = e.changedTouches[0].clientX - touchStartX.current;
-    if (Math.abs(diffX) > 40) {
-      if (diffX > 0) prevSlide();
-      else nextSlide();
-    }
-    touchStartX.current = null;
-  };
+  const current = recipes[currentIndex];
 
   return (
-    <section
-      id="recipe-slideshow"
-      className="relative bg-background py-[var(--section-space)] text-foreground overflow-hidden"
-    >
+    <section id="recipe-slideshow" className="relative bg-background py-[var(--section-space)] text-foreground overflow-hidden">
       <div className="w-[var(--container)] mx-auto">
-        {/* Carousel Backdrop Frame */}
-        <div
-          className="relative bg-tint-1/60 border border-border rounded-[var(--radius-card)] p-6 sm:p-10 md:p-14 overflow-hidden shadow-sm"
-          onMouseEnter={() => setIsPaused(true)}
-          onMouseLeave={() => setIsPaused(false)}
-          onTouchStart={handleTouchStart}
-          onTouchEnd={handleTouchEnd}
-        >
-          {/* Decorative background ambient glow */}
-          <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+          <div>
+            <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground mb-2">
+              {label}
+            </p>
+            <h2 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary max-w-2xl">
+              {title}
+            </h2>
+          </div>
+          <div className="flex items-center gap-3">
+            <button
+              onClick={prevSlide}
+              aria-label="Previous recipe slide"
+              className="w-11 h-11 rounded-full border border-border flex items-center justify-center hover:bg-tint-1 transition-colors text-primary"
+            >
+              <ChevronLeft className="w-5 h-5" />
+            </button>
+            <button
+              onClick={nextSlide}
+              aria-label="Next recipe slide"
+              className="w-11 h-11 rounded-full border border-border flex items-center justify-center hover:bg-tint-1 transition-colors text-primary"
+            >
+              <ChevronRight className="w-5 h-5" />
+            </button>
+          </div>
+        </div>
 
-          {/* 3D Perspective Gallery Container */}
-          <div className="relative min-h-[380px] sm:min-h-[460px] md:min-h-[520px] flex items-center justify-center [perspective:1200px]">
-            <div className="relative w-full max-w-xs sm:max-w-sm md:max-w-md aspect-[9/16] flex items-center justify-center">
-              {recipes.map((item, index) => {
-                let diff = index - activeIndex;
-                if (diff > total / 2) diff -= total;
-                if (diff < -total / 2) diff += total;
-
-                const isCenter = diff === 0;
-
-                return (
-                  <motion.div
-                    key={item.id}
-                    onClick={() => setActiveIndex(index)}
-                    animate={{
-                      x: `${diff * 58}%`,
-                      scale: isCenter ? 1 : Math.max(0.68, 1 - Math.abs(diff) * 0.16),
-                      rotateY: diff * -16,
-                      z: isCenter ? 0 : -Math.abs(diff) * 110,
-                      opacity: Math.max(0.25, 1 - Math.abs(diff) * 0.35),
-                    }}
-                    transition={{
-                      type: "spring",
-                      stiffness: 260,
-                      damping: 26
-                    }}
-                    style={{
-                      zIndex: 30 - Math.abs(diff) * 10,
-                      transformStyle: "preserve-3d"
-                    }}
-                    className={`absolute inset-0 cursor-pointer rounded-[var(--radius-image)] overflow-hidden border transition-all duration-300 ${
-                      isCenter
-                        ? "border-primary/50 shadow-2xl ring-1 ring-primary/30"
-                        : "border-border shadow-md hover:border-primary/30"
-                    }`}
-                  >
-                    <div className="relative size-full overflow-hidden bg-muted">
-                      <Media
-                        src={item.imageSrc}
-                        alt={item.imageAlt}
-                        className="size-full object-cover transition-transform duration-500 hover:scale-105"
-                      />
-                      {isCenter && (
-                        <div className="absolute top-3 right-3 pointer-events-none z-10 bg-background/80 backdrop-blur-md p-2 rounded-full border border-border text-primary shadow">
-                          <Sparkles className="w-4 h-4" />
-                        </div>
-                      )}
-                    </div>
-                  </motion.div>
-                );
-              })}
+        {/* Main Slideshow Container */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-tint-1 border border-border rounded-[var(--radius-card)] p-6 md:p-10 relative">
+          
+          {/* Vertical 9:16 Image Showcase Column */}
+          <div className="lg:col-span-5 relative">
+            <div className="relative aspect-[9/16] w-full max-w-[360px] mx-auto rounded-[var(--radius-image)] overflow-hidden border border-border shadow-sm">
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={current.id}
+                  initial={{ opacity: 0, scale: 0.96 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 1.04 }}
+                  transition={{ duration: 0.5 }}
+                  className="absolute inset-0 size-full"
+                >
+                  <Media
+                    src={current.imageSrc}
+                    alt={current.imageAlt}
+                    className="size-full object-cover"
+                  />
+                </motion.div>
+              </AnimatePresence>
+              {current.tag && (
+                <div className="absolute top-4 left-4 z-10">
+                  <span className="bg-primary text-primary-foreground font-mono text-[length:var(--text-label)] px-3 py-1.5 rounded-full uppercase tracking-[var(--label-tracking)] font-medium inline-flex items-center gap-1.5 shadow">
+                    <Sparkles className="w-3.5 h-3.5" />
+                    {current.tag}
+                  </span>
+                </div>
+              )}
+            </div>
+            {/* Decorative Sticker */}
+            <div className="absolute -bottom-4 -right-2 z-20 pointer-events-none hidden sm:block">
+              <ToastedSticker text="9:16 vertical" glyph="star" className="size-20" />
             </div>
           </div>
 
-          {/* Visual Controls & Pagination - Purely visual, NO TEXT */}
-          <div className="relative z-40 mt-8 sm:mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-border/40">
-            {/* Left/Right Navigation Buttons */}
-            <div className="flex items-center gap-3">
-              <button
-                onClick={prevSlide}
-                aria-label="Previous recipe slide"
-                className="w-12 h-12 rounded-full border border-border bg-background hover:bg-primary hover:text-primary-foreground text-primary shadow-sm hover:scale-105 active:scale-95 transition-all flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+          {/* Details & Copy Column */}
+          <div className="lg:col-span-7 flex flex-col justify-center gap-6">
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={current.id}
+                initial={{ opacity: 0, y: 16 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -16 }}
+                transition={{ duration: 0.4 }}
+                className="space-y-4"
               >
-                <ChevronLeft className="w-6 h-6" />
-              </button>
-              <button
-                onClick={nextSlide}
-                aria-label="Next recipe slide"
-                className="w-12 h-12 rounded-full border border-border bg-background hover:bg-primary hover:text-primary-foreground text-primary shadow-sm hover:scale-105 active:scale-95 transition-all flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
-              >
-                <ChevronRight className="w-6 h-6" />
-              </button>
-            </div>
+                <div className="flex items-center gap-4 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
+                  <span className="bg-background px-3 py-1 rounded-md border border-border text-foreground">
+                    {current.category}
+                  </span>
+                  <span className="inline-flex items-center gap-1">
+                    <Clock className="w-4 h-4" />
+                    {current.prepTime}
+                  </span>
+                </div>
 
-            {/* Pagination Dots */}
-            <div className="flex items-center gap-2">
-              {recipes.map((_, idx) => (
+                <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h2)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary">
+                  {current.title}
+                </h3>
+
+                <p className="text-[length:var(--text-body-lg)] text-muted-foreground leading-relaxed">
+                  {current.description}
+                </p>
+
+                <div className="pt-4 flex flex-wrap items-center gap-4">
+                  <a
+                    href="#contact"
+                    className="btn-primary"
+                  >
+                    <p className="btn-label"></p>
+                  </a>
+                  <a
+                    href="https://instagram.com/kathyfitandwell"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-secondary"
+                  >
+                    <p className="btn-label"></p>
+                  </a>
+                </div>
+              </motion.div>
+            </AnimatePresence>
+
+            {/* Pagination Indicators */}
+            <div className="flex items-center gap-2 pt-6 border-t border-border/50">
+              {recipes.map((item, idx) => (
                 <button
-                  key={idx}
-                  onClick={() => setActiveIndex(idx)}
+                  key={item.id}
+                  onClick={() => setCurrentIndex(idx)}
                   aria-label={`Go to slide ${idx + 1}`}
-                  className={`h-3 rounded-full transition-all duration-300 cursor-pointer ${
-                    idx === activeIndex
-                      ? "w-9 bg-primary"
-                      : "w-3 bg-border hover:bg-primary/50"
+                  className={`h-2.5 rounded-full transition-all duration-300 ${
+                    idx === currentIndex
+                      ? "w-8 bg-primary"
+                      : "w-2.5 bg-border hover:bg-primary/50"
                   }`}
                 />
               ))}
