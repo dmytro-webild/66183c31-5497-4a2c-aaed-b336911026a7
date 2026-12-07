@@ -19,8 +19,8 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Golden Mango Turmeric Smoothie Jar",
     category: "smoothies",
     categoryLabel: "Smoothie Bowl",
-    imageSrc: "https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Golden Mango Turmeric Smoothie Jar in vertical 9:16 ratio",
+    imageSrc: "https://img.b2bpic.net/free-photo/smoothies-pineapple-with-lime_501050-60.jpg",
+    imageAlt: "Smoothies pineapple with lime",
     brandPartner: "Nutiva"
   },
   {
@@ -28,8 +28,8 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Smashed Avocado & Radish Tartine",
     category: "breakfast",
     categoryLabel: "Breakfast & Toast",
-    imageSrc: "https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Avocado toast in vertical 9:16 ratio",
+    imageSrc: "https://img.b2bpic.net/free-photo/slice-bread-with-avocado-pasta-veggies-close-up_23-2148440371.jpg",
+    imageAlt: "Slice of bread with avocado pasta and veggies close-up",
     brandPartner: "Simple Mills"
   },
   {
@@ -37,8 +37,8 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Iced Ceremonial Matcha Oat Latte",
     category: "smoothies",
     categoryLabel: "Beverage Styling",
-    imageSrc: "https://images.pexels.com/photos/1813466/pexels-photo-1813466.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Iced ceremonial matcha oat latte 9:16",
+    imageSrc: "https://img.b2bpic.net/free-photo/close-up-green-smoothie_23-2151836020.jpg",
+    imageAlt: "Close up on green smoothie",
     brandPartner: "Oatly"
   },
   {
@@ -46,8 +46,8 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Dragonfruit Acai Energy Bowl",
     category: "bowls",
     categoryLabel: "Superfood Bowl",
-    imageSrc: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Dragonfruit acai bowl vertical photo",
+    imageSrc: "https://img.b2bpic.net/free-photo/delicious-healthy-smoothie-bowl-with-fresh-fruit_23-2151997955.jpg",
+    imageAlt: "Delicious and healthy smoothie bowl with fresh fruit",
     brandPartner: "Sambazon"
   },
   {
@@ -55,8 +55,8 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Green Goddess Roasted Quinoa Bowl",
     category: "bowls",
     categoryLabel: "Nourish Bowl",
-    imageSrc: "https://images.pexels.com/photos/1640770/pexels-photo-1640770.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Green Goddess Roasted Quinoa Bowl in 9:16 ratio",
+    imageSrc: "https://img.b2bpic.net/free-photo/tasty-healthy-oatmeal-porridge-with-fruit-berry-flax-seeds-healthy-breakfast-fitness-food-proper-nutrition_2829-11193.jpg",
+    imageAlt: "Tasty and healthy oatmeal porridge with fruit, berry and flax seeds. Healthy breakfast. Fitness food. Proper nutrition.",
     brandPartner: "Primal Kitchen"
   },
   {
@@ -64,8 +64,8 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Raw Citrus Berry Summer Tart",
     category: "desserts",
     categoryLabel: "Raw Dessert",
-    imageSrc: "https://images.pexels.com/photos/1126359/pexels-photo-1126359.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Raw citrus berry tart vertical styling",
+    imageSrc: "https://img.b2bpic.net/free-photo/delicious-baked-cake-with-pink-cream-chocolates-light-cake-biscuit-sweet-bake-cream_140725-32071.jpg",
+    imageAlt: "delicious baked cake with pink cream and chocolates on light, cake biscuit sweet bake cream",
     brandPartner: "Hu Kitchen"
   }
 ];
