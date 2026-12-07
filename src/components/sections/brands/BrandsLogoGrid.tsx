@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { Sparkles, CheckCircle, ExternalLink } from "lucide-react";
+import { CheckCircle } from "lucide-react";
 
 export type BrandLogo = {
   id: string;
@@ -90,28 +90,6 @@ export default function BrandsLogoGrid({
               )}
             </motion.div>
           ))}
-        </div>
-
-        {/* Partnership Callout Footer */}
-        <div className="mt-12 p-8 bg-background border border-border rounded-[var(--radius-card)] flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="flex items-center gap-4">
-            <div className="w-12 h-12 rounded-full bg-tint-1 border border-border flex items-center justify-center shrink-0">
-              <Sparkles className="w-6 h-6 text-primary" />
-            </div>
-            <div>
-              <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary">
-                Want to feature your brand in Kathy's kitchen?
-              </h3>
-              <p className="text-[length:var(--text-body)] text-muted-foreground">
-                Inquire now for upcoming campaign slots, sponsored reels, and recipe dev packages.
-              </p>
-            </div>
-          </div>
-          <a href="#contact" className="btn-primary shrink-0">
-            <p className="btn-label inline-flex items-center gap-1">
-              Request Media Kit <ExternalLink className="w-4 h-4 ml-1" />
-            </p>
-          </a>
         </div>
       </div>
     </section>
