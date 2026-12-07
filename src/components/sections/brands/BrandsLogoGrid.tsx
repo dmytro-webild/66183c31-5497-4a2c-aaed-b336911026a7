@@ -37,7 +37,7 @@ type BrandsLogoGridProps = {
 export default function BrandsLogoGrid({
   label = "",
   title = "Brands I've Worked With",
-  subtitle = "Trusted by 16+ industry-leading healthy food, organic grocery, and wellness brands for high-converting social campaigns.",
+  subtitle = "",
   brands = BRANDS_LIST
 }: BrandsLogoGridProps) {
   return (
