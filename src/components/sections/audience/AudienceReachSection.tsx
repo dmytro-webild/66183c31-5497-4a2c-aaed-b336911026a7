@@ -145,7 +145,7 @@ export default function AudienceReachSection({
                 <div className="bg-primary h-full rounded-full" style={{ width: femaleAudiencePercentage }} />
               </div>
               <p className="text-[length:var(--text-small)] text-muted-foreground mt-3">
-                Primary decision makers for household groceries, organic foods, and kitchen decor.
+                
               </p>
             </div>
 
