@@ -32,13 +32,6 @@ export default function Layout() {
         <FooterWordmarkMarquee
           wordmark="KathyFit&Well"
           stickerText="food content creator"
-          newsletterTitle="Subscribe for Recipe Updates & Media Kit"
-          emailLabel="Business email"
-          emailPlaceholder="kathyfitandwell@gmail.com"
-          submitText="Subscribe"
-          imageSrc="https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668430210-odzekl1o.jpg"
-          imageAlt="Front view nutritious orange smoothie arrangement"
-          caption="/ Food Content Creator & Recipe Developer"
           columns={[
             {
               title: "Location",
@@ -122,9 +115,6 @@ export default function Layout() {
           ]}
           copyright="© 2026 KathyFit&Well. All rights reserved."
           credit="Designed for KathyFit&Well"
-          successText="Welcome to KathyFit&Well updates!"
-          sendingText="Subscribing..."
-          errorText="Could not subscribe, please try again"
           ariaLabel="Footer"
         />
       </footer>
