@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Media from "@/components/kit/Media";
-import { Play, X, Eye, Video, Sparkles, Film } from "lucide-react";
+import { Play, X, Video } from "lucide-react";
 
 export type VideoPortfolioItem = {
   id: string;
@@ -115,22 +115,11 @@ export default function VideoPortfolioSection({
                     <Play className="w-6 h-6 fill-current translate-x-0.5" />
                   </div>
                 </div>
-
-                {/* Top Badges */}
-                <div className="absolute top-3 left-3 right-3 flex items-center justify-between pointer-events-none">
-                  <span className="bg-background/90 backdrop-blur-sm px-2.5 py-1 rounded-full font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary font-medium flex items-center gap-1 border border-border">
-                    <Film className="w-3 h-3 text-primary" /> {item.platform}
-                  </span>
-                  <span className="bg-primary text-primary-foreground px-2.5 py-1 rounded-full font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] font-medium flex items-center gap-1 shadow">
-                    <Eye className="w-3 h-3" /> {item.views}
-                  </span>
-                </div>
               </div>
 
               {/* Video Info */}
               <div className="p-4 flex flex-col justify-between flex-grow space-y-2">
-                <div className="flex items-center gap-1.5 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
-                  <Sparkles className="w-3.5 h-3.5 text-primary" />
+                <div className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
                   <span>{item.brand}</span>
                 </div>
                 <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary group-hover:text-primary/80 transition-colors line-clamp-2">
@@ -185,10 +174,7 @@ export default function VideoPortfolioSection({
                   {activeVideo.description}
                 </p>
 
-                <div className="pt-2 flex items-center justify-between border-t border-border">
-                  <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary font-medium">
-                    {activeVideo.views}
-                  </span>
+                <div className="pt-2 flex items-center justify-end border-t border-border">
                   <a
                     href="#contact"
                     onClick={() => setActiveVideo(null)}
