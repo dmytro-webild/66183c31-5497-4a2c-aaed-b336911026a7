@@ -24,8 +24,8 @@ const DEFAULT_SERVICES: ServiceOffering[] = [
       "Full Digital Rights for Ad Licensing",
       "Raw Footage & Hook Variations"
     ],
-    imageSrc: "https://images.pexels.com/photos/1813466/pexels-photo-1813466.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Short-form video reel production in 9:16 ratio",
+    imageSrc: "https://img.b2bpic.net/free-photo/young-woman-videoblogger-cooking-kitchen-filming_1303-18335.jpg",
+    imageAlt: "Young woman videoblogger cooking at the kitchen and filming",
     iconName: "video"
   },
   {
@@ -39,8 +39,8 @@ const DEFAULT_SERVICES: ServiceOffering[] = [
       "Ingredient & Serving Guide",
       "Perpetual Commercial Usage Rights"
     ],
-    imageSrc: "https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Custom recipe development turmeric smoothie bowl in 9:16",
+    imageSrc: "https://img.b2bpic.net/free-photo/healthy-oatmeal-with-fresh-fruits-breakfast_181624-25354.jpg",
+    imageAlt: "Healthy oatmeal with fresh fruits for breakfast",
     iconName: "utensils"
   },
   {
@@ -54,8 +54,8 @@ const DEFAULT_SERVICES: ServiceOffering[] = [
       "Color Grading & Retouching",
       "Social & Digital Ad Rights"
     ],
-    imageSrc: "https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Editorial food photography avocado toast in 9:16 ratio",
+    imageSrc: "https://img.b2bpic.net/free-photo/avocado-toast-plate-with-tomatoes-sauce_23-2148417419.jpg",
+    imageAlt: "Avocado toast on plate with tomatoes and sauce",
     iconName: "camera"
   },
   {
@@ -69,8 +69,8 @@ const DEFAULT_SERVICES: ServiceOffering[] = [
       "Monthly Performance & Reach Analytics",
       "Priority Recipe Integration"
     ],
-    imageSrc: "https://images.pexels.com/photos/1640770/pexels-photo-1640770.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-    imageAlt: "Brand ambassador campaign bowl in 9:16 ratio",
+    imageSrc: "https://img.b2bpic.net/free-photo/closeup-shot-healthy-smoothie-bowls-with-fruits-granola_181624-41223.jpg",
+    imageAlt: "Closeup shot of healthy smoothie bowls with fruits and granola",
     iconName: "award"
   }
 ];
