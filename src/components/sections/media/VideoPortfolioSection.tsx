@@ -44,7 +44,7 @@ const DEFAULT_VIDEOS: VideoPortfolioItem[] = [
     brand: "",
     views: "620K Views",
     platform: "UGC Video",
-    thumbnailSrc: "https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
+    thumbnailSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796681242808-4t3tnd84.mp4",
     thumbnailAlt: "Avocado toast sound crisp video thumbnail",
     videoUrl: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796681242808-4t3tnd84.mp4",
     description: "Aesthetic ASMR sound design and macro photography highlights for Simple Mills organic crackers and sourdough toast."

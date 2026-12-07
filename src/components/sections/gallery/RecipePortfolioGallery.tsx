@@ -21,7 +21,8 @@ export type RecipePortfolioItem = {
   title: string;
   category: "all" | "smoothies" | "breakfast" | "bowls" | "desserts";
   categoryLabel: string;
-  imageSrc: string;
+  imageSrc?: string;
+  videoSrc?: string;
   imageAlt: string;
   brandPartner?: string;
   prepTime: string;
@@ -312,7 +313,7 @@ export default function RecipePortfolioGallery({
                       {/* Image Frame */}
                       <div className="relative aspect-[9/16] w-full overflow-hidden bg-muted group">
                         <Media
-                          src={item.imageSrc}
+                          src={item.imageSrc || item.videoSrc || ""}
                           alt={item.imageAlt}
                           className="size-full object-cover transition-transform duration-700 hover:scale-105"
                         />
@@ -444,7 +445,7 @@ export default function RecipePortfolioGallery({
                   {/* Aspect 9:16 Frame */}
                   <div className="relative aspect-[9/16] w-full overflow-hidden bg-muted">
                     <Media
-                      src={item.imageSrc}
+                      src={item.imageSrc || item.videoSrc || ""}
                       alt={item.imageAlt}
                       className="size-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
@@ -567,7 +568,7 @@ export default function RecipePortfolioGallery({
               {/* Modal Image Column */}
               <div className="relative aspect-[9/16] md:aspect-auto w-full h-full min-h-[260px] max-h-[380px] md:max-h-full bg-muted overflow-hidden">
                 <Media
-                  src={selectedModalItem.imageSrc}
+                  src={selectedModalItem.imageSrc || selectedModalItem.videoSrc || ""}
                   alt={selectedModalItem.imageAlt}
                   className="size-full object-cover"
                 />
