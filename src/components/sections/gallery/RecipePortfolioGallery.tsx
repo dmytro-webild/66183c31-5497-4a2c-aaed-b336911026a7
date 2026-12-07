@@ -135,14 +135,6 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
   }
 ];
 
-const CATEGORIES = [
-  { id: "all", label: "All Creations" },
-  { id: "smoothies", label: "Smoothies & Drinks" },
-  { id: "breakfast", label: "Breakfast & Toast" },
-  { id: "bowls", label: "Nourish Bowls" },
-  { id: "desserts", label: "Sweet Treats" }
-];
-
 type RecipePortfolioGalleryProps = {
   label?: string;
   title?: string;
@@ -263,22 +255,7 @@ export default function RecipePortfolioGallery({
           </div>
         </div>
 
-        {/* Category Navigation Pills */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-8 no-scrollbar scroll-smooth">
-          {CATEGORIES.map((cat) => (
-            <button
-              key={cat.id}
-              onClick={() => setSelectedCategory(cat.id)}
-              className={`px-4 py-2 rounded-[var(--radius-button)] font-mono text-xs uppercase tracking-[var(--label-tracking)] whitespace-nowrap transition-all cursor-pointer border ${
-                selectedCategory === cat.id
-                  ? "bg-primary text-primary-foreground border-primary shadow-sm font-semibold"
-                  : "bg-tint-1/60 border-border/80 text-muted-foreground hover:border-primary/40 hover:text-foreground"
-              }`}
-            >
-              {cat.label}
-            </button>
-          ))}
-        </div>
+        {/* Category Navigation Pills removed as requested */}
 
         {/* ================= MODE 1: 3D SLIDE CAROUSEL ================= */}
         {viewMode === "slide" && total > 0 && (
