@@ -42,7 +42,7 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     category: "Wellness Beverages",
     prepTime: "3 mins",
     description: "Ceremonial grade matcha whisked to perfection over house-made vanilla oat milk and ice.",
-    imageSrc: "https://img.b2bpic.net/free-photo/green-matcha-tea-still-life_23-2150768959.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796654505840-q6b2hpq6.jpg",
     imageAlt: "Green matcha tea still life",
     tag: "Oatly Collab"
   },
