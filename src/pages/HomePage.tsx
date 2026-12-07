@@ -30,7 +30,7 @@ export default function HomePage() {
           title="KathyFit&Well"
           description="Food, Wellness & Lifestyle Content Creator | Custom Recipe Developer "
           primaryButton={{ text: "Work With Kathy", href: "#contact" }}
-          imageSrc="https://img.b2bpic.net/free-photo/portrait-beautiful-brunette-woman-kitchen-wearing-bathrobe-chopping-vegetables-board_1258-198014.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796672466237-tikqzw2i.jpg"
           imageAlt="Portrait of beautiful brunette woman in the kitchen wearing bathrobe chopping vegetables on board"
           leftLabel="Los Angeles, CA"
           rightLabel="hello@kathyfitandwell.com"
