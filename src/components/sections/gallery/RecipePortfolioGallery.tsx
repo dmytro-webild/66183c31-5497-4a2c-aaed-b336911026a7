@@ -27,7 +27,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     id: "r2",
     title: "Smashed Avocado & Radish Tartine",
     category: "breakfast",
-    categoryLabel: "Breakfast & Toast",
+    categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668216321-8chft4ie.jpg",
     imageAlt: "Slice of bread with avocado pasta and veggies close-up",
     brandPartner: ""
