@@ -52,7 +52,7 @@ type ServicesOfferingsSectionProps = {
 };
 
 export default function ServicesOfferingsSection({
-  label = "/Creator Services & Offerings",
+  label = "",
   title = "Tailored Content Packages & Creative Collaborations",
   services = DEFAULT_SERVICES
 }: ServicesOfferingsSectionProps) {
