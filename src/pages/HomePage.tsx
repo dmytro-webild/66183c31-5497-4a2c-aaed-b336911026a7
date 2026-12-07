@@ -35,7 +35,7 @@ export default function HomePage() {
           leftLabel=""
           rightLabel=""
           instagramHandle="@kathyfitandwell"
-          email="hello@kathyfitandwell.com"
+          email="kathyfitandwell@gmail.com"
           marquee={[
             "Recipe Developer",
             "Food Content Creator",
