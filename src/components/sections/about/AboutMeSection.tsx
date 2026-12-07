@@ -122,22 +122,6 @@ Today, I continue sharing that mission through my content. What drives me is cre
                   {bioParagraph}
                 </p>
               </div>
-
-              {/* Creator Highlights */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4 border-t border-border/60">
-                <div className="p-3 bg-background rounded-lg border border-border text-center">
-                  <p className="font-[family-name:var(--font-heading)] text-2xl font-bold text-primary">150K+</p>
-                  <p className="font-mono text-[length:var(--text-small)] uppercase text-muted-foreground">Followers</p>
-                </div>
-                <div className="p-3 bg-background rounded-lg border border-border text-center">
-                  <p className="font-[family-name:var(--font-heading)] text-2xl font-bold text-primary">1.2M+</p>
-                  <p className="font-mono text-[length:var(--text-small)] uppercase text-muted-foreground">Monthly Reach</p>
-                </div>
-                <div className="p-3 bg-background rounded-lg border border-border text-center col-span-2 sm:col-span-1">
-                  <p className="font-[family-name:var(--font-heading)] text-2xl font-bold text-primary">78%</p>
-                  <p className="font-mono text-[length:var(--text-small)] uppercase text-muted-foreground">Female Audience</p>
-                </div>
-              </div>
             </div>
 
             {/* CTAs */}
