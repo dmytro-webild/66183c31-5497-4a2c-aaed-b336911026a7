@@ -66,7 +66,7 @@ export default function Layout() {
                   href: "https://tiktok.com"
                 },
                 {
-                  label: "Pinterest",
+                  label: "",
                   href: "https://pinterest.com"
                 },
                 {
