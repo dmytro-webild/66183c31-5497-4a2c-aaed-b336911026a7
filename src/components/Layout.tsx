@@ -1,0 +1,129 @@
+import { Outlet } from "react-router-dom";
+import NavbarSlashLinks from "@/components/navbars/NavbarSlashLinks";
+import FooterWordmarkMarquee from "@/components/sections/footer/FooterWordmarkMarquee";
+
+export default function Layout() {
+  return (
+    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="pill" data-card="default" data-pattern="stripes">
+      <header data-webild-section="Header">
+        <NavbarSlashLinks
+          brand="KathyFit&Well"
+          navItems={[
+            {
+              name: "About Kathy",
+              href: "#about"
+            },
+            {
+              name: "Work & Media",
+              href: "#gallery-corner-masks"
+            },
+            {
+              name: "Services & Reach",
+              href: "#services"
+            },
+            {
+              name: "Guides & Recipes",
+              href: "#product"
+            },
+            {
+              name: "Workshops",
+              href: "#pricing-workshop-tickets"
+            }
+          ]}
+          primaryButton={{
+            text: "Partner With Me",
+            href: "#contact-reserve-form"
+          }}
+          introDelay={3}
+        />
+      </header>
+      <main className="flex-grow" data-button="pill" data-card="default" data-pattern="stripes">
+        <Outlet />
+      </main>
+      <footer data-webild-section="Footer" data-section="footer">
+        <FooterWordmarkMarquee
+          wordmark="KathyFit&Well"
+          stickerText="wholesome living"
+          newsletterTitle="Join the Wellness Club"
+          emailLabel="Email address"
+          emailPlaceholder="hello@kathyfitandwell.com"
+          submitText="Subscribe"
+          imageSrc="https://img.b2bpic.net/free-photo/assortment-different-delicious-ingredients_23-2149028674.jpg"
+          imageAlt="Bowls of fresh healthy ingredients"
+          caption="/Simple recipes and daily wellness inspiration"
+          columns={[
+            {
+              title: "Location",
+              items: [
+                {
+                  label: "Los Angeles, CA"
+                }
+              ]
+            },
+            {
+              title: "Hours",
+              items: [
+                {
+                  label: "Mon - Fri: 9:00 - 17:00"
+                }
+              ]
+            },
+            {
+              title: "Contact",
+              items: [
+                {
+                  label: "hello@kathyfitandwell.com",
+                  href: "mailto:hello@kathyfitandwell.com"
+                }
+              ]
+            },
+            {
+              title: "Socials",
+              items: [
+                {
+                  label: "Instagram",
+                  href: "https://instagram.com"
+                },
+                {
+                  label: "TikTok",
+                  href: "https://tiktok.com"
+                }
+              ]
+            },
+            {
+              title: "Explore",
+              items: [
+                {
+                  label: "Home",
+                  href: "#hero"
+                },
+                {
+                  label: "About",
+                  href: "#about"
+                },
+                {
+                  label: "Work",
+                  href: "#gallery-corner-masks"
+                },
+                {
+                  label: "Services",
+                  href: "#services"
+                },
+                {
+                  label: "Get in Touch",
+                  href: "#contact-reserve-form"
+                }
+              ]
+            }
+          ]}
+          copyright="© 2026 KathyFit&Well. All rights reserved."
+          credit="Designed for KathyFit&Well"
+          successText="You are on the list! Welcome to wholesome living."
+          sendingText="Sending..."
+          errorText="Not sent, please try again"
+          ariaLabel="Footer"
+        />
+      </footer>
+    </div>
+  );
+}
