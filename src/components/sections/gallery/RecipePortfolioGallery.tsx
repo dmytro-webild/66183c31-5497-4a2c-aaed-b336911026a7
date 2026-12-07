@@ -63,7 +63,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Iced Ceremonial Matcha Oat Latte",
     category: "smoothies",
     categoryLabel: "Smoothies & Drinks",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668236474-brccgfci.jpg",
+    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796681242808-4t3tnd84.mp4",
     imageAlt: "Close up on green smoothie",
     brandPartner: "Uji Botanicals",
     prepTime: "5 MIN",
