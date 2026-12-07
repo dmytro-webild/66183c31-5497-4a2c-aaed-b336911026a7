@@ -19,7 +19,7 @@ const DEFAULT_VIDEOS: VideoPortfolioItem[] = [
   {
     id: "v1",
     title: "Morning Matcha Magic — 3-Step Recipe Reel",
-    brand: "Oatly",
+    brand: "",
     views: "850K Views",
     platform: "Instagram Reel",
     thumbnailSrc: "https://images.pexels.com/photos/1813466/pexels-photo-1813466.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
