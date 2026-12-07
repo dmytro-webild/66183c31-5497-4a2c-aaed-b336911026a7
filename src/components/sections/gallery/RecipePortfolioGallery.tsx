@@ -19,7 +19,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Golden Mango Turmeric Smoothie Jar",
     category: "smoothies",
     categoryLabel: "Smoothie Bowl",
-    imageSrc: "https://img.b2bpic.net/free-photo/smoothies-pineapple-with-lime_501050-60.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668204245-r4cx8jwh.jpg",
     imageAlt: "Smoothies pineapple with lime",
     brandPartner: "Nutiva"
   },
@@ -28,7 +28,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Smashed Avocado & Radish Tartine",
     category: "breakfast",
     categoryLabel: "Breakfast & Toast",
-    imageSrc: "https://img.b2bpic.net/free-photo/slice-bread-with-avocado-pasta-veggies-close-up_23-2148440371.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668216321-8chft4ie.jpg",
     imageAlt: "Slice of bread with avocado pasta and veggies close-up",
     brandPartner: "Simple Mills"
   },
@@ -37,7 +37,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Iced Ceremonial Matcha Oat Latte",
     category: "smoothies",
     categoryLabel: "Beverage Styling",
-    imageSrc: "https://img.b2bpic.net/free-photo/close-up-green-smoothie_23-2151836020.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668236474-brccgfci.jpg",
     imageAlt: "Close up on green smoothie",
     brandPartner: "Oatly"
   },
@@ -46,7 +46,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Dragonfruit Acai Energy Bowl",
     category: "bowls",
     categoryLabel: "Superfood Bowl",
-    imageSrc: "https://img.b2bpic.net/free-photo/delicious-healthy-smoothie-bowl-with-fresh-fruit_23-2151997955.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668257102-azisejn8.jpg",
     imageAlt: "Delicious and healthy smoothie bowl with fresh fruit",
     brandPartner: "Sambazon"
   },
@@ -55,7 +55,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Green Goddess Roasted Quinoa Bowl",
     category: "bowls",
     categoryLabel: "Nourish Bowl",
-    imageSrc: "https://img.b2bpic.net/free-photo/tasty-healthy-oatmeal-porridge-with-fruit-berry-flax-seeds-healthy-breakfast-fitness-food-proper-nutrition_2829-11193.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668266032-i4ve9g1b.jpg",
     imageAlt: "Tasty and healthy oatmeal porridge with fruit, berry and flax seeds. Healthy breakfast. Fitness food. Proper nutrition.",
     brandPartner: "Primal Kitchen"
   },
@@ -64,7 +64,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Raw Citrus Berry Summer Tart",
     category: "desserts",
     categoryLabel: "Raw Dessert",
-    imageSrc: "https://img.b2bpic.net/free-photo/delicious-baked-cake-with-pink-cream-chocolates-light-cake-biscuit-sweet-bake-cream_140725-32071.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668279765-xcp73t5f.jpg",
     imageAlt: "delicious baked cake with pink cream and chocolates on light, cake biscuit sweet bake cream",
     brandPartner: "Hu Kitchen"
   }
