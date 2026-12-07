@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import Media from "@/components/kit/Media";
 import ToastedSticker from "@/components/kit/ToastedSticker";
-import { Instagram, Mail, MapPin, Sparkles, Utensils } from "lucide-react";
+import { Instagram, Mail, Sparkles, Utensils } from "lucide-react";
 
 type AboutMeSectionProps = {
   label?: string;
@@ -29,8 +29,7 @@ Today, I continue sharing that mission through my content. What drives me is cre
   rightImageSrc = "https://images.pexels.com/photos/1633578/pexels-photo-1633578.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
   rightImageAlt = "Kathy setting up editorial food photography shoot in 9:16 vertical portrait",
   instagramHandle = "@kathyfitandwell",
-  email = "kathyfitandwell@gmail.com",
-  location = ""
+  email = "kathyfitandwell@gmail.com"
 }: AboutMeSectionProps) {
   return (
     <section id="about" className="relative bg-background py-[var(--section-space)] text-foreground overflow-hidden">
@@ -101,9 +100,6 @@ Today, I continue sharing that mission through my content. What drives me is cre
           <div className="lg:col-span-6 flex flex-col justify-between space-y-8 bg-tint-1 border border-border rounded-[var(--radius-card)] p-6 sm:p-10 relative">
             <div className="space-y-6">
               <div className="flex flex-wrap items-center gap-3">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-background border border-border font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">
-                  <MapPin className="w-3.5 h-3.5 text-primary" /> {location}
-                </span>
                 <a
                   href={`https://instagram.com/${instagramHandle.replace('@', '')}`}
                   target="_blank"
