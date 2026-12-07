@@ -52,7 +52,7 @@ const DEFAULT_VIDEOS: VideoPortfolioItem[] = [
   {
     id: "v4",
     title: "Antioxidant Dragonfruit Acai Bowl",
-    brand: "Sambazon",
+    brand: "",
     views: "490K Views",
     platform: "Instagram Reel",
     thumbnailSrc: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
