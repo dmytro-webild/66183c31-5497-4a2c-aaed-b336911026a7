@@ -41,7 +41,7 @@ const DEFAULT_VIDEOS: VideoPortfolioItem[] = [
   {
     id: "v3",
     title: "Sourdough Avocado Toast Styling & Crunch",
-    brand: "Simple Mills",
+    brand: "",
     views: "620K Views",
     platform: "UGC Video",
     thumbnailSrc: "https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
