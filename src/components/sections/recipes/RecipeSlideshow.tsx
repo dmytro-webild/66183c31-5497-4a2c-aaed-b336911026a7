@@ -209,7 +209,7 @@ export default function RecipeSlideshow({
                     rel="noopener noreferrer"
                     className="btn-secondary"
                   >
-                    <p className="btn-label">Watch Reel on Instagram</p>
+                    <p className="btn-label"></p>
                   </a>
                 </div>
               </motion.div>
