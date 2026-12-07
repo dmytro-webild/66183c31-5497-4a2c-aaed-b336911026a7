@@ -76,7 +76,7 @@ type RecipeSlideshowProps = {
 
 export default function RecipeSlideshow({
   label = "/Featured Recipes",
-  title = "Signature Recipe Slideshow & Food Styling",
+  title = "",
   recipes = DEFAULT_RECIPES
 }: RecipeSlideshowProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
