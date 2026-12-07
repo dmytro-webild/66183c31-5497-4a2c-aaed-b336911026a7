@@ -39,7 +39,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     categoryLabel: "Beverage Styling",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668236474-brccgfci.jpg",
     imageAlt: "Close up on green smoothie",
-    brandPartner: "Oatly"
+    brandPartner: ""
   },
   {
     id: "r4",
