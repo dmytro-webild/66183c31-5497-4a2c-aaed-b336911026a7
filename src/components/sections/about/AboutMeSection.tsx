@@ -19,7 +19,11 @@ type AboutMeSectionProps = {
 export default function AboutMeSection({
   label = "About me",
   title = "Hi, I'm Kathy !",
-  bioParagraph = "Based in sunny Los Angeles, I specialize in crafting vibrant, wholesome plant-forward recipes, editorial food photography, and high-converting short-form video reels for leading food & wellness brands. My goal is to make healthy eating feel effortless, joyful, and visually irresistible. With over 150K dedicated health-conscious followers across social media, I partner with forward-thinking food brands to turn everyday ingredients into mouth-watering visual stories and authentic brand experiences.",
+  bioParagraph = `I’m Kathy, the creator behind KathyFit&Well.
+
+My passion for wellness began at a really young age, after experiencing an eating disorder at 12 that changed my perspective on food, health, and nourishment. My recovery inspired me to help others build a healthier relationship with food and discover how nourishing their bodies can help them feel their absolute best.
+
+Today, I continue sharing that mission through my content. What drives me is creating content that goes beyond looking good — content that inspires, connects, and makes a positive difference in people’s lives.`,
   leftImageSrc = "https://images.pexels.com/photos/3771106/pexels-photo-3771106.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
   leftImageAlt = "Kathy cooking in the kitchen holding fresh healthy salad ingredient in 9:16 vertical portrait",
   rightImageSrc = "https://images.pexels.com/photos/1633578/pexels-photo-1633578.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
@@ -118,10 +122,7 @@ export default function AboutMeSection({
 
               {/* Personal Intro Paragraph */}
               <div className="space-y-4">
-                <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h2)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary">
-                  Crafting Delicious Stories for Health & Wellness Brands
-                </h3>
-                <p className="text-[length:var(--text-body-lg)] text-muted-foreground leading-relaxed">
+                <p className="whitespace-pre-line text-[length:var(--text-body-lg)] text-muted-foreground leading-relaxed">
                   {bioParagraph}
                 </p>
               </div>
