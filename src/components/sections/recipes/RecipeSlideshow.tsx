@@ -54,7 +54,7 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     description: "Thick organic acai base layered with fresh dragonfruit, blueberries, almond butter, and cocoa nibs.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796667897578-2ax4vdjh.jpg",
     imageAlt: "Ceramic bowl of delicious acai brazilian dessert",
-    tag: "Recipe Dev"
+    tag: ""
   },
   {
     id: "5",
