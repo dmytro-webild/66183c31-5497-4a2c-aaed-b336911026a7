@@ -15,14 +15,14 @@ export type ServiceOffering = {
 const DEFAULT_SERVICES: ServiceOffering[] = [
   {
     id: "s1",
-    title: "Short-Form Video Reels & TikTok UGC",
+    title: " Instagram Partnerships",
     subtitle: "High-Converting Viral Content",
-    description: "Dynamic 9:16 short-form video content showcasing your brand's ingredients or products with trending audio, voiceovers, crisp ASMR cuts, and aesthetic plating.",
+    description: "Content created for KathyFit&Well and shared with my audience. I love bringing brands into my content through original recipes, creative product integrations, and everyday lifestyle moments that feel natural to my page.",
     deliverables: [
-      "15-60s Optimized 9:16 Video Reels",
-      "Organic Social Post + Tagging",
-      "Full Digital Rights for Ad Licensing",
-      "Raw Footage & Hook Variations"
+      "Product tagging and Instagram Collab posts",
+      "Instagram Stories with links and product features",
+      "Sponsored Instagram Reels and organic social posts",
+      "Raw Footage & Hook Variations, when requested"
     ],
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668300702-9njuur4x.jpg",
     imageAlt: "Young woman videoblogger cooking at the kitchen and filming",
