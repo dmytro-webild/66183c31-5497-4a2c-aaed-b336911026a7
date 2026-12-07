@@ -19,8 +19,8 @@ export default function ThankYouContactSection({
   label = "/Thank You & Contact",
   title = "Thank You for Exploring My Creative Space!",
   thankYouParagraph = "I truly appreciate you taking the time to explore my recipe portfolio and brand content work. Whether you're a food brand looking for custom recipe development, viral short-form video reels, editorial food styling, or a long-term ambassador partnership — I'd love to collaborate and create something delicious together!",
-  imageSrc = "https://images.pexels.com/photos/3771106/pexels-photo-3771106.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
-  imageAlt = "Kathy portrait photo in 9:16 vertical ratio",
+  imageSrc = "https://img.b2bpic.net/free-photo/portrait-smiling-brunette-woman-sits-home-drinks-cup-tea-kitchen-relaxes-enjoys-dayoff_1258-199873.jpg",
+  imageAlt = "Portrait of smiling brunette woman sits at home drinks cup of tea in kitchen relaxes enjoys dayoff",
   email = "hello@kathyfitandwell.com",
   instagramHandle = "@kathyfitandwell",
   location = "Los Angeles, CA"
