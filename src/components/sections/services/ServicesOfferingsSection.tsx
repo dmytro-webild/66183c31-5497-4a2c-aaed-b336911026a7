@@ -39,7 +39,7 @@ const DEFAULT_SERVICES: ServiceOffering[] = [
       "Ingredient & Serving Guide",
       "Perpetual Commercial Usage Rights"
     ],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668370521-sv4yj9nn.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668370521-sv4yj9nn.jpg?_wi=1",
     imageAlt: "Healthy oatmeal with fresh fruits for breakfast",
     iconName: "utensils"
   },
@@ -54,7 +54,7 @@ const DEFAULT_SERVICES: ServiceOffering[] = [
       "Color Grading & Retouching",
       "Social & Digital Ad Rights"
     ],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668370521-sv4yj9nn.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668370521-sv4yj9nn.jpg?_wi=2",
     imageAlt: "Avocado toast on plate with tomatoes and sauce",
     iconName: "camera"
   },
