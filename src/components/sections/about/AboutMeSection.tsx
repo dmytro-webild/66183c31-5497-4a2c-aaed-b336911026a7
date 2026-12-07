@@ -17,8 +17,8 @@ type AboutMeSectionProps = {
 };
 
 export default function AboutMeSection({
-  label = "/About Kathy",
-  title = "Hi! I'm Kathy — Healthy Food Content Creator & Recipe Developer",
+  label = "About me",
+  title = "Hi, I'm Kathy !",
   bioParagraph = "Based in sunny Los Angeles, I specialize in crafting vibrant, wholesome plant-forward recipes, editorial food photography, and high-converting short-form video reels for leading food & wellness brands. My goal is to make healthy eating feel effortless, joyful, and visually irresistible. With over 150K dedicated health-conscious followers across social media, I partner with forward-thinking food brands to turn everyday ingredients into mouth-watering visual stories and authentic brand experiences.",
   leftImageSrc = "https://images.pexels.com/photos/3771106/pexels-photo-3771106.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
   leftImageAlt = "Kathy cooking in the kitchen holding fresh healthy salad ingredient in 9:16 vertical portrait",
