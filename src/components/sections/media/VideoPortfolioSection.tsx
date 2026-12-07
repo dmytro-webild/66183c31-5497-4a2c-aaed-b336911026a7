@@ -24,7 +24,7 @@ const DEFAULT_VIDEOS: VideoPortfolioItem[] = [
     platform: "Instagram Reel",
     thumbnailSrc: "https://images.pexels.com/photos/1813466/pexels-photo-1813466.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
     thumbnailAlt: "Morning Matcha Reel vertical thumbnail",
-    videoUrl: "https://videos.pexels.com/video-files/12691853/12691853-hd_1280_720_60fps.mp4",
+    videoUrl: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796680092916-owb348rj.mp4",
     description: "High-energy aesthetic recipe reel featuring Oatly Barista Oat Milk and ceremonial green matcha. Generated over 850K organic views and 45K saves."
   },
   {
@@ -35,7 +35,7 @@ const DEFAULT_VIDEOS: VideoPortfolioItem[] = [
     platform: "TikTok",
     thumbnailSrc: "https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
     thumbnailAlt: "Turmeric smoothie bowl video reel thumbnail",
-    videoUrl: "https://videos.pexels.com/video-files/12691853/12691853-hd_1280_720_60fps.mp4",
+    videoUrl: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796680092916-owb348rj.mp4",
     description: "Viral short-form recipe breakdown emphasizing organic coconut oil & turmeric powder with step-by-step text overlays."
   },
   {
@@ -46,7 +46,7 @@ const DEFAULT_VIDEOS: VideoPortfolioItem[] = [
     platform: "UGC Video",
     thumbnailSrc: "https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
     thumbnailAlt: "Avocado toast sound crisp video thumbnail",
-    videoUrl: "https://videos.pexels.com/video-files/12691853/12691853-hd_1280_720_60fps.mp4",
+    videoUrl: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796680092916-owb348rj.mp4",
     description: "Aesthetic ASMR sound design and macro photography highlights for Simple Mills organic crackers and sourdough toast."
   },
   {
@@ -57,7 +57,7 @@ const DEFAULT_VIDEOS: VideoPortfolioItem[] = [
     platform: "Instagram Reel",
     thumbnailSrc: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
     thumbnailAlt: "Acai bowl reel thumbnail vertical 9:16",
-    videoUrl: "https://videos.pexels.com/video-files/12691853/12691853-hd_1280_720_60fps.mp4",
+    videoUrl: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796680092916-owb348rj.mp4",
     description: "Vibrant tropical acai smoothie bowl assembly with slow-motion toppings drop and product highlight."
   }
 ];
