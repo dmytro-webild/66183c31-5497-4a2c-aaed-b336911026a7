@@ -75,7 +75,7 @@ type RecipeSlideshowProps = {
 };
 
 export default function RecipeSlideshow({
-  label = "/Featured Recipes",
+  label = "",
   title = "",
   recipes = DEFAULT_RECIPES
 }: RecipeSlideshowProps) {
