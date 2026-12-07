@@ -36,7 +36,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Golden Mango Turmeric Smoothie Jar",
     category: "smoothies",
     categoryLabel: "Smoothies & Drinks",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668204245-r4cx8jwh.jpg",
+    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796680092916-owb348rj.mp4",
     imageAlt: "Smoothies pineapple with lime",
     brandPartner: "Tropical Vibe",
     prepTime: "10 MIN",
