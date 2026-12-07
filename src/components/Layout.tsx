@@ -14,19 +14,19 @@ export default function Layout() {
               href: "#about"
             },
             {
-              name: "Work & Media",
-              href: "#gallery-corner-masks"
-            },
-            {
-              name: "Services & Reach",
-              href: "#services"
-            },
-            {
-              name: "Guides & Recipes",
+              name: "Recipe Portfolio",
               href: "#product"
             },
             {
-              name: "Workshops",
+              name: "Brand Content",
+              href: "#gallery-corner-masks"
+            },
+            {
+              name: "Creator Services",
+              href: "#services"
+            },
+            {
+              name: "Collaboration Packages",
               href: "#pricing-workshop-tickets"
             }
           ]}
@@ -43,14 +43,14 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterWordmarkMarquee
           wordmark="KathyFit&Well"
-          stickerText="wholesome living"
-          newsletterTitle="Join the Wellness Club"
+          stickerText="food content creator"
+          newsletterTitle="Subscribe for Recipe & Creator Updates"
           emailLabel="Email address"
           emailPlaceholder="hello@kathyfitandwell.com"
           submitText="Subscribe"
           imageSrc="https://img.b2bpic.net/free-photo/assortment-different-delicious-ingredients_23-2149028674.jpg"
-          imageAlt="Bowls of fresh healthy ingredients"
-          caption="/Simple recipes and daily wellness inspiration"
+          imageAlt="Bowls of fresh healthy food ingredients and smoothie creations"
+          caption="/ Food Content Creator & Recipe Developer"
           columns={[
             {
               title: "Location",
@@ -64,7 +64,7 @@ export default function Layout() {
               title: "Hours",
               items: [
                 {
-                  label: "Mon - Fri: 9:00 - 17:00"
+                  label: "Mon - Fri: 9:00 - 17:00 PST"
                 }
               ]
             },
@@ -87,6 +87,14 @@ export default function Layout() {
                 {
                   label: "TikTok",
                   href: "https://tiktok.com"
+                },
+                {
+                  label: "Pinterest",
+                  href: "https://pinterest.com"
+                },
+                {
+                  label: "YouTube",
+                  href: "https://youtube.com"
                 }
               ]
             },
@@ -102,7 +110,11 @@ export default function Layout() {
                   href: "#about"
                 },
                 {
-                  label: "Work",
+                  label: "Portfolio",
+                  href: "#product"
+                },
+                {
+                  label: "Media",
                   href: "#gallery-corner-masks"
                 },
                 {
@@ -110,7 +122,11 @@ export default function Layout() {
                   href: "#services"
                 },
                 {
-                  label: "Get in Touch",
+                  label: "Packages",
+                  href: "#pricing-workshop-tickets"
+                },
+                {
+                  label: "Contact",
                   href: "#contact-reserve-form"
                 }
               ]
@@ -118,7 +134,7 @@ export default function Layout() {
           ]}
           copyright="© 2026 KathyFit&Well. All rights reserved."
           credit="Designed for KathyFit&Well"
-          successText="You are on the list! Welcome to wholesome living."
+          successText="You are on the list! Welcome to KathyFit&Well updates."
           sendingText="Sending..."
           errorText="Not sent, please try again"
           ariaLabel="Footer"

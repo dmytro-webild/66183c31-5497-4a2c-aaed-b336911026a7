@@ -20,18 +20,18 @@ type NavbarSlashLinksProps = {
 const EASE_OUT = [0.22, 1, 0.36, 1] as const;
 
 const DEFAULT_ITEMS: NavItem[] = [
-  { name: "Menu", href: "#menu" },
-  { name: "Events", href: "#events" },
-  { name: "Workshops", href: "#workshops" },
-  { name: "Journal", href: "#blog" },
   { name: "About", href: "#about" },
+  { name: "Portfolio", href: "#product" },
+  { name: "Media", href: "#gallery-corner-masks" },
+  { name: "Services", href: "#services" },
+  { name: "Packages", href: "#pricing-workshop-tickets" },
 ];
 
 const NavbarSlashLinks = ({
-  brand = "Crumb & Butter",
+  brand = "KathyFit&Well",
   mark,
   navItems = DEFAULT_ITEMS,
-  primaryButton = { text: "Reserve table", href: "#contact" },
+  primaryButton = { text: "Partner With Me", href: "#contact-reserve-form" },
   menuText = "Menu",
   closeText = "Close",
   introDelay = 0,

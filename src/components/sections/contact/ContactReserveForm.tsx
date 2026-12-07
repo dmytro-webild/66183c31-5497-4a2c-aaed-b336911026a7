@@ -31,18 +31,18 @@ type ContactReserveFormProps = {
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const ContactReserveForm = ({
-  label = "Reservations",
+  label = "Brand Inquiries",
   labels,
-  title = "Reserve a table",
-  description = "Tell us when you are coming and how many are hungry. We hold tables for fifteen minutes.",
-  submitText = "Send request",
-  successText = "Thanks, we will confirm by email",
-  sendingText = "Sending...",
+  title = "Let's create something delicious",
+  description = "Interested in brand partnerships, UGC video campaigns, or recipe development? Send a message to request my media kit and rate sheet.",
+  submitText = "Send Inquiry",
+  successText = "Thanks! I will get back to you within 24-48 hours.",
+  sendingText = "Sending inquiry...",
   errorText = "Not sent, please try again",
-  details = ["1824 West Division St, Chicago", "Every day, 8 AM to 4 PM"],
+  details = ["hello@kathyfitandwell.com", "Los Angeles, CA", "Mon - Fri: 9:00 - 17:00 PST"],
   imageSrc = "https://images.pexels.com/photos/1080696/pexels-photo-1080696.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  imageAlt = "Dining room with tall windows",
-  stickerText = "say hello",
+  imageAlt = "Editorial food content creation setup",
+  stickerText = "let's collaborate",
   ariaLabel,
   className,
 }: ContactReserveFormProps) => {

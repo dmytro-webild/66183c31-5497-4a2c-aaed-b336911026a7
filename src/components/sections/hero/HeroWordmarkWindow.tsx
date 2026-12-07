@@ -29,14 +29,14 @@ const STRIPES = {
 const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 
 const HeroWordmarkWindow = ({
-  title = "Crumb & Butter",
-  description = "All-day brunch and smash burgers on a Chicago corner, made from scratch every morning.",
+  title = "KathyFit&Well",
+  description = "Healthy food content creator, recipe developer & food stylist. Crafting editorial recipe content & high-converting short-form videos for brands.",
   primaryButton,
-  imageSrc = "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  imageAlt = "",
-  leftLabel = "/Serving since 2012",
+  imageSrc = "https://img.b2bpic.net/free-photo/healthy-fruits-natural-smoothie_23-2148574142.jpg",
+  imageAlt = "KathyFit&Well fresh healthy smoothie and food content creation setup",
+  leftLabel = "/Los Angeles, CA",
   rightLabel = "/Scroll down",
-  marquee = ["Bun", "Based in Chicago", "Your corner for crispiness"],
+  marquee = ["Recipe Developer", "Food Content Creator", "Brand Collaborations", "Short-Form Video", "Editorial Styling"],
   introDelay = 0,
   handoff = false,
   ariaLabel,

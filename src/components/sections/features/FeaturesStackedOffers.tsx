@@ -29,9 +29,9 @@ type FeaturesStackedOffersProps = {
 const px = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;
 
 const defaultItems: Offer[] = [
-  { title: "Dining", description: "Farm fresh ingredients and a chef led menu, served with a wink on the side.", imageSrc: px(5638732), detailSrc: px(1639557), cta: { text: "View menu", href: "#menu" } },
-  { title: "Events", description: "Music that moves you and nights that stick. We host feelings, not just events.", imageSrc: px(696218), detailSrc: px(3171837), cta: { text: "See events", href: "#events" } },
-  { title: "Workshops", description: "Hands on sessions in our kitchen, from sourdough to latte art.", imageSrc: px(2696064), detailSrc: px(3218467), cta: { text: "Book a seat", href: "#workshops" } },
+  { title: "Short-Form Video", description: "Engaging TikToks, Instagram Reels, and UGC video content highlighting recipe tutorials and authentic brand integrations.", imageSrc: px(5638732), detailSrc: px(1639557), cta: { text: "Work together", href: "#contact-reserve-form" } },
+  { title: "Recipe Development", description: "Custom plant-focused and wellness-inspired recipes designed specifically for your brand, paired with vibrant food photography.", imageSrc: px(696218), detailSrc: px(3171837), cta: { text: "Request recipe dev", href: "#contact-reserve-form" } },
+  { title: "Brand Partnerships", description: "Integrated sponsored social posts, dedicated campaign series, and long-term brand ambassador collaborations.", imageSrc: px(2696064), detailSrc: px(3218467), cta: { text: "Partner with Kathy", href: "#contact-reserve-form" } },
 ];
 
 type RowProps = { item: Offer; index: number; total: number; progress: MotionValue<number> };
@@ -107,8 +107,8 @@ const Row = ({ item, index, total, progress }: RowProps) => {
 };
 
 const FeaturesStackedOffers = ({
-  label = "Services provided",
-  title = "The corner that's always up to something",
+  label = "Creator Services",
+  title = "High-impact video content, custom recipe development, and brand partnerships",
   items = defaultItems,
   ariaLabel,
   className,

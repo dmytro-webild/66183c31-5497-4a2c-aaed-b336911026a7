@@ -21,12 +21,12 @@ type GalleryCornerMasksProps = {
 const px = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;
 
 const defaultItems: Photo[] = [
-  { imageSrc: px(1813466), caption: "Morning regulars" },
-  { imageSrc: px(357573) },
-  { imageSrc: px(1267697), caption: "Friday crowd" },
-  { imageSrc: px(1633578) },
-  { imageSrc: px(4253312), caption: "At the pass" },
-  { imageSrc: px(1565982) },
+  { imageSrc: px(1813466), caption: "Morning Matcha Reel" },
+  { imageSrc: px(357573), caption: "Raspberry Oat Bowl Shoot" },
+  { imageSrc: px(1267697), caption: "Kitchen Creative Session" },
+  { imageSrc: px(1633578), caption: "Cooking Reel Production" },
+  { imageSrc: px(4253312), caption: "Buddha Bowl Brand Shoot" },
+  { imageSrc: px(1565982), caption: "Organic Produce Stills" },
 ];
 
 const ratios = ["aspect-[4/5]", "aspect-[1/1]", "aspect-[3/4]", "aspect-[4/3]", "aspect-[2/3]", "aspect-[5/6]"];
@@ -61,8 +61,8 @@ const Tile = ({ item, index }: TileProps) => {
 };
 
 const GalleryCornerMasks = ({
-  label = "Life at the corner",
-  title = "Come for the buns, stay for the people",
+  label = "Brand Content & Media",
+  title = "Editorial food photography & short-form video reels",
   items = defaultItems,
   ariaLabel,
   className,
