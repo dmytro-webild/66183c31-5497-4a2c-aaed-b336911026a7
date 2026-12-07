@@ -110,7 +110,7 @@ export default function AudienceReachSection({
 
             <div className="mt-6 pt-3 border-t border-border/60 flex items-center justify-between font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary">
               <span className="inline-flex items-center gap-1">
-                <Sparkles className="w-3.5 h-3.5" /> 3.4M Impression Vol/Mo
+                <Sparkles className="w-3.5 h-3.5" />
               </span>
             </div>
           </motion.div>
