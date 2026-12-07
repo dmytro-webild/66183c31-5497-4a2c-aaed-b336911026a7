@@ -32,7 +32,7 @@ const RECIPE_PICS: RecipeImageItem[] = [
   },
   {
     id: "5",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668560135-mf98hmof.png",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684500110-rb9skbx4.mp4",
     imageAlt: "Nourish buddha bowl"
   }
 ];

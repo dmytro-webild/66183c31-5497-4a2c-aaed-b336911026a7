@@ -101,7 +101,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "Raw Citrus Berry Summer Tart",
     category: "desserts",
     categoryLabel: "Sweet Treats",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668279765-xcp73t5f.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684500110-rb9skbx4.mp4",
     imageAlt: "Delicious baked cake with pink cream and chocolates",
     brandPartner: "Sweet Organic",
     prepTime: "20 MIN",
