@@ -18,7 +18,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     id: "r1",
     title: "Golden Mango Turmeric Smoothie Jar",
     category: "smoothies",
-    categoryLabel: "Smoothie Bowl",
+    categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668204245-r4cx8jwh.jpg",
     imageAlt: "Smoothies pineapple with lime",
     brandPartner: ""
