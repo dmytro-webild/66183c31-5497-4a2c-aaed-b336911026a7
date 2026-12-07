@@ -53,7 +53,7 @@ type ServicesOfferingsSectionProps = {
 
 export default function ServicesOfferingsSection({
   label = "",
-  title = "Tailored Content Packages & Creative Collaborations",
+  title = "Ways We Can Work Together",
   services = DEFAULT_SERVICES
 }: ServicesOfferingsSectionProps) {
   const getIcon = (iconName: string) => {
