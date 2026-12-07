@@ -29,7 +29,7 @@ Today, I continue sharing that mission through my content. What drives me is cre
   rightImageSrc = "https://images.pexels.com/photos/1633578/pexels-photo-1633578.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
   rightImageAlt = "Kathy setting up editorial food photography shoot in 9:16 vertical portrait",
   instagramHandle = "@kathyfitandwell",
-  email = "hello@kathyfitandwell.com",
+  email = "kathyfitandwell@gmail.com",
   location = ""
 }: AboutMeSectionProps) {
   return (

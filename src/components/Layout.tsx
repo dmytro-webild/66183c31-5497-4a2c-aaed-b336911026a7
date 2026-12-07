@@ -34,7 +34,7 @@ export default function Layout() {
           stickerText="food content creator"
           newsletterTitle="Subscribe for Recipe Updates & Media Kit"
           emailLabel="Business email"
-          emailPlaceholder="hello@kathyfitandwell.com"
+          emailPlaceholder="kathyfitandwell@gmail.com"
           submitText="Subscribe"
           imageSrc="https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668430210-odzekl1o.jpg"
           imageAlt="Front view nutritious orange smoothie arrangement"
@@ -52,8 +52,8 @@ export default function Layout() {
               title: "Direct Contact",
               items: [
                 {
-                  label: "hello@kathyfitandwell.com",
-                  href: "mailto:hello@kathyfitandwell.com"
+                  label: "kathyfitandwell@gmail.com",
+                  href: "mailto:kathyfitandwell@gmail.com"
                 },
                 {
                   label: "@kathyfitandwell",
