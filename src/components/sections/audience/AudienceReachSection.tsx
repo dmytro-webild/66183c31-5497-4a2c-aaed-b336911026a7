@@ -15,11 +15,11 @@ type AudienceReachSectionProps = {
 export default function AudienceReachSection({
   label = "/Demographics & Social Analytics",
   title = "Audience Insights & Creator Reach",
-  instagramFollowers = "150,000+",
-  femaleAudiencePercentage = "78%",
-  mainAgeRange = "24 – 38 yrs",
+  instagramFollowers = "27K +",
+  femaleAudiencePercentage = "80%",
+  mainAgeRange = "245 – 34 yrs",
   usAudiencePercentage = "82%",
-  accountsReached = "1,200,000+"
+  accountsReached = "13M +"
 }: AudienceReachSectionProps) {
   return (
     <section id="audience" className="relative bg-background py-[var(--section-space)] text-foreground overflow-hidden">
@@ -220,12 +220,12 @@ export default function AudienceReachSection({
                 <div className="bg-primary h-full rounded-full" style={{ width: usAudiencePercentage }} />
               </div>
               <p className="text-[length:var(--text-small)] text-muted-foreground mt-3">
-                Top metropolitan markets include Los Angeles, New York City, San Francisco, Chicago, and Austin.
+                
               </p>
             </div>
 
             <div className="mt-6 pt-3 border-t border-border/60 flex flex-wrap items-center gap-2 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
-              <span className="bg-background px-2.5 py-1 rounded border border-border text-primary font-semibold">United States: 82%</span>
+              <span className="bg-background px-2.5 py-1 rounded border border-border text-primary font-semibold">United States: 37%</span>
               <span className="bg-background px-2.5 py-1 rounded border border-border">Canada: 8%</span>
               <span className="bg-background px-2.5 py-1 rounded border border-border">UK & EU: 10%</span>
             </div>
