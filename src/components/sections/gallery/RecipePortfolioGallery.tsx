@@ -168,7 +168,7 @@ export default function RecipePortfolioGallery({
                       <Utensils className="w-3.5 h-3.5" /> Vertical 9:16
                     </span>
                     <a href="#contact" className="btn-link">
-                      Inquire Reel
+                      
                     </a>
                   </div>
                 </div>
