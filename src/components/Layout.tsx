@@ -62,7 +62,7 @@ export default function Layout() {
                   href: "https://instagram.com/kathyfitandwell"
                 },
                 {
-                  label: "TikTok",
+                  label: "",
                   href: "https://tiktok.com"
                 },
                 {
