@@ -123,16 +123,6 @@ Today, I continue sharing that mission through my content. What drives me is cre
                 </p>
               </div>
             </div>
-
-            {/* CTAs */}
-            <div className="pt-4 flex flex-wrap items-center gap-4 border-t border-border/60">
-              <a href="#contact" className="btn-primary">
-                <p className="btn-label">Book Brand Collaboration</p>
-              </a>
-              <a href={`mailto:${email}`} className="btn-secondary">
-                <p className="btn-label">Direct Email Inquiry</p>
-              </a>
-            </div>
           </div>
 
         </div>
