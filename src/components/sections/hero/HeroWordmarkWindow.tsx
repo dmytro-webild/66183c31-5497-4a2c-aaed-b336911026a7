@@ -176,7 +176,7 @@ const HeroWordmarkWindow = ({
             <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-[30%] bg-linear-to-t from-black/60 to-transparent" />
             <div className="absolute bottom-0 left-1/2 flex w-[var(--container)] -translate-x-1/2 items-end justify-between gap-[1rem] pb-[clamp(1.5rem,4svh,2.75rem)] font-mono text-[length:var(--text-label)] uppercase leading-none tracking-[var(--label-tracking)] text-white z-10">
               <p>{leftLabel}</p>
-              <p>{instagramHandle} // {rightLabel}</p>
+              <p>{instagramHandle} {rightLabel}</p>
             </div>
           </motion.div>
         </div>
