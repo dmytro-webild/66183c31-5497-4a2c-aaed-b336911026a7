@@ -77,7 +77,7 @@ type RecipePortfolioGalleryProps = {
 
 export default function RecipePortfolioGallery({
   label = "/Recipe Portfolio & Culinary Styling",
-  title = "Editorial Food Photography & Recipe Development"
+  title = "A Taste of My Work"
 }: RecipePortfolioGalleryProps) {
   const [filter, setFilter] = useState<"all" | "smoothies" | "breakfast" | "bowls" | "desserts">("all");
 
