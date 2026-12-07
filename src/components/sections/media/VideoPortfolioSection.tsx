@@ -30,7 +30,7 @@ const DEFAULT_VIDEOS: VideoPortfolioItem[] = [
   {
     id: "v2",
     title: "5-Minute Golden Turmeric Bowl Tutorial",
-    brand: "Nutiva",
+    brand: "",
     views: "1.2M Views",
     platform: "TikTok",
     thumbnailSrc: "https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
