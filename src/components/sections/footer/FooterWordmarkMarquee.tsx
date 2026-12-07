@@ -3,9 +3,7 @@ import { motion, useReducedMotion, useScroll, useTransform } from "motion/react"
 import { ArrowUpRight } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import ImageScrollParallax from "@/components/animation/ImageScrollParallax";
 import ToastedSticker from "@/components/kit/ToastedSticker";
-import { useSiteForm } from "@/components/kit/submitForm";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -15,16 +13,6 @@ type FooterColumn = { title: string; items: FooterLink[] };
 type FooterWordmarkMarqueeProps = {
   wordmark?: string;
   stickerText?: string;
-  newsletterTitle?: string;
-  emailLabel?: string;
-  emailPlaceholder?: string;
-  submitText?: string;
-  successText?: string;
-  sendingText?: string;
-  errorText?: string;
-  imageSrc?: string;
-  imageAlt?: string;
-  caption?: string;
   columns?: FooterColumn[];
   copyright?: string;
   credit?: string;
@@ -42,16 +30,6 @@ const DEFAULT_COLUMNS: FooterColumn[] = [
 const FooterWordmarkMarquee = ({
   wordmark = "KathyFit&Well",
   stickerText = "food content creator",
-  newsletterTitle = "Subscribe for Recipe Updates & Media Kit",
-  emailLabel = "Business email*",
-  emailPlaceholder = "kathyfitandwell@gmail.com",
-  submitText = "Subscribe",
-  successText = "Welcome to KathyFit&Well updates!",
-  sendingText = "Subscribing...",
-  errorText = "Could not subscribe, please try again",
-  imageSrc = "https://img.b2bpic.net/free-photo/healthy-kiwi-smoothie-summer-recipe_53876-33871.jpg",
-  imageAlt = "Healthy kiwi smoothie summer recipe",
-  caption = "/ Food Content Creator & Recipe Developer",
   columns = DEFAULT_COLUMNS,
   copyright = "© 2026 KathyFit&Well. All rights reserved.",
   credit = "Designed for KathyFit&Well",
@@ -60,7 +38,6 @@ const FooterWordmarkMarquee = ({
 }: FooterWordmarkMarqueeProps) => {
   const reduce = useReducedMotion();
   const ref = useRef<HTMLElement>(null);
-  const form = useSiteForm();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end end"] });
   const x = useTransform(scrollYProgress, [0, 1], ["0%", "-25%"]);
 
@@ -79,36 +56,8 @@ const FooterWordmarkMarquee = ({
           ))}
         </motion.div>
       </div>
-      <div className="mx-auto mt-[clamp(3rem,6vw,5.5rem)] grid w-[var(--container)] grid-cols-1 gap-[clamp(3rem,5vw,5rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)]">
-        <div className="flex flex-col">
-          <h2 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary">{newsletterTitle}</h2>
-          <form onSubmit={form.onSubmit} className="mt-6 flex max-w-[34rem] flex-col gap-5">
-            {form.honeypot}
-            <label className="flex flex-col gap-2">
-              <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">{emailLabel}</p>
-              <input
-                type="email"
-                name="email"
-                required
-                placeholder={emailPlaceholder}
-                className="w-full border-b border-input bg-transparent py-2.5 text-[length:var(--text-body)] text-foreground outline-none placeholder:text-muted-foreground focus:border-foreground"
-              />
-            </label>
-            <div className="flex flex-wrap items-center gap-4">
-              <button type="submit" disabled={form.sent || form.sending} aria-live="polite" className="btn-primary">
-                <p className="btn-label font-mono uppercase tracking-[var(--label-tracking)]">{form.sending ? sendingText : form.failed ? errorText : submitText}</p>
-              </button>
-              {form.sent && <p role="status" className="text-[length:var(--text-small)] font-mono text-primary">{successText}</p>}
-            </div>
-          </form>
-          {imageSrc && (
-            <div className="mt-[clamp(2rem,4vw,3.5rem)] max-w-[280px]">
-              <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.15} className="aspect-[9/16] rounded-[var(--radius-image)] border border-border" />
-              {caption && <p className="mt-3 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">{caption}</p>}
-            </div>
-          )}
-        </div>
-        <div className="grid grid-cols-2 gap-x-[var(--gap)] gap-y-[clamp(2.5rem,4vw,3.5rem)] sm:grid-cols-3">
+      <div className="mx-auto mt-[clamp(3rem,6vw,5.5rem)] w-[var(--container)]">
+        <div className="grid grid-cols-2 gap-x-[var(--gap)] gap-y-[clamp(2.5rem,4vw,3.5rem)] sm:grid-cols-4">
           {columns.map((column, index) => (
             <div key={index} className="flex min-w-0 flex-col gap-5">
               <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary">{column.title}</h3>
