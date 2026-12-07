@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Media from "@/components/kit/Media";
 import { Sparkles, Utensils, Heart } from "lucide-react";
@@ -79,10 +78,6 @@ export default function RecipePortfolioGallery({
   label = "",
   title = "A Taste of My Work"
 }: RecipePortfolioGalleryProps) {
-  const [filter, setFilter] = useState<"all" | "smoothies" | "breakfast" | "bowls" | "desserts">("all");
-
-  const filteredItems = filter === "all" ? PORTFOLIO_ITEMS : PORTFOLIO_ITEMS.filter((item) => item.category === filter);
-
   return (
     <section id="recipes" className="relative bg-background py-[var(--section-space)] text-foreground">
       <div className="w-[var(--container)] mx-auto">
@@ -97,35 +92,12 @@ export default function RecipePortfolioGallery({
               {title}
             </h2>
           </div>
-
-          {/* Filter Tags */}
-          <div className="flex flex-wrap items-center gap-2">
-            {[
-              { id: "all", label: "All Works" },
-              { id: "smoothies", label: "Smoothies & Drinks" },
-              { id: "breakfast", label: "Breakfast" },
-              { id: "bowls", label: "Bowls" },
-              { id: "desserts", label: "Desserts" }
-            ].map((tag) => (
-              <button
-                key={tag.id}
-                onClick={() => setFilter(tag.id as RecipePortfolioItem["category"])}
-                className={`px-4 py-2 rounded-full font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] transition-colors ${
-                  filter === tag.id
-                    ? "bg-primary text-primary-foreground font-medium"
-                    : "bg-tint-1 text-muted-foreground border border-border hover:bg-background"
-                }`}
-              >
-                {tag.label}
-              </button>
-            ))}
-          </div>
         </div>
 
         {/* 9:16 Vertical Image Gallery Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           <AnimatePresence mode="popLayout">
-            {filteredItems.map((item) => (
+            {PORTFOLIO_ITEMS.map((item) => (
               <motion.div
                 key={item.id}
                 layout
