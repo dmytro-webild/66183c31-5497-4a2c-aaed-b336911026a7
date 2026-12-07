@@ -26,8 +26,8 @@ export default function HomePage() {
         <HeroWordmarkWindow
           title="KathyFit&Well"
           description="Healthy food content creator, recipe developer & food stylist. Crafting editorial recipe content & high-converting short-form videos for brands."
-          imageSrc="https://img.b2bpic.net/free-photo/healthy-fruits-natural-smoothie_23-2148574142.jpg"
-          imageAlt="KathyFit&Well fresh healthy smoothie and food content creation setup"
+          imageSrc="https://img.b2bpic.net/free-photo/young-woman-making-salad-kitchen_1303-20192.jpg"
+          imageAlt="Young woman making salad at the kitchen"
           leftLabel="/Los Angeles, CA"
           rightLabel="/Content Creator & Recipe Developer"
           marquee={[
@@ -50,50 +50,50 @@ export default function HomePage() {
             {
               name: "Golden Turmeric Smoothie Bowl",
               price: "Recipe Reel",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-little-cake-slice-with-apricots-inside-plate-light-background-cake-biscuit-sugar-sweet-bake-dough_140725-22857.jpg",
-              imageAlt: "Golden turmeric smoothie bowl with apricot garnish"
+              imageSrc: "https://img.b2bpic.net/free-photo/pumpkin-soup-white_501050-239.jpg",
+              imageAlt: "Pumpkin soup on white"
             },
             {
               name: "Crispy Seeded Avocado Toast",
               price: "Brand Photo",
-              imageSrc: "https://img.b2bpic.net/free-photo/organic-broccoli-with-leaves-white-table_114579-76132.jpg",
-              imageAlt: "Avocado toast with fresh organic greens"
+              imageSrc: "https://img.b2bpic.net/free-photo/various-toasts-with-veggie-cream-plate_23-2148698708.jpg",
+              imageAlt: "Various toasts with veggie cream on plate"
             },
             {
               name: "Wild Mushroom & Grain Bowl",
               price: "Recipe Dev",
-              imageSrc: "https://img.b2bpic.net/free-photo/onions-pumpkin-arrangement_23-2148934789.jpg",
-              imageAlt: "Roasted grain bowl with autumn vegetables"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-mushroom-soup-with-fresh-mushrooms-dark-space_140725-75755.jpg",
+              imageAlt: "Top view delicious mushroom soup with fresh mushrooms on dark space"
             },
             {
               name: "Creamy Plant Matcha Latte",
               price: "Video Reel",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-mushroom-soup-with-seasonings-dark-desk_140725-75771.jpg",
-              imageAlt: "Creamy plant-based matcha latte"
+              imageSrc: "https://img.b2bpic.net/free-photo/bowl-with-matcha-green-tea-with-foam-gray-stone-surface_166373-877.jpg",
+              imageAlt: "Bowl with matcha green tea with foam on a gray stone surface"
             },
             {
               name: "Citrus Berry Harvest Tart",
               price: "Food Styling",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-creamy-cake-with-lemon-candies-white-background-biscuit-cream-cake-tea-candy_140725-96369.jpg",
-              imageAlt: "Vibrant berry and citrus tart"
+              imageSrc: "https://img.b2bpic.net/free-photo/homemade-delicious-rustic-summer-berry-tartles_114579-10242.jpg",
+              imageAlt: "Homemade delicious rustic summer berry tartles"
             },
             {
               name: "Fresh Antioxidant Berry Bowl",
               price: "Brand Shoot",
-              imageSrc: "https://img.b2bpic.net/free-photo/various-healthy-fruits-wooden-table-top_23-2147877136.jpg",
-              imageAlt: "Assorted healthy berries and fresh fruits"
+              imageSrc: "https://img.b2bpic.net/free-photo/delicious-sweet-acai-bowl-arrangement_23-2149186008.jpg",
+              imageAlt: "Delicious sweet açai bowl arrangement"
             },
             {
               name: "Green Goddess Nourish Bowl",
               price: "Recipe Reel",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-sauce-sauce-tomatoes-onion-lemon-oil-bottle-garlic-cream-notebook_140725-73787.jpg",
-              imageAlt: "Green goddess nourish bowl with herbs and dressing"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-fresh-salad-with-fried-egg_181624-25458.jpg",
+              imageAlt: "Top view of the fresh salad with a fried egg"
             },
             {
               name: "Roasted Summer Veggie Bowl",
               price: "Sponsored",
-              imageSrc: "https://img.b2bpic.net/free-photo/healthy-food-composition-with-elegant-style_23-2147992932.jpg",
-              imageAlt: "Roasted vegetables in an elegant food photo arrangement"
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-fresh-salad-with-arugula-avocado-tomato_141793-4608.jpg",
+              imageAlt: "Front view fresh salad with arugula avocado and tomato"
             }
           ]}
           button={{
@@ -114,21 +114,21 @@ export default function HomePage() {
               sticker: "food-first"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/mixed-sliced-fruit_1339-8450.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/pleased-young-female-gardener-wearing-gardening-hat-holding-vegetable-basket-showing-look-gesture-with-tomato_141793-126787.jpg",
               caption: "Short-form video creation",
               sticker: "150K+ reach"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/roasted-sausage-vegetables-pan_140725-1279.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-young-woman-posing-kitchen_1153-5088.jpg",
               caption: "Editorial food styling",
               sticker: "crafted with care"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-tasty-dessert-cup-appetizing-herbal-tea-bowls-chocolate-cream-colorful-candies-herbs-strawberries-dark-table_140725-111800.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/female-product-photographer-studio_23-2148970224.jpg",
               caption: "Daily healthy lifestyle content"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-asparagus-with-salad_23-2148622386.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/assortment-fresh-sushi-rolls-nigiri-dark-plate-with-chopsticks_84443-91533.jpg",
               caption: "Brand campaign visual assets"
             }
           ]}
@@ -142,38 +142,38 @@ export default function HomePage() {
           ariaLabel="KathyFit&Well brand content portfolio and recipe media"
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/glass-water-with-vegetable-leaves-white-surface_181624-5545.jpg",
-              imageAlt: "Fresh matcha smoothie and hydration content shoot",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-cream-cake-with-fruits-toys_140725-133249.jpg",
+              imageAlt: "Top view delicious cream cake with fruits and toys",
               caption: "Morning Matcha Reel"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-oatmeal-bowl-with-raspberries-wooden-tray_23-2147916199.jpg",
-              imageAlt: "Oatmeal bowl with raspberries recipe styling",
+              imageSrc: "https://img.b2bpic.net/free-photo/female-food-blogger-streaming-home_23-2148771608.jpg",
+              imageAlt: "Female food blogger streaming at home",
               caption: "Raspberry Oat Bowl Shoot"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/mature-smiling-tattoo-woman-eating-salad-fruits-vegetables-attractive-mature-woman-with-fresh-green-fruit-salad-home-senior-woman-apron-standing-kitchen-counter-relaxing-house_609648-2972.jpg",
-              imageAlt: "Kathy preparing fresh salad in editorial kitchen",
+              imageSrc: "https://img.b2bpic.net/free-photo/root-vegetables-ingredients-making-salad-from-vegetables-baked-oven-healthy-food_127032-2931.jpg",
+              imageAlt: "Root vegetables and ingredients for making salad from vegetables baked in the oven Healthy food",
               caption: "Kitchen Creative Session"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/happy-young-woman-looking-her-husband-cooking-broccoli-frying-pan_23-2147947707.jpg",
-              imageAlt: "Healthy cooking video production shoot",
+              imageSrc: "https://img.b2bpic.net/free-photo/mobile-phone-ingredients-baked-oval-bread-plate-against-wooden-backdrop_23-2147975093.jpg",
+              imageAlt: "Mobile phone; ingredients and baked oval bread on plate against wooden backdrop",
               caption: "Cooking Reel Production"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/vegetarian-buddha-bowl-with-fresh-vegetable-salad-chickpea_1150-42369.jpg",
-              imageAlt: "Vegetarian buddha bowl photography",
+              imageSrc: "https://img.b2bpic.net/free-photo/buddha-bowl-with-healthy-vegetables-plate-closeup_1220-7632.jpg",
+              imageAlt: "Buddha bowl with healthy vegetables on plate Closeup",
               caption: "Buddha Bowl Brand Shoot"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-woman-learning-make-sushi_23-2151202909.jpg",
-              imageAlt: "Culinary content creation behind the scenes",
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-studio-endorsing-laptop-from-brand-sponsoring-video_482257-121783.jpg",
+              imageAlt: "Woman in studio endorsing laptop from brand sponsoring video",
               caption: "Culinary Styling Masterclass"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-broccoli-potatoes-tomatoes-fresh-ripe-brown-desk-grey-floor_140725-13186.jpg",
-              imageAlt: "Fresh farm produce editorial flatlay",
+              imageSrc: "https://img.b2bpic.net/free-photo/businesswoman-working-home-quarantine_1157-34049.jpg",
+              imageAlt: "Businesswoman working at home on quarantine",
               caption: "Organic Produce Stills"
             }
           ]}
@@ -188,8 +188,8 @@ export default function HomePage() {
             {
               title: "Short-Form Video Content",
               description: "High-energy short-form Reels, TikToks, and UGC videos highlighting wholesome recipes, healthy living tips, and authentic brand integrations.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-jam-with-ingredients-table_23-2147877242.jpg",
-              imageAlt: "Short form video creation and recipe filming",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-cooked-italian-pasta-with-meat-different-seasonings-blue-surface_140725-61962.jpg",
+              imageAlt: "Top view cooked italian pasta with meat and different seasonings on the blue surface",
               detailSrc: "https://img.b2bpic.net/free-photo/overhead-view-tomatoes-grapes-smoked-sausages-cheese-platter-with-bread-slices_23-2148162068.jpg",
               detailAlt: "Overhead food platter arrangement for social video",
               cta: {
@@ -200,8 +200,8 @@ export default function HomePage() {
             {
               title: "Recipe Development",
               description: "Custom plant-focused and wellness-inspired recipes designed specifically for your brand, paired with vibrant, styled food photography.",
-              imageSrc: "https://img.b2bpic.net/free-photo/plate-with-salad-toast-bread_23-2148515367.jpg",
-              imageAlt: "Plated salad and toast recipe development",
+              imageSrc: "https://img.b2bpic.net/free-photo/healthy-food-lunch-boxes-top-view_23-2149060410.jpg",
+              imageAlt: "Healthy food lunch boxes top view",
               detailSrc: "https://img.b2bpic.net/free-photo/kiwi-slices-marmalade-candies-wooden-plate_114579-32911.jpg",
               detailAlt: "Fresh kiwi slices and food styling details",
               cta: {
@@ -212,8 +212,8 @@ export default function HomePage() {
             {
               title: "Brand Partnerships",
               description: "Integrated sponsored posts, dedicated campaign series, and long-term brand ambassador collaborations reaching over 150K monthly health-conscious followers.",
-              imageSrc: "https://img.b2bpic.net/free-photo/female-chef-mixing-ingredients-bowl_23-2148491237.jpg",
-              imageAlt: "Content creator preparing sponsored brand content",
+              imageSrc: "https://img.b2bpic.net/free-photo/happy-business-woman-white-shirt_23-2148095748.jpg",
+              imageAlt: "Happy business woman in white shirt",
               detailSrc: "https://img.b2bpic.net/free-photo/front-view-lemon-cocktails-with-ice-white-table-citrus-drink-juice-cocktail_140725-124830.jpg",
               detailAlt: "Vibrant citrus drinks for brand campaign",
               cta: {
