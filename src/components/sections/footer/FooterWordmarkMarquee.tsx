@@ -20,17 +20,10 @@ type FooterWordmarkMarqueeProps = {
   className?: string;
 };
 
-const DEFAULT_COLUMNS: FooterColumn[] = [
-  { title: "Location", items: [{ label: "Los Angeles, CA" }] },
-  { title: "Direct Contact", items: [{ label: "kathyfitandwell@gmail.com", href: "mailto:kathyfitandwell@gmail.com" }, { label: "@kathyfitandwell", href: "https://instagram.com/kathyfitandwell" }] },
-  { title: "Socials", items: [{ label: "Instagram", href: "https://instagram.com/kathyfitandwell" }, { label: "TikTok", href: "https://tiktok.com" }, { label: "Pinterest", href: "https://pinterest.com" }, { label: "YouTube", href: "https://youtube.com" }] },
-  { title: "Navigation", items: [{ label: "Home", href: "/" }, { label: "About Me", href: "/#about" }, { label: "Recipe Portfolio", href: "/#recipes" }, { label: "Brand Content & Media", href: "/#media" }, { label: "Services", href: "/#services" }, { label: "Brands I've Worked With", href: "/#brands" }, { label: "Audience & Reach", href: "/#audience" }, { label: "Thank You / Contact", href: "/#contact" }] },
-];
-
 const FooterWordmarkMarquee = ({
   wordmark = "KathyFit&Well",
   stickerText = "food content creator",
-  columns = DEFAULT_COLUMNS,
+  columns = [],
   copyright = "© 2026 KathyFit&Well. All rights reserved.",
   credit = "Designed for KathyFit&Well",
   ariaLabel = "Footer",
@@ -56,29 +49,31 @@ const FooterWordmarkMarquee = ({
           ))}
         </motion.div>
       </div>
-      <div className="mx-auto mt-[clamp(3rem,6vw,5.5rem)] w-[var(--container)]">
-        <div className="grid grid-cols-2 gap-x-[var(--gap)] gap-y-[clamp(2.5rem,4vw,3.5rem)] sm:grid-cols-4">
-          {columns.map((column, index) => (
-            <div key={index} className="flex min-w-0 flex-col gap-5">
-              <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary">{column.title}</h3>
-              <ul className="flex flex-col gap-2.5">
-                {column.items.map((item, i) => (
-                  <li key={i}>
-                    {item.href ? (
-                      <a href={item.href} className="group inline-flex items-center gap-1 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] [overflow-wrap:anywhere] hover:opacity-70">
-                        <p className="min-w-0">{item.label}</p>
-                        <ArrowUpRight aria-hidden="true" className="size-[1em] shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                      </a>
-                    ) : (
-                      <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] [overflow-wrap:anywhere]">{item.label}</p>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+      {columns && columns.length > 0 && (
+        <div className="mx-auto mt-[clamp(3rem,6vw,5.5rem)] w-[var(--container)]">
+          <div className="grid grid-cols-2 gap-x-[var(--gap)] gap-y-[clamp(2.5rem,4vw,3.5rem)] sm:grid-cols-4">
+            {columns.map((column, index) => (
+              <div key={index} className="flex min-w-0 flex-col gap-5">
+                <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary">{column.title}</h3>
+                <ul className="flex flex-col gap-2.5">
+                  {column.items.map((item, i) => (
+                    <li key={i}>
+                      {item.href ? (
+                        <a href={item.href} className="group inline-flex items-center gap-1 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] [overflow-wrap:anywhere] hover:opacity-70">
+                          <p className="min-w-0">{item.label}</p>
+                          <ArrowUpRight aria-hidden="true" className="size-[1em] shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                        </a>
+                      ) : (
+                        <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] [overflow-wrap:anywhere]">{item.label}</p>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
         </div>
-      </div>
+      )}
       <div className="mx-auto mt-[clamp(3rem,6vw,5rem)] flex w-[var(--container)] flex-wrap items-center justify-between gap-3 border-t border-border pt-5">
         <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] opacity-70">{copyright}</p>
         <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] opacity-70">{credit}</p>
