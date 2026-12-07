@@ -24,7 +24,7 @@ export default function AboutMeSection({
 My passion for wellness began at a really young age, after experiencing an eating disorder at 12 that changed my perspective on food, health, and nourishment. My recovery inspired me to help others build a healthier relationship with food and discover how nourishing their bodies can help them feel their absolute best.
 
 Today, I continue sharing that mission through my content. What drives me is creating content that goes beyond looking good, content that inspires, connects, and makes a positive difference in people’s lives.`,
-  leftImageSrc = "https://images.pexels.com/photos/3771106/pexels-photo-3771106.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop",
+  leftImageSrc = "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796679888563-6tikvj3o.jpg",
   leftImageAlt = "Kathy cooking in the kitchen holding fresh healthy salad ingredient in 9:16 vertical portrait",
   rightImageSrc = "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796679096841-lay0micg.jpg",
   rightImageAlt = "Kathy setting up editorial food photography shoot in 9:16 vertical portrait",
