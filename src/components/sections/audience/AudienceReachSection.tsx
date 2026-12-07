@@ -68,7 +68,7 @@ export default function AudienceReachSection({
                 {instagramFollowers}
               </h3>
               <p className="text-[length:var(--text-small)] text-muted-foreground mt-3">
-                Highly engaged health-conscious food lovers and wellness enthusiasts.
+                
               </p>
             </div>
             
