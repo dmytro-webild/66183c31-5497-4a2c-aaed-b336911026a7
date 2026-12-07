@@ -30,8 +30,8 @@ export default function HomePage() {
           title="KathyFit&Well"
           description="Food, Wellness & Lifestyle Content Creator | Custom Recipe Developer & Editorial Food Stylist crafting viral short-form video reels and high-converting brand campaigns."
           primaryButton={{ text: "Work With Kathy", href: "#contact" }}
-          imageSrc="https://images.pexels.com/photos/3771106/pexels-photo-3771106.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop"
-          imageAlt="Kathy creating healthy food recipe in kitchen in 9:16 vertical ratio"
+          imageSrc="https://img.b2bpic.net/free-photo/portrait-beautiful-brunette-woman-kitchen-wearing-bathrobe-chopping-vegetables-board_1258-198014.jpg"
+          imageAlt="Portrait of beautiful brunette woman in the kitchen wearing bathrobe chopping vegetables on board"
           leftLabel="Los Angeles, CA"
           rightLabel="hello@kathyfitandwell.com"
           instagramHandle="@kathyfitandwell"
