@@ -26,7 +26,7 @@ export default function AboutMeSection({
   rightImageAlt = "Kathy setting up editorial food photography shoot in 9:16 vertical portrait",
   instagramHandle = "@kathyfitandwell",
   email = "hello@kathyfitandwell.com",
-  location = "Los Angeles, CA"
+  location = ""
 }: AboutMeSectionProps) {
   return (
     <section id="about" className="relative bg-background py-[var(--section-space)] text-foreground overflow-hidden">
