@@ -62,7 +62,7 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     category: "Quick Lunches",
     prepTime: "15 mins",
     description: "Warm quinoa, roasted sweet potatoes, crispy chickpeas, and avocado tossed in green goddess herb dressing.",
-    imageSrc: "https://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796667826367-oil1ed7m.jpg",
     imageAlt: "Wooden bowl with salad",
     tag: "Featured"
   }
