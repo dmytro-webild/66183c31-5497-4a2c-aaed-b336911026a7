@@ -9,47 +9,35 @@ export default function Layout() {
         <NavbarSlashLinks
           brand="KathyFit&Well"
           navItems={[
-            {
-              name: "About Kathy",
-              href: "#about"
-            },
-            {
-              name: "Recipe Portfolio",
-              href: "#product"
-            },
-            {
-              name: "Brand Content",
-              href: "#gallery-corner-masks"
-            },
-            {
-              name: "Creator Services",
-              href: "#services"
-            },
-            {
-              name: "Collaboration Packages",
-              href: "#pricing-workshop-tickets"
-            }
+            { name: "Home", href: "/" },
+            { name: "About Me", href: "/#about" },
+            { name: "Recipe Portfolio", href: "/#recipes" },
+            { name: "Brand Content & Media", href: "/#media" },
+            { name: "Services", href: "/#services" },
+            { name: "Brands", href: "/#brands" },
+            { name: "Audience & Reach", href: "/#audience" },
+            { name: "Contact", href: "/#contact" }
           ]}
           primaryButton={{
-            text: "Partner With Me",
-            href: "#contact-reserve-form"
+            text: "Work With Kathy",
+            href: "/#contact"
           }}
-          introDelay={3}
+          introDelay={0.2}
         />
       </header>
-      <main className="flex-grow" data-button="pill" data-card="default" data-pattern="stripes">
+      <main className="flex-grow pt-16" data-button="pill" data-card="default" data-pattern="stripes">
         <Outlet />
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterWordmarkMarquee
           wordmark="KathyFit&Well"
           stickerText="food content creator"
-          newsletterTitle="Subscribe for Recipe & Creator Updates"
-          emailLabel="Email address"
+          newsletterTitle="Subscribe for Recipe Updates & Media Kit"
+          emailLabel="Business email"
           emailPlaceholder="hello@kathyfitandwell.com"
           submitText="Subscribe"
-          imageSrc="https://img.b2bpic.net/free-photo/carrot-juice-glass-with-citrus-by-cutting-board-stylish-kitchen-vitamin-mood_169016-69391.jpg"
-          imageAlt="Carrot juice glass with citrus by cutting board in stylish kitchen vitamin mood"
+          imageSrc="https://img.b2bpic.net/free-photo/front-view-nutritious-orange-smoothie-arrangement_23-2148545383.jpg"
+          imageAlt="Front view nutritious orange smoothie arrangement"
           caption="/ Food Content Creator & Recipe Developer"
           columns={[
             {
@@ -61,19 +49,15 @@ export default function Layout() {
               ]
             },
             {
-              title: "Hours",
-              items: [
-                {
-                  label: "Mon - Fri: 9:00 - 17:00 PST"
-                }
-              ]
-            },
-            {
-              title: "Contact",
+              title: "Direct Contact",
               items: [
                 {
                   label: "hello@kathyfitandwell.com",
                   href: "mailto:hello@kathyfitandwell.com"
+                },
+                {
+                  label: "@kathyfitandwell",
+                  href: "https://instagram.com/kathyfitandwell"
                 }
               ]
             },
@@ -82,7 +66,7 @@ export default function Layout() {
               items: [
                 {
                   label: "Instagram",
-                  href: "https://instagram.com"
+                  href: "https://instagram.com/kathyfitandwell"
                 },
                 {
                   label: "TikTok",
@@ -99,44 +83,48 @@ export default function Layout() {
               ]
             },
             {
-              title: "Explore",
+              title: "Navigation",
               items: [
                 {
                   label: "Home",
-                  href: "#hero"
+                  href: "/"
                 },
                 {
-                  label: "About",
-                  href: "#about"
+                  label: "About Me",
+                  href: "/#about"
                 },
                 {
-                  label: "Portfolio",
-                  href: "#product"
+                  label: "Recipe Portfolio",
+                  href: "/#recipes"
                 },
                 {
-                  label: "Media",
-                  href: "#gallery-corner-masks"
+                  label: "Brand Content & Media",
+                  href: "/#media"
                 },
                 {
                   label: "Services",
-                  href: "#services"
+                  href: "/#services"
                 },
                 {
-                  label: "Packages",
-                  href: "#pricing-workshop-tickets"
+                  label: "Brands I've Worked With",
+                  href: "/#brands"
                 },
                 {
-                  label: "Contact",
-                  href: "#contact-reserve-form"
+                  label: "Audience & Reach",
+                  href: "/#audience"
+                },
+                {
+                  label: "Thank You / Contact",
+                  href: "/#contact"
                 }
               ]
             }
           ]}
           copyright="© 2026 KathyFit&Well. All rights reserved."
           credit="Designed for KathyFit&Well"
-          successText="You are on the list! Welcome to KathyFit&Well updates."
-          sendingText="Sending..."
-          errorText="Not sent, please try again"
+          successText="Welcome to KathyFit&Well updates!"
+          sendingText="Subscribing..."
+          errorText="Could not subscribe, please try again"
           ariaLabel="Footer"
         />
       </footer>

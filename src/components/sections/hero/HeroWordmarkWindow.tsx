@@ -13,6 +13,8 @@ type HeroWordmarkWindowProps = {
   imageAlt?: string;
   leftLabel?: string;
   rightLabel?: string;
+  instagramHandle?: string;
+  email?: string;
   marquee?: string[];
   introDelay?: number;
   handoff?: boolean;
@@ -30,13 +32,22 @@ const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 
 const HeroWordmarkWindow = ({
   title = "KathyFit&Well",
-  description = "Healthy food content creator, recipe developer & food stylist. Crafting editorial recipe content & high-converting short-form videos for brands.",
-  primaryButton,
-  imageSrc = "https://img.b2bpic.net/free-photo/young-woman-making-salad-kitchen_1303-20192.jpg",
-  imageAlt = "Young woman making salad at the kitchen",
+  description = "Food, Wellness & Lifestyle Content Creator | Custom Recipe Developer & Editorial Food Stylist crafting viral short-form video reels and high-converting brand campaigns.",
+  primaryButton = { text: "Work With Kathy", href: "#contact" },
+  imageSrc = "https://img.b2bpic.net/free-photo/young-mother-home-cooking_23-2148389427.jpg",
+  imageAlt = "Young mother at home cooking",
   leftLabel = "/Los Angeles, CA",
-  rightLabel = "/Scroll down",
-  marquee = ["Recipe Developer", "Food Content Creator", "Brand Collaborations", "Short-Form Video", "Editorial Styling"],
+  rightLabel = "/hello@kathyfitandwell.com",
+  instagramHandle = "@kathyfitandwell",
+  email = "hello@kathyfitandwell.com",
+  marquee = [
+    "Recipe Developer",
+    "Food Content Creator",
+    "Short-Form Video Reels",
+    "Editorial Food Styling",
+    "Brand Collaborations",
+    "150K+ Community"
+  ],
   introDelay = 0,
   handoff = false,
   ariaLabel,
@@ -131,22 +142,25 @@ const HeroWordmarkWindow = ({
             {description && (
               <motion.p
                 {...rise(textAt)}
-                className="mt-[clamp(0.75rem,2.5svh,1.5rem)] w-[min(var(--container),27rem)] text-balance text-[length:var(--text-body-lg)] leading-[1.45] text-muted-foreground"
+                className="mt-[clamp(0.75rem,2.5svh,1.5rem)] w-[min(var(--container),30rem)] text-balance text-[length:var(--text-body-lg)] leading-[1.45] text-muted-foreground"
               >
                 {description}
               </motion.p>
             )}
             {primaryButton && (
-              <motion.div {...rise(textAt + 0.1)} className="mt-[clamp(1rem,2.5svh,1.5rem)]">
-                <a href={primaryButton.href ?? "#"} className="btn-primary">
+              <motion.div {...rise(textAt + 0.1)} className="mt-[clamp(1rem,2.5svh,1.5rem)] flex items-center gap-3">
+                <a href={primaryButton.href ?? "#contact"} className="btn-primary">
                   <p className="btn-label">{primaryButton.text}</p>
+                </a>
+                <a href={`mailto:${email}`} className="btn-secondary">
+                  <p className="btn-label">{email}</p>
                 </a>
               </motion.div>
             )}
           </motion.div>
 
-          <motion.div style={{ clipPath: clip }} className="absolute inset-0 z-[5] overflow-hidden bg-tint-1">
-            <motion.div style={{ y: imageY, scale: imageScale }} className="absolute inset-x-0 -top-[8%] h-[116%] will-change-transform">
+          <motion.div style={{ clipPath: clip }} className="absolute inset-0 z-[5] overflow-hidden bg-tint-1 flex items-center justify-center">
+            <motion.div style={{ y: imageY, scale: imageScale }} className="absolute inset-0 size-full will-change-transform flex items-center justify-center">
               <MotionMedia
                 src={imageSrc}
                 alt={imageAlt}
@@ -156,13 +170,13 @@ const HeroWordmarkWindow = ({
                 decoding="async"
                 animate={live ? { transform: ["scale(1)", "scale(1.06)", "scale(1)"] } : undefined}
                 transition={{ duration: 28, ease: "linear", repeat: Infinity }}
-                className="size-full object-cover"
+                className="size-full object-cover aspect-[9/16] max-w-[540px] mx-auto"
               />
             </motion.div>
-            <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-[30%] bg-linear-to-t from-black/45 to-transparent" />
-            <div className="absolute bottom-0 left-1/2 flex w-[var(--container)] -translate-x-1/2 items-end justify-between gap-[1rem] pb-[clamp(1.5rem,4svh,2.75rem)] font-mono text-[length:var(--text-label)] uppercase leading-none tracking-[var(--label-tracking)] text-white">
+            <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-[30%] bg-linear-to-t from-black/60 to-transparent" />
+            <div className="absolute bottom-0 left-1/2 flex w-[var(--container)] -translate-x-1/2 items-end justify-between gap-[1rem] pb-[clamp(1.5rem,4svh,2.75rem)] font-mono text-[length:var(--text-label)] uppercase leading-none tracking-[var(--label-tracking)] text-white z-10">
               <p>{leftLabel}</p>
-              <p>{rightLabel}</p>
+              <p>{instagramHandle} // {rightLabel}</p>
             </div>
           </motion.div>
         </div>
