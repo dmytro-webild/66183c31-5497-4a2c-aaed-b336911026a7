@@ -165,7 +165,7 @@ export default function RecipePortfolioGallery({
 
                   <div className="pt-2 border-t border-border/50 flex items-center justify-between font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
                     <span className="inline-flex items-center gap-1">
-                      <Utensils className="w-3.5 h-3.5" /> Vertical 9:16
+                      <Utensils className="w-3.5 h-3.5" />
                     </span>
                     <a href="#contact" className="btn-link">
                       
