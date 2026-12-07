@@ -17,7 +17,7 @@ const RECIPE_PICS: RecipeImageItem[] = [
   },
   {
     id: "2",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796667931329-yzfvox02.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668560135-mf98hmof.png",
     imageAlt: "Crispy seeded avocado toast"
   },
   {
