@@ -36,7 +36,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     id: "r3",
     title: "Iced Ceremonial Matcha Oat Latte",
     category: "smoothies",
-    categoryLabel: "Beverage Styling",
+    categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668236474-brccgfci.jpg",
     imageAlt: "Close up on green smoothie",
     brandPartner: ""
