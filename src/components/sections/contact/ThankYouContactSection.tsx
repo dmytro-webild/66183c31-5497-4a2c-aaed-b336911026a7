@@ -21,7 +21,7 @@ export default function ThankYouContactSection({
   thankYouParagraph = "I truly appreciate you taking the time to explore my recipe portfolio and brand content work. Whether you're a food brand looking for custom recipe development, viral short-form video reels, editorial food styling, or a long-term ambassador partnership — I'd love to collaborate and create something delicious together!",
   imageSrc = "https://img.b2bpic.net/free-photo/portrait-smiling-brunette-woman-sits-home-drinks-cup-tea-kitchen-relaxes-enjoys-dayoff_1258-199873.jpg",
   imageAlt = "Portrait of smiling brunette woman sits at home drinks cup of tea in kitchen relaxes enjoys dayoff",
-  email = "hello@kathyfitandwell.com",
+  email = "kathyfitandwell@gmail.com",
   instagramHandle = "@kathyfitandwell",
   location = "Los Angeles, CA"
 }: ThankYouContactSectionProps) {
@@ -150,7 +150,7 @@ export default function ThankYouContactSection({
                       type="email"
                       name="email"
                       required
-                      placeholder="e.g. hello@kathyfitandwell.com"
+                      placeholder="e.g. kathyfitandwell@gmail.com"
                       className="w-full border-b border-input bg-transparent py-2.5 text-[length:var(--text-body)] text-foreground outline-none placeholder:text-muted-foreground focus:border-foreground"
                     />
                   </div>

@@ -34,7 +34,7 @@ type FooterWordmarkMarqueeProps = {
 
 const DEFAULT_COLUMNS: FooterColumn[] = [
   { title: "Location", items: [{ label: "Los Angeles, CA" }] },
-  { title: "Direct Contact", items: [{ label: "hello@kathyfitandwell.com", href: "mailto:hello@kathyfitandwell.com" }, { label: "@kathyfitandwell", href: "https://instagram.com/kathyfitandwell" }] },
+  { title: "Direct Contact", items: [{ label: "kathyfitandwell@gmail.com", href: "mailto:kathyfitandwell@gmail.com" }, { label: "@kathyfitandwell", href: "https://instagram.com/kathyfitandwell" }] },
   { title: "Socials", items: [{ label: "Instagram", href: "https://instagram.com/kathyfitandwell" }, { label: "TikTok", href: "https://tiktok.com" }, { label: "Pinterest", href: "https://pinterest.com" }, { label: "YouTube", href: "https://youtube.com" }] },
   { title: "Navigation", items: [{ label: "Home", href: "/" }, { label: "About Me", href: "/#about" }, { label: "Recipe Portfolio", href: "/#recipes" }, { label: "Brand Content & Media", href: "/#media" }, { label: "Services", href: "/#services" }, { label: "Brands I've Worked With", href: "/#brands" }, { label: "Audience & Reach", href: "/#audience" }, { label: "Thank You / Contact", href: "/#contact" }] },
 ];
@@ -44,7 +44,7 @@ const FooterWordmarkMarquee = ({
   stickerText = "food content creator",
   newsletterTitle = "Subscribe for Recipe Updates & Media Kit",
   emailLabel = "Business email*",
-  emailPlaceholder = "hello@kathyfitandwell.com",
+  emailPlaceholder = "kathyfitandwell@gmail.com",
   submitText = "Subscribe",
   successText = "Welcome to KathyFit&Well updates!",
   sendingText = "Subscribing...",
