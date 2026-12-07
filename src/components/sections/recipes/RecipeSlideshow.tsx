@@ -60,7 +60,7 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     id: "5",
     title: "Green Goddess Nourish Buddha Bowl",
     category: "Quick Lunches",
-    prepTime: "15 mins",
+    prepTime: "",
     description: "Warm quinoa, roasted sweet potatoes, crispy chickpeas, and avocado tossed in green goddess herb dressing.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668560135-mf98hmof.png",
     imageAlt: "Wooden bowl with salad",
