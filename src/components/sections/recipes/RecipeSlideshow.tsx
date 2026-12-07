@@ -22,7 +22,7 @@ const DEFAULT_RECIPES: RecipeItem[] = [
     category: "Breakfast & Drinks",
     prepTime: "5 mins",
     description: "Creamy tropical smoothie packed with anti-inflammatory turmeric, ginger, organic coconut yogurt, and passionfruit.",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796667855113-kodkn01t.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668615372-f28k0xv5.jpg",
     imageAlt: "Iced Passion fruit glass",
     tag: "Viral Recipe Reel"
   },
