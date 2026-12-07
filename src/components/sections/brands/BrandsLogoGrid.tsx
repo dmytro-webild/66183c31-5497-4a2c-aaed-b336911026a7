@@ -35,7 +35,7 @@ type BrandsLogoGridProps = {
 };
 
 export default function BrandsLogoGrid({
-  label = "/Brand Partnerships & Collaborations",
+  label = "",
   title = "Brands I've Worked With",
   subtitle = "Trusted by 16+ industry-leading healthy food, organic grocery, and wellness brands for high-converting social campaigns.",
   brands = BRANDS_LIST
