@@ -70,7 +70,7 @@ export default function Layout() {
                   href: "https://pinterest.com"
                 },
                 {
-                  label: "YouTube",
+                  label: "",
                   href: "https://youtube.com"
                 }
               ]
