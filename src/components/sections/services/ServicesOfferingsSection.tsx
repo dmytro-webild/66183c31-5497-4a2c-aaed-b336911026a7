@@ -42,21 +42,6 @@ const DEFAULT_SERVICES: ServiceOffering[] = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668370521-sv4yj9nn.jpg?_wi=1",
     imageAlt: "Healthy oatmeal with fresh fruits for breakfast",
     iconName: "utensils"
-  },
-  {
-    id: "s4",
-    title: "Brand Ambassador & Campaign Partnerships",
-    subtitle: "Long-Term Creative Synergy",
-    description: "Dedicated monthly brand ambassadorships including recurring recipe series, Instagram story takeovers, live cooking demos, and cross-platform campaign reach.",
-    deliverables: [
-      "Multi-Month Content Series",
-      "Dedicated Instagram Story Takeovers",
-      "Monthly Performance & Reach Analytics",
-      "Priority Recipe Integration"
-    ],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796668392177-dx5m0ir4.jpg",
-    imageAlt: "Closeup shot of healthy smoothie bowls with fruits and granola",
-    iconName: "award"
   }
 ];
 
