@@ -39,7 +39,7 @@ const HeroWordmarkWindow = ({
   leftLabel = "/Los Angeles, CA",
   rightLabel = "/hello@kathyfitandwell.com",
   instagramHandle = "@kathyfitandwell",
-  email = "hello@kathyfitandwell.com",
+  email = "kathyfitandwell@gmail.com",
   marquee = [
     "Recipe Developer",
     "Food Content Creator",
