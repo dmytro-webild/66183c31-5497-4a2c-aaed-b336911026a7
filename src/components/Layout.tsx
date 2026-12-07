@@ -36,8 +36,8 @@ export default function Layout() {
           emailLabel="Business email"
           emailPlaceholder="hello@kathyfitandwell.com"
           submitText="Subscribe"
-          imageSrc="https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=900&h=1600&fit=crop"
-          imageAlt="Healthy food styling smoothie glass in vertical 9:16 ratio"
+          imageSrc="https://img.b2bpic.net/free-photo/front-view-nutritious-orange-smoothie-arrangement_23-2148545383.jpg"
+          imageAlt="Front view nutritious orange smoothie arrangement"
           caption="/ Food Content Creator & Recipe Developer"
           columns={[
             {
