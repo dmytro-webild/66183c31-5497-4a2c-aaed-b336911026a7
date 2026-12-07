@@ -37,7 +37,7 @@ export default function Layout() {
               title: "",
               items: [
                 {
-                  label: "Los Angeles, CA"
+                  label: ""
                 }
               ]
             },
