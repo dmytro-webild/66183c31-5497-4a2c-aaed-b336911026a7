@@ -78,8 +78,8 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     categoryLabel: "Nourish Bowls",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796749340722-af610oso.mp4",
     imageAlt: "Delicious and healthy smoothie bowl with fresh fruit",
-    brandPartner: "Pure Superfoods",
-    prepTime: "12 MIN",
+    brandPartner: "",
+    prepTime: "",
     likes: "",
     dietary: [],
     description: "The idea was to show creatine in a different way, beyond the usual routine of mixing it with water. I wanted to bring the product into a familiar recipe, so I chose chocolate brownies as a fun and approachable way to demonstrate another way it could "
