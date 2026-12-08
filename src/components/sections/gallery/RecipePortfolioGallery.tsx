@@ -91,8 +91,8 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796685123642-ubua2430.mp4",
     imageAlt: "Tasty and healthy oatmeal porridge with fruit, berry and flax seeds",
-    brandPartner: "Earth Harvest",
-    prepTime: "25 MIN",
+    brandPartner: "",
+    prepTime: "",
     likes: "",
     dietary: [],
     description: "The focus was on making the featured apple caramel flavor the inspiration for the entire drink. Rather than simply adding the shot to a recipe, I built the flavor combination around it, choosing ingredients that complemented its notes and brought everything together. This allowed the featured product to feel like a natural part of the recipe, with a finished drink that was cohesive in both flavor and presentation."
