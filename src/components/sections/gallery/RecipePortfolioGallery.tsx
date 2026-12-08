@@ -130,7 +130,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796682279569-boc8xj0s.mp4",
     imageAlt: "Close up on delicious acai cereal bowl",
     prepTime: "10 MIN",
-    likes: 220,
+    likes: "",
     dietary: ["", "", ""],
     description: "The goal was to show how easily the yogurt cups could fit into everyday snacks. I wanted to create something simple and approachable that people could easily recreate at home, using the yogurt as the base for a fun little treat. It was a way to highlight the convenience of the product while showing that even a simple yogurt cup can become part of something creative and enjoyable."
   }
