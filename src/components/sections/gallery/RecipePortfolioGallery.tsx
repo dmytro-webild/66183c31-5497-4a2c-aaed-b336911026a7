@@ -34,7 +34,7 @@ export type RecipePortfolioItem = {
 const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
   {
     id: "r1",
-    title: "MATCHA IN AN APPLE",
+    title: "CHOCOLATE MAGIC SHELL YOGURT PARFAIT",
     category: "smoothies",
     categoryLabel: "Smoothies & Drinks",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796748848300-2sugvuro.mp4",
@@ -43,7 +43,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     prepTime: "",
     likes: "",
     dietary: [],
-    description: "For this video, we wanted to find a fun and unexpected way to serve matcha while creating a fall-inspired recipe. Instead of using a regular cup, we thought, why not use an apple? It was a simple little twist that made the recipe feel more creative and seasonal, while giving the video a visual hook right from the start."
+    description: "The focus was on highlighting the yogurt’s texture and keeping it in its natural state. Since this was an important part of the campaign, I chose a recipe that wouldn’t require cooking or freezing the yogurt. Instead, I kept it simple with layers of yogurt and chocolate, allowing the product to really speak for itself. The idea was to let people see the yogurt up close while turning it into an easy-to-make dessert that people could get excited about."
   },
   {
     id: "r2",
