@@ -70,7 +70,7 @@ export default function AudienceReachSection({
             
             <div className="mt-6 pt-3 border-t border-border/60 flex items-center justify-between font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary">
               <span className="inline-flex items-center gap-1">
-                9.4% Engagement Rate
+                
               </span>
             </div>
           </motion.div>
