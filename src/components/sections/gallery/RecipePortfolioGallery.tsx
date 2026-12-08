@@ -66,8 +66,8 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796681242808-4t3tnd84.mp4",
     imageAlt: "Close up on green smoothie",
     brandPartner: "Uji Botanicals",
-    prepTime: "5 MIN",
-    likes: 215,
+    prepTime: "",
+    likes: "",
     dietary: ["", "", ""],
     description: "First-harvest ceremonial matcha whisked to perfection and poured over clear ice with silky froth oat milk and Madagascar vanilla."
   },
