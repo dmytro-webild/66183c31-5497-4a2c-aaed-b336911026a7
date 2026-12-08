@@ -116,7 +116,7 @@ export default function ServicesOfferingsSection({
               {/* Bottom CTA */}
               <div className="pt-4 border-t border-border/60 flex items-center justify-between">
                 <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
-                  Custom Rates & Media Kit Available
+                  
                 </span>
                 <a
                   href="#contact"
