@@ -33,7 +33,8 @@ const RECIPE_PICS: RecipeImageItem[] = [
   },
   {
     id: "5",
-    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796685243364-hzxc9232.mp4",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796752829769-ydc8fdsq.mp4",
+    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796752829769-ydc8fdsq.mp4",
     imageAlt: "Nourish buddha bowl"
   }
 ];
@@ -136,7 +137,7 @@ export default function RecipeSlideshow({
                   >
                     <div className="relative size-full overflow-hidden bg-muted">
                       <Media
-                        src={item.imageSrc}
+                        src={item.imageSrc || item.videoSrc}
                         alt={item.imageAlt}
                         className="size-full object-cover transition-transform duration-500 hover:scale-105"
                       />
