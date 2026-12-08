@@ -608,7 +608,7 @@ export default function RecipePortfolioGallery({
                   {/* Highlights / Dietary Tags */}
                   <div className="pt-2 space-y-2">
                     <span className="font-mono text-xs uppercase tracking-wider text-foreground font-semibold block">
-                      Dietary Highlights:
+                      
                     </span>
                     <div className="flex flex-wrap gap-2">
                       {selectedModalItem.dietary.map((tag, i) => (
