@@ -75,7 +75,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     id: "r4",
     title: "CHOCOLATE CREATINE BROWNIES",
     category: "bowls",
-    categoryLabel: "Nourish Bowls",
+    categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796749340722-af610oso.mp4",
     imageAlt: "Delicious and healthy smoothie bowl with fresh fruit",
     brandPartner: "",
