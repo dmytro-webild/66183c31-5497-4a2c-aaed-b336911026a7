@@ -37,12 +37,12 @@ export default function HomePage() {
           instagramHandle="@kathyfitandwell"
           email="kathyfitandwell@gmail.com"
           marquee={[
-            "Recipe Developer",
-            "Food Content Creator",
-            "Short-Form Video Reels",
-            "Editorial Food Styling",
-            "Brand Collaborations",
-            "150K+ Community"
+            "FOOD",
+            "WELLNESS",
+            "LIFESTYLE",
+            "RECIPE DEVELOPMENT",
+            "CREATIVE CONTENT",
+            "VISUAL STORYTELLING"
           ]}
           introDelay={1.5}
           handoff
