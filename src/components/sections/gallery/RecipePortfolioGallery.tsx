@@ -42,7 +42,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     brandPartner: "",
     prepTime: "10 MIN",
     likes: 142,
-    dietary: ["Vegan", "Gluten-Free", "Anti-Inflammatory"],
+    dietary: [],
     description: "A vibrant tropical blend with ripe mango, frozen pineapple, fresh organic turmeric, and creamy coconut milk, finished with lime zest."
   },
   {
