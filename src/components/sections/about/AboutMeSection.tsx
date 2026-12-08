@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import Media from "@/components/kit/Media";
 import ToastedSticker from "@/components/kit/ToastedSticker";
-import { Instagram, Mail, Utensils } from "lucide-react";
+import { Instagram, Mail } from "lucide-react";
 
 type AboutMeSectionProps = {
   label?: string;
@@ -63,11 +63,6 @@ Today, I continue sharing that mission through my content. What drives me is cre
                 alt={leftImageAlt}
                 className="size-full object-cover"
               />
-              <div className="absolute bottom-3 left-3 right-3 bg-background/90 backdrop-blur-sm p-2 rounded-lg border border-border text-center">
-                <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary font-medium flex items-center justify-center gap-1">
-                  <Utensils className="w-3.5 h-3.5 text-primary" />
-                </p>
-              </div>
             </motion.div>
 
             {/* Right 9:16 Image */}
