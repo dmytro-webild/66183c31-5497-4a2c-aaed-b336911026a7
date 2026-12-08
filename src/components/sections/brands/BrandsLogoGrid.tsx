@@ -20,7 +20,7 @@ const BRANDS_LIST: BrandLogo[] = [
   { id: "b9", name: "KALONA SUPERNATURAL", category: "ORGANIC DAIRY", badge: "" },
   { id: "b10", name: "RECIME", category: "RECIPE & MEAL PLANNING APP", badge: "" },
   { id: "b11", name: "ZWILLING", category: "PREMIUM KITCHENWARE", badge: "" },
-  { id: "b12", name: "5-HOUR ENERGY", category: "ENERGY & WELLNESS", badge: "Video Campaign" },
+  { id: "b12", name: "5-HOUR ENERGY", category: "ENERGY & WELLNESS", badge: "" },
   { id: "b13", name: "CHICHI", category: "PLANT-BASED BREAKFAST", badge: "Recipe Dev" },
   { id: "b14", name: "HARMLESS HARVEST", category: "ORGANIC COCONUT WATER", badge: "Social Content" },
   { id: "b15", name: "CANOLY", category: "KITCHEN APPLIANCES AND JUICERS", badge: "Recipe Reel" },
