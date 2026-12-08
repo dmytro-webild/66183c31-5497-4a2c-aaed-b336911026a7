@@ -53,7 +53,7 @@ export default function ThankYouContactSection({
               />
               <div className="absolute bottom-4 left-4 right-4 bg-background/90 backdrop-blur-sm p-3 rounded-lg border border-border text-center">
                 <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] font-medium text-primary flex items-center justify-center gap-1.5">
-                  <Heart className="w-3.5 h-3.5 text-primary fill-primary/20" /> Let's Create Delicious Content
+                  <Heart className="w-3.5 h-3.5 text-primary fill-primary/20" />
                 </p>
               </div>
 
