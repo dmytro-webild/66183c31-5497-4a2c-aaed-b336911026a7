@@ -123,7 +123,7 @@ export default function ServicesOfferingsSection({
                   className="btn-primary"
                 >
                   <p className="btn-label inline-flex items-center gap-1">
-                    Inquire Offering
+                    
                     <ArrowUpRight className="w-4 h-4 ml-1" />
                   </p>
                 </a>
