@@ -47,7 +47,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
   },
   {
     id: "r2",
-    title: "Chocolate Magic Shell Yogurt Parfait",
+    title: "MATCHA IN AN APPLE",
     category: "breakfast",
     categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796749053878-w5mwzccf.mp4",
