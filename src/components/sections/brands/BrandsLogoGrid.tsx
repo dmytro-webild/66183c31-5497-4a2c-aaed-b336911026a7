@@ -11,7 +11,7 @@ export type BrandLogo = {
 const BRANDS_LIST: BrandLogo[] = [
   { id: "b1", name: "LEVELS", category: "GRASS-FED PROTEIN", badge: "" },
   { id: "b2", name: "PIQUE", category: "MATCHA & WELLNESS TEAS", badge: "" },
-  { id: "b3", name: "TAKEYA", category: "HYDRATION & DRINKWARE", badge: "Brand Shoot" },
+  { id: "b3", name: "TAKEYA", category: "HYDRATION & DRINKWARE", badge: "" },
   { id: "b4", name: "NOUNOS", category: "GREEK YOGURT & DAIRY", badge: "Campaign" },
   { id: "b5", name: "UNICORN SUPERFOODS", category: "SUPERFOOD POWDERS AND BLENDS", badge: "Sponsored" },
   { id: "b6", name: "GOOD GOOD", category: "NO-ADDED-SUGAR SPREADS", badge: "UGC Reel" },
