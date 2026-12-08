@@ -39,7 +39,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     categoryLabel: "Smoothies & Drinks",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684270957-n7jmewcq.mp4",
     imageAlt: "Smoothies pineapple with lime",
-    brandPartner: "Tropical Vibe",
+    brandPartner: "",
     prepTime: "10 MIN",
     likes: 142,
     dietary: ["Vegan", "Gluten-Free", "Anti-Inflammatory"],
