@@ -131,7 +131,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     imageAlt: "Close up on delicious acai cereal bowl",
     prepTime: "10 MIN",
     likes: 220,
-    dietary: ["Omega-3", "Gluten-Free", ""],
+    dietary: ["", "", ""],
     description: "Creamy vanilla coconut chia seed layers alternated with tart raspberry purée and grain-free toasted almond granola."
   }
 ];
