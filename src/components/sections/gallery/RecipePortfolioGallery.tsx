@@ -639,7 +639,7 @@ export default function RecipePortfolioGallery({
                     onClick={() => setSelectedModalItem(null)}
                     className="w-full btn-primary py-3 px-4 rounded-[var(--radius-button)] font-mono text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-sm text-center"
                   >
-                    <span>Inquire For Custom Recipe</span>
+                    <span></span>
                     <ArrowRight className="w-4 h-4" />
                   </a>
                 </div>
