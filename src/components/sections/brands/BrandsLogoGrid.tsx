@@ -18,7 +18,7 @@ const BRANDS_LIST: BrandLogo[] = [
   { id: "b7", name: "TOSSWARE", category: "REUSABLE DRINKWARE", badge: "" },
   { id: "b8", name: "NAKED NUTRITION", category: "PROTEIN AND NUTRITION", badge: "" },
   { id: "b9", name: "KALONA SUPERNATURAL", category: "ORGANIC DAIRY", badge: "" },
-  { id: "b10", name: "RECIME", category: "RECIPE & MEAL PLANNING APP", badge: "Recipe Shoot" },
+  { id: "b10", name: "RECIME", category: "RECIPE & MEAL PLANNING APP", badge: "" },
   { id: "b11", name: "ZWILLING", category: "PREMIUM KITCHENWARE", badge: "Dessert Styling" },
   { id: "b12", name: "5-HOUR ENERGY", category: "ENERGY & WELLNESS", badge: "Video Campaign" },
   { id: "b13", name: "CHICHI", category: "PLANT-BASED BREAKFAST", badge: "Recipe Dev" },
