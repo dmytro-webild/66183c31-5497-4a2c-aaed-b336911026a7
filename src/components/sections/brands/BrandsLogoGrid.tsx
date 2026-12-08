@@ -16,7 +16,7 @@ const BRANDS_LIST: BrandLogo[] = [
   { id: "b5", name: "UNICORN SUPERFOODS", category: "SUPERFOOD POWDERS AND BLENDS", badge: "" },
   { id: "b6", name: "GOOD GOOD", category: "NO-ADDED-SUGAR SPREADS", badge: "" },
   { id: "b7", name: "TOSSWARE", category: "REUSABLE DRINKWARE", badge: "" },
-  { id: "b8", name: "NAKED NUTRITION", category: "PROTEIN AND NUTRITION", badge: "Ambassador" },
+  { id: "b8", name: "NAKED NUTRITION", category: "PROTEIN AND NUTRITION", badge: "" },
   { id: "b9", name: "KALONA SUPERNATURAL", category: "ORGANIC DAIRY", badge: "TikTok Reel" },
   { id: "b10", name: "RECIME", category: "RECIPE & MEAL PLANNING APP", badge: "Recipe Shoot" },
   { id: "b11", name: "ZWILLING", category: "PREMIUM KITCHENWARE", badge: "Dessert Styling" },
