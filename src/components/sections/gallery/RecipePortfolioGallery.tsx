@@ -144,7 +144,7 @@ type RecipePortfolioGalleryProps = {
 
 export default function RecipePortfolioGallery({
   label = "Portfolio",
-  title = "A Taste of My Work"
+  title = "From Concept to Creation"
 }: RecipePortfolioGalleryProps) {
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [viewMode, setViewMode] = useState<"slide" | "grid">("slide");
