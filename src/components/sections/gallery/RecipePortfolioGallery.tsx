@@ -69,7 +69,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     prepTime: "",
     likes: "",
     dietary: ["", "", ""],
-    description: "The goal was to create a refreshing drink with distinct, visually appealing layers. I wanted each layer to stand out, so I used ingredients with different colors and textures to create a contrast throughout the drink. This allowed me to bring the requested concept to life while making the coconut water part of a colorful, eye-catching recipe."
+    description: "The concept was to create a refreshing drink with distinct, colorful layers that would make the coconut water stand out. I played with different ingredients, colors, and textures to give each layer its own look while bringing everything together into one cohesive drink. The result was a bright, visually engaging recipe that made the product part of something fun and refreshing."
   },
   {
     id: "r4",
