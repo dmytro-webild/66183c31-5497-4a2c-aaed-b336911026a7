@@ -56,7 +56,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     prepTime: "15 MIN",
     likes: 198,
     dietary: ["", "", ""],
-    description: "Artisan sourdough toast layered with citrus-whipped avocado, crisp watermelon radishes, fresh microgreens, and red pepper flakes."
+    description: "The focus here was on highlighting the yogurt’s creamy texture and keeping it in its natural state. Since this was an important part of the campaign, I chose a recipe that wouldn’t require cooking or freezing the yogurt. Instead, I kept it simple with layers of yogurt and chocolate, allowing the product to really speak for itself. The idea was to let people see the yogurt up close while turning it into an easy-to-make dessert that people could get excited about."
   },
   {
     id: "r3",
