@@ -55,7 +55,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     brandPartner: "Artisan Breads",
     prepTime: "15 MIN",
     likes: 198,
-    dietary: ["Plant-Based", "High-Fiber", "Quick & Easy"],
+    dietary: ["", "High-Fiber", "Quick & Easy"],
     description: "Artisan sourdough toast layered with citrus-whipped avocado, crisp watermelon radishes, fresh microgreens, and red pepper flakes."
   },
   {
