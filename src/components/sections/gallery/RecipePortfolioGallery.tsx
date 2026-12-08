@@ -55,7 +55,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     brandPartner: "Artisan Breads",
     prepTime: "",
     likes: "",
-    dietary: ["", "", ""],
+    dietary: [],
     description: "For this video, we wanted to find a fun and unexpected way to serve matcha while creating a fall-inspired recipe. Instead of using a regular cup, we thought, why not use an apple? It was a simple little twist that made the recipe feel more creative and seasonal, while giving the video a visual hook right from the start."
   },
   {
@@ -68,7 +68,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     brandPartner: "Uji Botanicals",
     prepTime: "",
     likes: "",
-    dietary: ["", "", ""],
+    dietary: [],
     description: "The concept was to create a refreshing drink with distinct, colorful layers that would make the coconut water stand out. I played with different ingredients, colors, and textures to give each layer its own look while bringing everything together into one cohesive drink. The result was a bright, visually engaging recipe that made the product part of something fun and refreshing."
   },
   {
@@ -81,7 +81,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     brandPartner: "Pure Superfoods",
     prepTime: "12 MIN",
     likes: "",
-    dietary: ["", "", ""],
+    dietary: [],
     description: "The idea was to show creatine in a different way, beyond the usual routine of mixing it with water. I wanted to bring the product into a familiar recipe, so I chose chocolate brownies as a fun and approachable way to demonstrate another way it could "
   },
   {
@@ -94,7 +94,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     brandPartner: "Earth Harvest",
     prepTime: "25 MIN",
     likes: 176,
-    dietary: ["", " Prep", "Gluten-Free"],
+    dietary: [],
     description: "The focus was on making the featured apple caramel flavor the inspiration for the entire drink. Rather than simply adding the shot to a recipe, I built the flavor combination around it, choosing ingredients that complemented its notes and brought everything together. This allowed the featured product to feel like a natural part of the recipe, with a finished drink that was cohesive in both flavor and presentation."
   },
   {
@@ -505,16 +505,18 @@ export default function RecipePortfolioGallery({
                       </h3>
                     </div>
 
-                    <div className="pt-3 border-t border-border/50 flex flex-wrap gap-1.5">
-                      {item.dietary.slice(0, 2).map((tag, i) => (
-                        <span
-                          key={i}
-                          className="px-2 py-0.5 rounded-full bg-background border border-border/70 font-mono text-[10px] uppercase text-muted-foreground tracking-wider"
-                        >
-                          {tag}
-                        </span>
-                      ))}
-                    </div>
+                    {item.dietary.filter(Boolean).length > 0 && (
+                      <div className="pt-3 border-t border-border/50 flex flex-wrap gap-1.5">
+                        {item.dietary.filter(Boolean).slice(0, 2).map((tag, i) => (
+                          <span
+                            key={i}
+                            className="px-2 py-0.5 rounded-full bg-background border border-border/70 font-mono text-[10px] uppercase text-muted-foreground tracking-wider"
+                          >
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </motion.div>
               ))}
@@ -610,22 +612,24 @@ export default function RecipePortfolioGallery({
                   </p>
 
                   {/* Highlights / Dietary Tags */}
-                  <div className="pt-2 space-y-2">
-                    <span className="font-mono text-xs uppercase tracking-wider text-foreground font-semibold block">
-                      
-                    </span>
-                    <div className="flex flex-wrap gap-2">
-                      {selectedModalItem.dietary.map((tag, i) => (
-                        <span
-                          key={i}
-                          className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-tint-1 border border-border font-mono text-xs text-foreground"
-                        >
-                          <CheckCircle2 className="w-3 h-3 text-primary" />
-                          {tag}
-                        </span>
-                      ))}
+                  {selectedModalItem.dietary.filter(Boolean).length > 0 && (
+                    <div className="pt-2 space-y-2">
+                      <span className="font-mono text-xs uppercase tracking-wider text-foreground font-semibold block">
+                        Highlights
+                      </span>
+                      <div className="flex flex-wrap gap-2">
+                        {selectedModalItem.dietary.filter(Boolean).map((tag, i) => (
+                          <span
+                            key={i}
+                            className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-tint-1 border border-border font-mono text-xs text-foreground"
+                          >
+                            <CheckCircle2 className="w-3 h-3 text-primary" />
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
                     </div>
-                  </div>
+                  )}
                 </div>
 
                 {/* Footer Action */}
