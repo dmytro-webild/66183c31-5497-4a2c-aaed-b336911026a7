@@ -21,8 +21,9 @@ export type RecipePortfolioItem = {
   title: string;
   category: "all" | "smoothies" | "breakfast" | "bowls" | "desserts";
   categoryLabel: string;
-  imageSrc: string;
+  imageSrc?: string;
   imageAlt: string;
+  videoSrc?: string;
   brandPartner?: string;
   prepTime: string;
   likes: number;

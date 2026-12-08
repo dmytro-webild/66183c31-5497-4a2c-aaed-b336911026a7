@@ -1,5 +1,5 @@
 import Media from "@/components/kit/Media";
-import { Video, Utensils, Camera, Award, ArrowUpRight, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export type ServiceOffering = {
   id: string;
@@ -56,21 +56,6 @@ export default function ServicesOfferingsSection({
   title = "Ways We Can Work Together",
   services = DEFAULT_SERVICES
 }: ServicesOfferingsSectionProps) {
-  const getIcon = (iconName: string) => {
-    switch (iconName) {
-      case "video":
-        return <Video className="w-5 h-5 text-primary" />;
-      case "utensils":
-        return <Utensils className="w-5 h-5 text-primary" />;
-      case "camera":
-        return <Camera className="w-5 h-5 text-primary" />;
-      case "award":
-        return <Award className="w-5 h-5 text-primary" />;
-      default:
-        return <Video className="w-5 h-5 text-primary" />;
-    }
-  };
-
   return (
     <section id="services" className="relative bg-background py-[var(--section-space)] text-foreground">
       <div className="w-[var(--container)] mx-auto">
@@ -94,16 +79,6 @@ export default function ServicesOfferingsSection({
             >
               <div className="space-y-6">
                 
-                {/* Top Badge & Icon */}
-                <div className="flex items-center justify-between">
-                  <div className="w-12 h-12 rounded-full bg-background border border-border flex items-center justify-center">
-                    {getIcon(item.iconName)}
-                  </div>
-                  <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground bg-background px-3 py-1 rounded-full border border-border">
-                    {item.subtitle}
-                  </span>
-                </div>
-
                 <div className="grid grid-cols-1 sm:grid-cols-12 gap-6 items-center">
                   
                   {/* Left Column 9:16 Vertical Thumbnail */}
