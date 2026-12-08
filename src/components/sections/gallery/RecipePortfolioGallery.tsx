@@ -47,7 +47,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
   },
   {
     id: "r2",
-    title: "Smashed Avocado & Radish Tartine",
+    title: "Chocolate Magic Shell Yogurt Parfait",
     category: "breakfast",
     categoryLabel: "Breakfast & Toast",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796683194291-xdbmnjz9.mp4",
