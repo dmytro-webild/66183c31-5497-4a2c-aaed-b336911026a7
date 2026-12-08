@@ -24,7 +24,7 @@ const BRANDS_LIST: BrandLogo[] = [
   { id: "b13", name: "CHICHI", category: "PLANT-BASED BREAKFAST", badge: "" },
   { id: "b14", name: "HARMLESS HARVEST", category: "ORGANIC COCONUT WATER", badge: "" },
   { id: "b15", name: "CANOLY", category: "KITCHEN APPLIANCES AND JUICERS", badge: "" },
-  { id: "b16", name: "ARTISANA ", category: "ORGANIC NUT BUTTERS AND SPREADS", badge: "Food Styling" }
+  { id: "b16", name: "ARTISANA ", category: "ORGANIC NUT BUTTERS AND SPREADS", badge: "" }
 ];
 
 type BrandsLogoGridProps = {
