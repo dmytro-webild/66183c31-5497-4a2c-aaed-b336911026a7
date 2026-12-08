@@ -104,7 +104,7 @@ export default function ThankYouContactSection({
                 Send a Project or Partnership Inquiry
               </h3>
               <p className="text-[length:var(--text-body)] text-muted-foreground mt-1">
-                Fill out the details below to receive my media kit, rate card, and availability.
+                For specific projects, campaign opportunities, or collaboration inquiries, you can share a few details here. 
               </p>
             </div>
 
