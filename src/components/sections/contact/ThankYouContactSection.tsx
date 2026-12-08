@@ -23,7 +23,7 @@ export default function ThankYouContactSection({
   imageAlt = "Portrait of smiling brunette woman sits at home drinks cup of tea in kitchen relaxes enjoys dayoff",
   email = "kathyfitandwell@gmail.com",
   instagramHandle = "@kathyfitandwell",
-  location = "Los Angeles, CA"
+  location = "BASED IN FLORIDA, USA"
 }: ThankYouContactSectionProps) {
   const form = useSiteForm();
 
