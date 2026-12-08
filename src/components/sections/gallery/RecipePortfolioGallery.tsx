@@ -37,7 +37,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "MATCHA IN AN APPLE",
     category: "smoothies",
     categoryLabel: "Smoothies & Drinks",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684270957-n7jmewcq.mp4",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796748848300-2sugvuro.mp4",
     imageAlt: "Smoothies pineapple with lime",
     brandPartner: "",
     prepTime: "",
