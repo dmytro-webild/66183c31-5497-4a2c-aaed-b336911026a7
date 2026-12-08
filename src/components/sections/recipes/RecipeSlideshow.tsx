@@ -28,7 +28,7 @@ const RECIPE_PICS: RecipeImageItem[] = [
   },
   {
     id: "4",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796667897578-2ax4vdjh.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684898581-juarna9j.jpg",
     imageAlt: "Wild berry acai bowl"
   },
   {
