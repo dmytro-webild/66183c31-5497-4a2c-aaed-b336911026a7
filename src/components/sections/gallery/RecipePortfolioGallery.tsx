@@ -114,11 +114,11 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     id: "r7",
     title: "Spiced Chickpea & Avocado Bowl",
     category: "bowls",
-    categoryLabel: "Nourish Bowls",
+    categoryLabel: "",
     videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684972239-rzanc54t.mp4",
     imageAlt: "Delicious chickpea salad with avocado and feta cheese, top view",
     prepTime: "20 MIN",
-    likes: 165,
+    likes: "",
     dietary: ["", ""],
     description: "Crispy smoked paprika chickpeas served over lemon quinoa with sliced avocado, shaved radishes, and lemon tahini drizzle."
   },
