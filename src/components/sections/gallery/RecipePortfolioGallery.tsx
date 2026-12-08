@@ -65,7 +65,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796681242808-4t3tnd84.mp4",
     imageAlt: "Close up on green smoothie",
-    brandPartner: "Uji Botanicals",
+    brandPartner: "",
     prepTime: "",
     likes: "",
     dietary: [],
