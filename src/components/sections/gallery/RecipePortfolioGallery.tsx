@@ -52,7 +52,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796749053878-w5mwzccf.mp4",
     imageAlt: "Slice of bread with avocado pasta and veggies close-up",
-    brandPartner: "Artisan Breads",
+    brandPartner: "",
     prepTime: "",
     likes: "",
     dietary: [],
