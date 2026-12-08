@@ -17,7 +17,7 @@ export default function AudienceReachSection({
   instagramFollowers = "27K +",
   femaleAudiencePercentage = "80%",
   mainAgeRange = "25 – 34 yrs",
-  usAudiencePercentage = "82%",
+  usAudiencePercentage = "37%",
   accountsReached = "13M +"
 }: AudienceReachSectionProps) {
   return (
