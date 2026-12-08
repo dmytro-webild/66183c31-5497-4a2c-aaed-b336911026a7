@@ -40,7 +40,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684270957-n7jmewcq.mp4",
     imageAlt: "Smoothies pineapple with lime",
     brandPartner: "",
-    prepTime: "10 MIN",
+    prepTime: "",
     likes: "",
     dietary: [],
     description: "For this video, we wanted to find a fun and unexpected way to serve matcha while creating a fall-inspired recipe. Instead of using a regular cup, we thought, why not use an apple? It was a simple little twist that made the recipe feel more creative and seasonal, while giving the video a visual hook right from the start."
