@@ -375,7 +375,7 @@ export default function RecipePortfolioGallery({
                                 className="mt-2 w-full py-2 px-3 rounded-[var(--radius-button)] bg-primary text-primary-foreground font-mono text-xs uppercase tracking-wider flex items-center justify-center gap-1.5 shadow-sm hover:opacity-90 transition-opacity cursor-pointer"
                               >
                                 <Maximize2 className="w-3.5 h-3.5" />
-                                <span>Quick View</span>
+                                <span>VIEW PROJECT</span>
                               </button>
                             )}
                           </div>
