@@ -355,7 +355,7 @@ export default function RecipePortfolioGallery({
                               <span className="flex items-center gap-1">
                                 <Clock className="w-3 h-3" /> {item.prepTime}
                               </span>
-                              <span>•</span>
+                              <span></span>
                               <span className="flex items-center gap-1">
                                 <Heart className="w-3 h-3 text-primary fill-primary/30" /> {likeCounts[item.id]}
                               </span>
