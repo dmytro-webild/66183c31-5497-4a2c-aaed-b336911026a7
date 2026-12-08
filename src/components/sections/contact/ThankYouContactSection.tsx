@@ -16,8 +16,8 @@ type ThankYouContactSectionProps = {
 };
 
 export default function ThankYouContactSection({
-  label = "contact me",
-  title = "Thank You !",
+  label = "",
+  title = "Let's Create Something Together!",
   thankYouParagraph = "Thank you for taking the time to explore my portfolio!\nI’d love to hear from you and hopefully create something together. Feel free to reach out directly by email.",
   imageSrc = "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796664268228-hodw34rf.png",
   imageAlt = "Portrait of smiling brunette woman sits at home drinks cup of tea in kitchen relaxes enjoys dayoff",
