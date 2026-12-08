@@ -105,7 +105,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796751468196-tlj5qpba.mp4",
     imageAlt: "Delicious baked cake with pink cream and chocolates",
     brandPartner: "",
-    prepTime: "20 MIN",
+    prepTime: "",
     likes: "",
     dietary: ["", "", ""],
     description: "The brand wanted a heart-shaped presentation for this recipe, so I incorporated that idea using heart-shaped ramekins. I wanted the visual concept to feel intentional and carry through the video, rather than just being a detail in the final shot. This helped bring the campaign’s creative direction to life while giving a familiar breakfast recipe a more playful and distinctive presentation."
