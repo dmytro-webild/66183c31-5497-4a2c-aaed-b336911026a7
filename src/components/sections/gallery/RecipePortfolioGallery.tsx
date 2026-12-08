@@ -106,7 +106,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     imageAlt: "Delicious baked cake with pink cream and chocolates",
     brandPartner: "Sweet Organic",
     prepTime: "20 MIN",
-    likes: 310,
+    likes: "",
     dietary: ["", "", ""],
     description: "No-bake date and nut crust with a silky coconut cashew cream center, adorned with blood orange slices and raspberries."
   },
@@ -126,7 +126,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     id: "r8",
     title: "Berry Coconut Chia Seed Parfait",
     category: "desserts",
-    categoryLabel: "Sweet Treats",
+    categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796682279569-boc8xj0s.mp4",
     imageAlt: "Close up on delicious acai cereal bowl",
     prepTime: "10 MIN",
