@@ -95,7 +95,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     prepTime: "25 MIN",
     likes: 176,
     dietary: ["High Protein", "Meal Prep", "Gluten-Free"],
-    description: "Nutritious tri-color quinoa, charred broccolini florets, steamed edamame, shaved cucumber ribbons, and creamy green herb dressing."
+    description: "The focus was on making the featured apple caramel flavor the inspiration for the entire drink. Rather than simply adding the shot to a recipe, I built the flavor combination around it, choosing ingredients that complemented its notes and brought everything together. This allowed the featured product to feel like a natural part of the recipe, with a finished drink that was cohesive in both flavor and presentation."
   },
   {
     id: "r6",
