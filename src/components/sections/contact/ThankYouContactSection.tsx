@@ -16,9 +16,9 @@ type ThankYouContactSectionProps = {
 };
 
 export default function ThankYouContactSection({
-  label = "/Thank You & Contact",
-  title = "Thank You for Exploring My Creative Space!",
-  thankYouParagraph = "I truly appreciate you taking the time to explore my recipe portfolio and brand content work. Whether you're a food brand looking for custom recipe development, viral short-form video reels, editorial food styling, or a long-term ambassador partnership — I'd love to collaborate and create something delicious together!",
+  label = "contact me",
+  title = "Thank You !",
+  thankYouParagraph = "Thank you for taking the time to explore my portfolio!\nI’d love to hear from you and hopefully create something together. Feel free to reach out directly by email.",
   imageSrc = "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796664268228-hodw34rf.png",
   imageAlt = "Portrait of smiling brunette woman sits at home drinks cup of tea in kitchen relaxes enjoys dayoff",
   email = "kathyfitandwell@gmail.com",
@@ -68,7 +68,7 @@ export default function ThankYouContactSection({
               <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-primary">
                 Let's Work Together
               </h3>
-              <p className="text-[length:var(--text-body)] text-muted-foreground leading-relaxed">
+              <p className="text-[length:var(--text-body)] text-muted-foreground leading-relaxed whitespace-pre-line">
                 {thankYouParagraph}
               </p>
 
