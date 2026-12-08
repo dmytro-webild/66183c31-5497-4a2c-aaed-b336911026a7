@@ -26,7 +26,7 @@ export type RecipePortfolioItem = {
   videoSrc?: string;
   brandPartner?: string;
   prepTime: string;
-  likes: number;
+  likes?: number | string;
   dietary: string[];
   description: string;
 };
@@ -41,7 +41,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     imageAlt: "Smoothies pineapple with lime",
     brandPartner: "",
     prepTime: "10 MIN",
-    likes: 142,
+    likes: "",
     dietary: [],
     description: "A vibrant tropical blend with ripe mango, frozen pineapple, fresh organic turmeric, and creamy coconut milk, finished with lime zest."
   },
@@ -149,10 +149,10 @@ export default function RecipePortfolioGallery({
   const [viewMode, setViewMode] = useState<"slide" | "grid">("slide");
   const [activeIndex, setActiveIndex] = useState(0);
   const [likedItems, setLikedItems] = useState<Record<string, boolean>>({});
-  const [likeCounts, setLikeCounts] = useState<Record<string, number>>(() => {
-    const initial: Record<string, number> = {};
+  const [likeCounts, setLikeCounts] = useState<Record<string, number | string>>(() => {
+    const initial: Record<string, number | string> = {};
     PORTFOLIO_ITEMS.forEach((item) => {
-      initial[item.id] = item.likes;
+      initial[item.id] = item.likes ?? "";
     });
     return initial;
   });
@@ -185,10 +185,14 @@ export default function RecipePortfolioGallery({
     setLikedItems((prev) => {
       const isCurrentlyLiked = !!prev[id];
       const updated = { ...prev, [id]: !isCurrentlyLiked };
-      setLikeCounts((counts) => ({
-        ...counts,
-        [id]: counts[id] + (isCurrentlyLiked ? -1 : 1)
-      }));
+      setLikeCounts((counts) => {
+        const val = counts[id];
+        const currentNum = typeof val === "number" ? val : (parseInt(String(val), 10) || 0);
+        return {
+          ...counts,
+          [id]: currentNum + (isCurrentlyLiked ? -1 : 1)
+        };
+      });
       return updated;
     });
   };
