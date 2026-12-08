@@ -1,6 +1,5 @@
 import { motion } from "motion/react";
 import ToastedSticker from "@/components/kit/ToastedSticker";
-import { Users, Heart, Globe2, TrendingUp, Sparkles, PieChart, ShieldCheck } from "lucide-react";
 
 type AudienceReachSectionProps = {
   label?: string;
@@ -52,9 +51,6 @@ export default function AudienceReachSection({
             className="md:col-span-6 lg:col-span-4 bg-tint-1 border border-border rounded-[var(--radius-card)] p-6 sm:p-8 flex flex-col justify-between shadow-sm relative overflow-hidden group"
           >
             <div className="flex items-center justify-between mb-4">
-              <div className="w-10 h-10 rounded-full bg-background border border-border flex items-center justify-center">
-                <Users className="w-5 h-5 text-primary" />
-              </div>
               <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] bg-background px-3 py-1 rounded-full border border-border text-muted-foreground">
                 @kathyfitandwell
               </span>
@@ -74,7 +70,7 @@ export default function AudienceReachSection({
             
             <div className="mt-6 pt-3 border-t border-border/60 flex items-center justify-between font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary">
               <span className="inline-flex items-center gap-1">
-                <TrendingUp className="w-3.5 h-3.5" /> 9.4% Engagement Rate
+                9.4% Engagement Rate
               </span>
             </div>
           </motion.div>
@@ -88,9 +84,6 @@ export default function AudienceReachSection({
             className="md:col-span-6 lg:col-span-4 bg-tint-1 border border-border rounded-[var(--radius-card)] p-6 sm:p-8 flex flex-col justify-between shadow-sm relative overflow-hidden group"
           >
             <div className="flex items-center justify-between mb-4">
-              <div className="w-10 h-10 rounded-full bg-background border border-border flex items-center justify-center">
-                <TrendingUp className="w-5 h-5 text-primary" />
-              </div>
               <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] bg-primary text-primary-foreground px-3 py-1 rounded-full font-semibold">
                 Viral Reach
               </span>
@@ -107,12 +100,6 @@ export default function AudienceReachSection({
                 
               </p>
             </div>
-
-            <div className="mt-6 pt-3 border-t border-border/60 flex items-center justify-between font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary">
-              <span className="inline-flex items-center gap-1">
-                <Sparkles className="w-3.5 h-3.5" />
-              </span>
-            </div>
           </motion.div>
 
           {/* Card 3: Female Audience Percentage */}
@@ -124,9 +111,6 @@ export default function AudienceReachSection({
             className="md:col-span-6 lg:col-span-4 bg-tint-1 border border-border rounded-[var(--radius-card)] p-6 sm:p-8 flex flex-col justify-between shadow-sm relative overflow-hidden group"
           >
             <div className="flex items-center justify-between mb-4">
-              <div className="w-10 h-10 rounded-full bg-background border border-border flex items-center justify-center">
-                <Heart className="w-5 h-5 text-primary" />
-              </div>
               <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] bg-background px-3 py-1 rounded-full border border-border text-muted-foreground">
                 Core Gender
               </span>
@@ -148,12 +132,6 @@ export default function AudienceReachSection({
                 
               </p>
             </div>
-
-            <div className="mt-6 pt-3 border-t border-border/60 flex items-center justify-between font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary">
-              <span className="inline-flex items-center gap-1">
-                <PieChart className="w-3.5 h-3.5" />
-              </span>
-            </div>
           </motion.div>
 
           {/* Card 4: Main Audience Age Range */}
@@ -165,9 +143,6 @@ export default function AudienceReachSection({
             className="md:col-span-6 lg:col-span-6 bg-tint-1 border border-border rounded-[var(--radius-card)] p-6 sm:p-8 flex flex-col justify-between shadow-sm relative overflow-hidden group"
           >
             <div className="flex items-center justify-between mb-4">
-              <div className="w-10 h-10 rounded-full bg-background border border-border flex items-center justify-center">
-                <ShieldCheck className="w-5 h-5 text-primary" />
-              </div>
               <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] bg-background px-3 py-1 rounded-full border border-border text-muted-foreground">
                 Demographic
               </span>
@@ -201,9 +176,6 @@ export default function AudienceReachSection({
             className="md:col-span-12 lg:col-span-6 bg-tint-1 border border-border rounded-[var(--radius-card)] p-6 sm:p-8 flex flex-col justify-between shadow-sm relative overflow-hidden group"
           >
             <div className="flex items-center justify-between mb-4">
-              <div className="w-10 h-10 rounded-full bg-background border border-border flex items-center justify-center">
-                <Globe2 className="w-5 h-5 text-primary" />
-              </div>
               <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] bg-background px-3 py-1 rounded-full border border-border text-muted-foreground">
                 Top Location
               </span>
