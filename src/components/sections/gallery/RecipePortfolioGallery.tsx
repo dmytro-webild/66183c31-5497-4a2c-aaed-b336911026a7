@@ -43,7 +43,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     prepTime: "10 MIN",
     likes: "",
     dietary: [],
-    description: "A vibrant tropical blend with ripe mango, frozen pineapple, fresh organic turmeric, and creamy coconut milk, finished with lime zest."
+    description: "For this video, we wanted to find a fun and unexpected way to serve matcha while creating a fall-inspired recipe. Instead of using a regular cup, we thought, why not use an apple? It was a simple little twist that made the recipe feel more creative and seasonal, while giving the video a visual hook right from the start."
   },
   {
     id: "r2",
