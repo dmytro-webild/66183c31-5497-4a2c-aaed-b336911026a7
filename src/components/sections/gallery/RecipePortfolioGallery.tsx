@@ -112,7 +112,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
   },
   {
     id: "r7",
-    title: "Spiced Chickpea & Avocado Bowl",
+    title: "PUMPKIN CHEESECAKE MUFFINS",
     category: "bowls",
     categoryLabel: "",
     videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684972239-rzanc54t.mp4",
@@ -120,7 +120,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     prepTime: "20 MIN",
     likes: "",
     dietary: ["", ""],
-    description: "Crispy smoked paprika chickpeas served over lemon quinoa with sliced avocado, shaved radishes, and lemon tahini drizzle."
+    description: "I wanted to highlight the versatility of the yogurt by showing how it could be used in different ways within one recipe. I incorporated it into both the muffin batter and the creamy cheesecake-style filling, giving the video two opportunities to showcase the product. Pairing that with a seasonal pumpkin recipe made for a cozy, familiar concept that was both visually appealing and a natural fit for fall."
   },
   {
     id: "r8",
