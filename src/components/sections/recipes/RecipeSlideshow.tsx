@@ -5,7 +5,8 @@ import { ChevronLeft, ChevronRight, Sparkles } from "lucide-react";
 
 export type RecipeImageItem = {
   id: string;
-  imageSrc: string;
+  imageSrc?: string;
+  videoSrc?: string;
   imageAlt: string;
 };
 
