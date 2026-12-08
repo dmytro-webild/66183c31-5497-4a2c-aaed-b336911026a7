@@ -124,7 +124,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
   },
   {
     id: "r8",
-    title: "Berry Coconut Chia Seed Parfait",
+    title: "CHOCOLATE-COVERED GRAPE CLUSTERS",
     category: "desserts",
     categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796682279569-boc8xj0s.mp4",
@@ -132,7 +132,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     prepTime: "10 MIN",
     likes: 220,
     dietary: ["", "", ""],
-    description: "Creamy vanilla coconut chia seed layers alternated with tart raspberry purée and grain-free toasted almond granola."
+    description: "The goal was to show how easily the yogurt cups could fit into everyday snacks. I wanted to create something simple and approachable that people could easily recreate at home, using the yogurt as the base for a fun little treat. It was a way to highlight the convenience of the product while showing that even a simple yogurt cup can become part of something creative and enjoyable."
   }
 ];
 
