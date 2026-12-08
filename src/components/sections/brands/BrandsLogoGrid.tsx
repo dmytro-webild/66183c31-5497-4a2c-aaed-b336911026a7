@@ -22,7 +22,7 @@ const BRANDS_LIST: BrandLogo[] = [
   { id: "b11", name: "ZWILLING", category: "PREMIUM KITCHENWARE", badge: "" },
   { id: "b12", name: "5-HOUR ENERGY", category: "ENERGY & WELLNESS", badge: "" },
   { id: "b13", name: "CHICHI", category: "PLANT-BASED BREAKFAST", badge: "" },
-  { id: "b14", name: "HARMLESS HARVEST", category: "ORGANIC COCONUT WATER", badge: "Social Content" },
+  { id: "b14", name: "HARMLESS HARVEST", category: "ORGANIC COCONUT WATER", badge: "" },
   { id: "b15", name: "CANOLY", category: "KITCHEN APPLIANCES AND JUICERS", badge: "Recipe Reel" },
   { id: "b16", name: "ARTISANA ", category: "ORGANIC NUT BUTTERS AND SPREADS", badge: "Food Styling" }
 ];
