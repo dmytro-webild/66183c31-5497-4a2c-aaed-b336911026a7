@@ -101,7 +101,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     id: "r6",
     title: "RASPBERRY BAKED OATMEAL",
     category: "desserts",
-    categoryLabel: "Sweet Treats",
+    categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796751468196-tlj5qpba.mp4",
     imageAlt: "Delicious baked cake with pink cream and chocolates",
     brandPartner: "",
