@@ -80,7 +80,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     imageAlt: "Delicious and healthy smoothie bowl with fresh fruit",
     brandPartner: "Pure Superfoods",
     prepTime: "12 MIN",
-    likes: 284,
+    likes: "",
     dietary: ["", "", ""],
     description: "The idea was to show creatine in a different way, beyond the usual routine of mixing it with water. I wanted to bring the product into a familiar recipe, so I chose chocolate brownies as a fun and approachable way to demonstrate another way it could "
   },
