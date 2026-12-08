@@ -34,7 +34,7 @@ export type RecipePortfolioItem = {
 const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
   {
     id: "r1",
-    title: "Golden Mango Turmeric Smoothie Jar",
+    title: "MATCHA IN AN APPLE",
     category: "smoothies",
     categoryLabel: "Smoothies & Drinks",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684270957-n7jmewcq.mp4",
