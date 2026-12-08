@@ -9,22 +9,22 @@ export type BrandLogo = {
 };
 
 const BRANDS_LIST: BrandLogo[] = [
-  { id: "b1", name: "OATLY", category: "Plant Milk & Creamers", badge: "Video Reels" },
-  { id: "b2", name: "VITAMIX", category: "Kitchen Appliances", badge: "Recipe Dev" },
-  { id: "b3", name: "NUTIVA", category: "Organic Superfoods", badge: "Brand Shoot" },
-  { id: "b4", name: "WHOLE FOODS", category: "Organic Retailer", badge: "Campaign" },
-  { id: "b5", name: "PRIMAL KITCHEN", category: "Avocado Dressings", badge: "Sponsored" },
-  { id: "b6", name: "SIETE FOODS", category: "Grain-Free Snacks", badge: "UGC Reel" },
-  { id: "b7", name: "CHOBANI", category: "Plant Yogurt", badge: "Recipe Dev" },
-  { id: "b8", name: "CALM", category: "Wellness & Lifestyle", badge: "Ambassador" },
-  { id: "b9", name: "LESSEREVIL", category: "Organic Popcorn", badge: "TikTok Reel" },
-  { id: "b10", name: "BUTCHERBOX", category: "Grass-Fed Meats", badge: "Recipe Shoot" },
-  { id: "b11", name: "HU KITCHEN", category: "Organic Dark Chocolate", badge: "Dessert Styling" },
-  { id: "b12", name: "LIQUID I.V.", category: "Hydration Multiplier", badge: "Video Campaign" },
-  { id: "b13", name: "SIMPLE MILLS", category: "Almond Flour Baking", badge: "Recipe Dev" },
-  { id: "b14", name: "ORGANIC VALLEY", category: "Grass-Fed Organic", badge: "Social Content" },
-  { id: "b15", name: "BEYOND MEAT", category: "Plant Protein", badge: "Recipe Reel" },
-  { id: "b16", name: "DAILY HARVEST", category: "Organic Smoothie Bowls", badge: "Food Styling" }
+  { id: "b1", name: "LEVELS", category: "GRASS-FED PROTEIN", badge: "Video Reels" },
+  { id: "b2", name: "PIQUE", category: "MATCHA & WELLNESS TEAS", badge: "Recipe Dev" },
+  { id: "b3", name: "TAKEYA", category: "HYDRATION & DRINKWARE", badge: "Brand Shoot" },
+  { id: "b4", name: "NOUNOS", category: "GREEK YOGURT & DAIRY", badge: "Campaign" },
+  { id: "b5", name: "UNICORN SUPERFOODS", category: "SUPERFOOD POWDERS AND BLENDS", badge: "Sponsored" },
+  { id: "b6", name: "GOOD GOOD", category: "NO-ADDED-SUGAR SPREADS", badge: "UGC Reel" },
+  { id: "b7", name: "TOSSWARE", category: "REUSABLE DRINKWARE", badge: "Recipe Dev" },
+  { id: "b8", name: "NAKED NUTRITION", category: "PROTEIN AND NUTRITION", badge: "Ambassador" },
+  { id: "b9", name: "KALONA SUPERNATURAL", category: "ORGANIC DAIRY", badge: "TikTok Reel" },
+  { id: "b10", name: "RECIME", category: "RECIPE & MEAL PLANNING APP", badge: "Recipe Shoot" },
+  { id: "b11", name: "ZWILLING", category: "PREMIUM KITCHENWARE", badge: "Dessert Styling" },
+  { id: "b12", name: "5-HOUR ENERGY", category: "ENERGY & WELLNESS", badge: "Video Campaign" },
+  { id: "b13", name: "CHICHI", category: "PLANT-BASED BREAKFAST", badge: "Recipe Dev" },
+  { id: "b14", name: "HARMLESS HARVEST", category: "ORGANIC COCONUT WATER", badge: "Social Content" },
+  { id: "b15", name: "CANOLY", category: "KITCHEN APPLIANCES AND JUICERS", badge: "Recipe Reel" },
+  { id: "b16", name: "ARTISANA ", category: "ORGANIC NUT BUTTERS AND SPREADS", badge: "Food Styling" }
 ];
 
 type BrandsLogoGridProps = {
