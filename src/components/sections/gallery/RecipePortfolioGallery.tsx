@@ -88,7 +88,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     id: "r5",
     title: "Green Goddess Roasted Quinoa Bowl",
     category: "bowls",
-    categoryLabel: "Nourish Bowls",
+    categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796685123642-ubua2430.mp4",
     imageAlt: "Tasty and healthy oatmeal porridge with fruit, berry and flax seeds",
     brandPartner: "Earth Harvest",
