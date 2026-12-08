@@ -115,7 +115,8 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     title: "PUMPKIN CHEESECAKE MUFFINS",
     category: "bowls",
     categoryLabel: "",
-    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796684972239-rzanc54t.mp4",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796752829769-ydc8fdsq.mp4",
+    videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796752829769-ydc8fdsq.mp4",
     imageAlt: "Delicious chickpea salad with avocado and feta cheese, top view",
     prepTime: "20 MIN",
     likes: "",
@@ -317,7 +318,7 @@ export default function RecipePortfolioGallery({
                       {/* Image Frame */}
                       <div className="relative aspect-[9/16] w-full overflow-hidden bg-muted group">
                         <Media
-                          src={item.imageSrc}
+                          src={item.imageSrc || item.videoSrc}
                           alt={item.imageAlt}
                           className="size-full object-cover transition-transform duration-700 hover:scale-105"
                         />
@@ -449,7 +450,7 @@ export default function RecipePortfolioGallery({
                   {/* Aspect 9:16 Frame */}
                   <div className="relative aspect-[9/16] w-full overflow-hidden bg-muted">
                     <Media
-                      src={item.imageSrc}
+                      src={item.imageSrc || item.videoSrc}
                       alt={item.imageAlt}
                       className="size-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
@@ -574,7 +575,7 @@ export default function RecipePortfolioGallery({
               {/* Modal Image Column */}
               <div className="relative aspect-[9/16] md:aspect-auto w-full h-full min-h-[260px] max-h-[380px] md:max-h-full bg-muted overflow-hidden">
                 <Media
-                  src={selectedModalItem.imageSrc}
+                  src={selectedModalItem.imageSrc || selectedModalItem.videoSrc}
                   alt={selectedModalItem.imageAlt}
                   className="size-full object-cover"
                 />
