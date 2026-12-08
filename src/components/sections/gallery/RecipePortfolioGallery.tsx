@@ -615,7 +615,7 @@ export default function RecipePortfolioGallery({
                   {selectedModalItem.dietary.filter(Boolean).length > 0 && (
                     <div className="pt-2 space-y-2">
                       <span className="font-mono text-xs uppercase tracking-wider text-foreground font-semibold block">
-                        Highlights
+                        
                       </span>
                       <div className="flex flex-wrap gap-2">
                         {selectedModalItem.dietary.filter(Boolean).map((tag, i) => (
