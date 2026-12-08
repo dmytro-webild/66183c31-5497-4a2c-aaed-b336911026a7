@@ -85,7 +85,7 @@ export default function AudienceReachSection({
           >
             <div className="flex items-center justify-between mb-4">
               <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] bg-primary text-primary-foreground px-3 py-1 rounded-full font-semibold">
-                Viral Reach
+                Reach
               </span>
             </div>
 
