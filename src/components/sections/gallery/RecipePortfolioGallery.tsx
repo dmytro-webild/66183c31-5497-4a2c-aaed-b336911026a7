@@ -118,7 +118,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796752829769-ydc8fdsq.mp4#_wi=1",
     videoSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796752829769-ydc8fdsq.mp4#_wi=2",
     imageAlt: "Delicious chickpea salad with avocado and feta cheese, top view",
-    prepTime: "20 MIN",
+    prepTime: "",
     likes: "",
     dietary: ["", ""],
     description: "I wanted to highlight the versatility of the yogurt by showing how it could be used in different ways within one recipe. I incorporated it into both the muffin batter and the creamy cheesecake-style filling, giving the video two opportunities to showcase the product. Pairing that with a seasonal pumpkin recipe made for a cozy, familiar concept that was both visually appealing and a natural fit for fall."
