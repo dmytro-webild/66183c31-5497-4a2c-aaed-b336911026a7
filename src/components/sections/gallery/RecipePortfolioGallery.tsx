@@ -107,7 +107,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     brandPartner: "Sweet Organic",
     prepTime: "20 MIN",
     likes: 310,
-    dietary: ["Raw", "Refined Sugar Free", "Paleo Friendly"],
+    dietary: ["Raw", "Refined Sugar Free", ""],
     description: "No-bake date and nut crust with a silky coconut cashew cream center, adorned with blood orange slices and raspberries."
   },
   {
