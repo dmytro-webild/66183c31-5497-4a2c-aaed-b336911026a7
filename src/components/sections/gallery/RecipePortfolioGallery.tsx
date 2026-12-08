@@ -60,9 +60,9 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
   },
   {
     id: "r3",
-    title: "Iced Ceremonial Matcha Oat Latte",
+    title: "PEACH STRAWBERRY COCONUT REFRESHER",
     category: "smoothies",
-    categoryLabel: "Smoothies & Drinks",
+    categoryLabel: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796681242808-4t3tnd84.mp4",
     imageAlt: "Close up on green smoothie",
     brandPartner: "Uji Botanicals",
