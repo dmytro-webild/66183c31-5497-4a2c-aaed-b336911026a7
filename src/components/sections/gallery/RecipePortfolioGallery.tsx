@@ -99,7 +99,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
   },
   {
     id: "r6",
-    title: "Raw Citrus Berry Summer Tart",
+    title: "RASPBERRY BAKED OATMEAL",
     category: "desserts",
     categoryLabel: "Sweet Treats",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796751468196-tlj5qpba.mp4",
@@ -108,7 +108,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     prepTime: "20 MIN",
     likes: "",
     dietary: ["", "", ""],
-    description: "No-bake date and nut crust with a silky coconut cashew cream center, adorned with blood orange slices and raspberries."
+    description: "The brand wanted a heart-shaped presentation for this recipe, so I incorporated that idea using heart-shaped ramekins. I wanted the visual concept to feel intentional and carry through the video, rather than just being a detail in the final shot. This helped bring the campaign’s creative direction to life while giving a familiar breakfast recipe a more playful and distinctive presentation."
   },
   {
     id: "r7",
