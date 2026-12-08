@@ -73,7 +73,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
   },
   {
     id: "r4",
-    title: "Dragonfruit Acai Energy Bowl",
+    title: "CHOCOLATE CREATINE BROWNIES",
     category: "bowls",
     categoryLabel: "Nourish Bowls",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N4K8lzkvjdkxQFZAyYw1vI2Tn8/uploaded-1796749340722-af610oso.mp4",
@@ -81,7 +81,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     brandPartner: "Pure Superfoods",
     prepTime: "12 MIN",
     likes: 284,
-    dietary: ["Superfood", "Vegan", "No Added Sugar"],
+    dietary: ["", "", ""],
     description: "Thick antioxidant acai and pink pitaya base topped with sliced organic fruits, toasted coconut chips, and hemp heart crunch."
   },
   {
