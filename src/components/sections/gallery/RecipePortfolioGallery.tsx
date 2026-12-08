@@ -69,7 +69,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     prepTime: "",
     likes: "",
     dietary: ["", "", ""],
-    description: "First-harvest ceremonial matcha whisked to perfection and poured over clear ice with silky froth oat milk and Madagascar vanilla."
+    description: "The goal was to create a refreshing drink with distinct, visually appealing layers. I wanted each layer to stand out, so I used ingredients with different colors and textures to create a contrast throughout the drink. This allowed me to bring the requested concept to life while making the coconut water part of a colorful, eye-catching recipe."
   },
   {
     id: "r4",
