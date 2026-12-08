@@ -14,7 +14,7 @@ const BRANDS_LIST: BrandLogo[] = [
   { id: "b3", name: "TAKEYA", category: "HYDRATION & DRINKWARE", badge: "" },
   { id: "b4", name: "NOUNOS", category: "GREEK YOGURT & DAIRY", badge: "" },
   { id: "b5", name: "UNICORN SUPERFOODS", category: "SUPERFOOD POWDERS AND BLENDS", badge: "" },
-  { id: "b6", name: "GOOD GOOD", category: "NO-ADDED-SUGAR SPREADS", badge: "UGC Reel" },
+  { id: "b6", name: "GOOD GOOD", category: "NO-ADDED-SUGAR SPREADS", badge: "" },
   { id: "b7", name: "TOSSWARE", category: "REUSABLE DRINKWARE", badge: "Recipe Dev" },
   { id: "b8", name: "NAKED NUTRITION", category: "PROTEIN AND NUTRITION", badge: "Ambassador" },
   { id: "b9", name: "KALONA SUPERNATURAL", category: "ORGANIC DAIRY", badge: "TikTok Reel" },
