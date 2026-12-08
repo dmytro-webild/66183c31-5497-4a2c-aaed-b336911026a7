@@ -12,7 +12,7 @@ type AudienceReachSectionProps = {
 };
 
 export default function AudienceReachSection({
-  label = "/Demographics & Social Analytics",
+  label = "",
   title = "Audience Insights & Creator Reach",
   instagramFollowers = "27K +",
   femaleAudiencePercentage = "80%",
