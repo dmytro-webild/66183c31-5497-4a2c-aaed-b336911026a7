@@ -68,7 +68,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     brandPartner: "Uji Botanicals",
     prepTime: "5 MIN",
     likes: 215,
-    dietary: ["Dairy-Free", "Antioxidant Rich", ""],
+    dietary: ["Dairy-Free", "", ""],
     description: "First-harvest ceremonial matcha whisked to perfection and poured over clear ice with silky froth oat milk and Madagascar vanilla."
   },
   {
