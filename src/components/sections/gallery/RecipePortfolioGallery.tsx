@@ -119,7 +119,7 @@ const PORTFOLIO_ITEMS: RecipePortfolioItem[] = [
     imageAlt: "Delicious chickpea salad with avocado and feta cheese, top view",
     prepTime: "20 MIN",
     likes: 165,
-    dietary: ["Plant-Based", "Fiber Rich"],
+    dietary: ["", ""],
     description: "Crispy smoked paprika chickpeas served over lemon quinoa with sliced avocado, shaved radishes, and lemon tahini drizzle."
   },
   {
